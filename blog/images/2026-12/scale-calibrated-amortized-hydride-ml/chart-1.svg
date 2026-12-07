@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="268" viewBox="0 0 720 268" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Microsoft YaHei,sans-serif">
+<rect width="720" height="268" fill="#ffffff"/>
+<text x="24" y="40" font-size="18" font-weight="600" fill="#1f2937">工程账：千万级筛查的成本被搬到了哪里</text>
+<text x="24" y="66" font-size="12.5" fill="#6b7280">论文口径的量级 / 内容（据原文表格自绘）</text>
+<text x="24" y="110" font-size="13" fill="#374151">实测校准</text>
+<rect x="240" y="96" width="30.5" height="20" rx="4" fill="#6366f1" opacity="0.92"/>
+<text x="280.5" y="110" font-size="12.5" fill="#374151">381</text>
+<text x="24" y="144" font-size="13" fill="#374151">教师标签生成</text>
+<rect x="240" y="130" width="400.0" height="20" rx="4" fill="#6366f1" opacity="0.87"/>
+<text x="650.0" y="144" font-size="12.5" fill="#374151">5000</text>
+<text x="24" y="178" font-size="13" fill="#374151">推理模型</text>
+<rect x="240" y="164" width="2.0" height="20" rx="4" fill="#6366f1" opacity="0.82"/>
+<text x="252.0" y="178" font-size="12.5" fill="#374151">2.9</text>
+<text x="24" y="212" font-size="13" fill="#374151">单候选筛查成本</text>
+<rect x="240" y="198" width="2.0" height="20" rx="4" fill="#6366f1" opacity="0.77"/>
+<text x="252.0" y="212" font-size="12.5" fill="#374151">10</text>
+</svg>
