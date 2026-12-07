@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="736" height="322" viewBox="0 0 736 322" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Microsoft YaHei,sans-serif">
+<rect width="736" height="322" fill="#ffffff"/>
+<text x="24" y="40" font-size="18" font-weight="600" fill="#1f2937">导语</text>
+<text x="24" y="66" font-size="12.5" fill="#6b7280">数值（据原文表格自绘）</text>
+<text x="24" y="114" font-size="13" fill="#374151">GSM8K（评测协议下）</text>
+<rect x="240" y="100" width="249.3" height="20" rx="4" fill="#6366f1" opacity="0.92"/>
+<text x="499.3" y="114" font-size="12.5" fill="#374151">93.48</text>
+<text x="24" y="148" font-size="13" fill="#374151">MMLU-Redux（评测协议下）</text>
+<rect x="240" y="134" width="241.9" height="20" rx="4" fill="#6366f1" opacity="0.87"/>
+<text x="491.9" y="148" font-size="12.5" fill="#374151">90.7</text>
+<text x="24" y="182" font-size="13" fill="#374151">每请求缓存 @1024 token</text>
+<rect x="240" y="168" width="93.3" height="20" rx="4" fill="#6366f1" opacity="0.82"/>
+<text x="343.3" y="182" font-size="12.5" fill="#374151">35</text>
+<text x="24" y="216" font-size="13" fill="#374151">每请求缓存 @8192 token</text>
+<rect x="240" y="202" width="121.9" height="20" rx="4" fill="#6366f1" opacity="0.77"/>
+<text x="371.9" y="216" font-size="12.5" fill="#374151">45.7</text>
+<text x="24" y="250" font-size="13" fill="#374151">恢复训练 token</text>
+<rect x="240" y="236" width="400.0" height="20" rx="4" fill="#6366f1" opacity="0.72"/>
+<text x="650.0" y="250" font-size="12.5" fill="#374151">150</text>
+</svg>
