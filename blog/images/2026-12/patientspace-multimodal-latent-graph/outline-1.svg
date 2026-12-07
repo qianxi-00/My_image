@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="576" viewBox="0 0 720 576" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Microsoft YaHei,sans-serif">
+<rect width="720" height="576" fill="#ffffff"/>
+<text x="24" y="40" font-size="18" font-weight="600" fill="#1f2937">全文结构与分析路径</text>
+<text x="24" y="66" font-size="12.5" fill="#6b7280">按正文章节顺序（据正文小节自绘）</text>
+<rect x="24" y="88" width="672" height="44" rx="8" fill="#eef2ff" stroke="#c7d2fe"/>
+<text x="44" y="116" font-size="14" fill="#312e81">导语</text>
+<path d="M360 132 L360 146" stroke="#a5b4fc" stroke-width="2" marker-end="url(#a)"/>
+<rect x="24" y="146" width="672" height="44" rx="8" fill="#eef2ff" stroke="#c7d2fe"/>
+<text x="44" y="174" font-size="14" fill="#312e81">背景与问题：为什么异质性建模一直卡住</text>
+<path d="M360 190 L360 204" stroke="#a5b4fc" stroke-width="2" marker-end="url(#a)"/>
+<rect x="24" y="204" width="672" height="44" rx="8" fill="#eef2ff" stroke="#c7d2fe"/>
+<text x="44" y="232" font-size="14" fill="#312e81">机制拆解一：受约束的潜空间怎么搭起来</text>
+<path d="M360 248 L360 262" stroke="#a5b4fc" stroke-width="2" marker-end="url(#a)"/>
+<rect x="24" y="262" width="672" height="44" rx="8" fill="#eef2ff" stroke="#c7d2fe"/>
+<text x="44" y="290" font-size="14" fill="#312e81">机制拆解二：一张患者图能读出哪几类结果</text>
+<path d="M360 306 L360 320" stroke="#a5b4fc" stroke-width="2" marker-end="url(#a)"/>
+<rect x="24" y="320" width="672" height="44" rx="8" fill="#eef2ff" stroke="#c7d2fe"/>
+<text x="44" y="348" font-size="14" fill="#312e81">横向对比与工程账：它到底比谁强、贵在哪</text>
+<path d="M360 364 L360 378" stroke="#a5b4fc" stroke-width="2" marker-end="url(#a)"/>
+<rect x="24" y="378" width="672" height="44" rx="8" fill="#eef2ff" stroke="#c7d2fe"/>
+<text x="44" y="406" font-size="14" fill="#312e81">风险与局限：哪些结论还不能外推</text>
+<path d="M360 422 L360 436" stroke="#a5b4fc" stroke-width="2" marker-end="url(#a)"/>
+<rect x="24" y="436" width="672" height="44" rx="8" fill="#eef2ff" stroke="#c7d2fe"/>
+<text x="44" y="464" font-size="14" fill="#312e81">影响与意义：这套机制改变了什么</text>
+<path d="M360 480 L360 494" stroke="#a5b4fc" stroke-width="2" marker-end="url(#a)"/>
+<rect x="24" y="494" width="672" height="44" rx="8" fill="#eef2ff" stroke="#c7d2fe"/>
+<text x="44" y="522" font-size="14" fill="#312e81">结论：把患者放进空间，而不是只贴一个标签</text>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#a5b4fc"/></marker></defs>
+</svg>
