@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="234" viewBox="0 0 720 234" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Microsoft YaHei,sans-serif">
 <rect width="720" height="234" fill="#ffffff"/>
-<text x="24" y="40" font-size="18" font-weight="600" fill="#1f2937">背景与问题：Naranjo 量表遇上报告洪流</text>
-<text x="24" y="66" font-size="12.5" fill="#6b7280">设定（据论文摘要整理）（据原文表格自绘）</text>
-<text x="24" y="110" font-size="13" fill="#374151">数据源与时间窗</text>
+<text x="24" y="40" font-size="18" font-weight="600" fill="#1f2937">导语</text>
+<text x="24" y="66" font-size="12.5" fill="#6b7280">读数（据原文表格自绘）</text>
+<text x="24" y="110" font-size="13" fill="#374151">评测集</text>
 <rect x="240" y="96" width="400.0" height="20" rx="4" fill="#6366f1" opacity="0.92"/>
-<text x="650.0" y="110" font-size="12.5" fill="#374151">2025</text>
-<text x="24" y="144" font-size="13" fill="#374151">语料规模</text>
-<rect x="240" y="130" width="42.5" height="20" rx="4" fill="#6366f1" opacity="0.87"/>
-<text x="292.5" y="144" font-size="12.5" fill="#374151">215</text>
-<text x="24" y="178" font-size="13" fill="#374151">检索增强对照</text>
-<rect x="240" y="164" width="11.9" height="20" rx="4" fill="#6366f1" opacity="0.82"/>
-<text x="261.9" y="178" font-size="12.5" fill="#374151">60</text>
+<text x="650.0" y="110" font-size="12.5" fill="#374151">215</text>
+<text x="24" y="144" font-size="13" fill="#374151">因果分类一致率</text>
+<rect x="240" y="130" width="147.7" height="20" rx="4" fill="#6366f1" opacity="0.87"/>
+<text x="397.7" y="144" font-size="12.5" fill="#374151">79.4</text>
+<text x="24" y="178" font-size="13" fill="#374151">逐条目一致性</text>
+<rect x="240" y="164" width="9.3" height="20" rx="4" fill="#6366f1" opacity="0.82"/>
+<text x="259.3" y="178" font-size="12.5" fill="#374151">5</text>
 </svg>
