@@ -1,14 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="234" viewBox="0 0 720 234" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Microsoft YaHei,sans-serif">
-<rect width="720" height="234" fill="#ffffff"/>
-<text x="24" y="40" font-size="18" font-weight="600" fill="#1f2937">导语</text>
-<text x="24" y="66" font-size="12.5" fill="#6b7280">训练信号（据原文表格自绘）</text>
-<text x="24" y="110" font-size="13" fill="#374151">公式描述符 + 树集成（`xhsbrjsgdns/…</text>
-<rect x="240" y="96" width="2.0" height="20" rx="4" fill="#6366f1" opacity="0.92"/>
-<text x="252.0" y="110" font-size="12.5" fill="#374151">0</text>
-<text x="24" y="144" font-size="13" fill="#374151">高斯过程代理（`dr-davismunene/si…</text>
-<rect x="240" y="130" width="42.0" height="20" rx="4" fill="#6366f1" opacity="0.87"/>
-<text x="292.0" y="144" font-size="12.5" fill="#374151">40</text>
-<text x="24" y="178" font-size="13" fill="#374151">SCALE（arXiv:2609.22233）</text>
-<rect x="240" y="164" width="400.0" height="20" rx="4" fill="#6366f1" opacity="0.82"/>
-<text x="650.0" y="178" font-size="12.5" fill="#374151">381</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="200" viewBox="0 0 720 200" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Microsoft YaHei,sans-serif">
+<rect width="720" height="200" fill="#ffffff"/>
+<text x="24" y="40" font-size="18" font-weight="600" fill="#1f2937">横向对比：三条路线的账怎么算</text>
+<text x="24" y="66" font-size="12.5" fill="#6b7280">路线三：SCALE（据原文表格自绘）</text>
+<text x="24" y="110" font-size="13" fill="#374151">适用规模</text>
+<rect x="240" y="96" width="400.0" height="20" rx="4" fill="#6366f1" opacity="0.92"/>
+<text x="650.0" y="110" font-size="12.5" fill="#374151">10</text>
+<text x="24" y="144" font-size="13" fill="#374151">论文给出的读数</text>
+<rect x="240" y="130" width="2.3" height="20" rx="4" fill="#6366f1" opacity="0.87"/>
+<text x="252.3" y="144" font-size="12.5" fill="#374151">0.0582</text>
 </svg>
