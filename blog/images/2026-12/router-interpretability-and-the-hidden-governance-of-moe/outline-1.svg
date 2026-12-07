@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="576" viewBox="0 0 720 576" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Microsoft YaHei,sans-serif">
+<rect width="720" height="576" fill="#ffffff"/>
+<text x="24" y="40" font-size="18" font-weight="600" fill="#1f2937">全文结构与分析路径</text>
+<text x="24" y="66" font-size="12.5" fill="#6b7280">按正文章节顺序（据正文小节自绘）</text>
+<rect x="24" y="88" width="672" height="44" rx="8" fill="#eef2ff" stroke="#c7d2fe"/>
+<text x="44" y="116" font-size="14" fill="#312e81">导语：为什么今天要谈 Router 可解释性</text>
+<path d="M360 132 L360 146" stroke="#a5b4fc" stroke-width="2" marker-end="url(#a)"/>
+<rect x="24" y="146" width="672" height="44" rx="8" fill="#eef2ff" stroke="#c7d2fe"/>
+<text x="44" y="174" font-size="14" fill="#312e81">一、背景：MoE 为什么先需要“治理”，再需要“解释”</text>
+<path d="M360 190 L360 204" stroke="#a5b4fc" stroke-width="2" marker-end="url(#a)"/>
+<rect x="24" y="204" width="672" height="44" rx="8" fill="#eef2ff" stroke="#c7d2fe"/>
+<text x="44" y="232" font-size="14" fill="#312e81">二、从“专家选择”到“解释什么”：把问题拆清楚</text>
+<path d="M360 248 L360 262" stroke="#a5b4fc" stroke-width="2" marker-end="url(#a)"/>
+<rect x="24" y="262" width="672" height="44" rx="8" fill="#eef2ff" stroke="#c7d2fe"/>
+<text x="44" y="290" font-size="14" fill="#312e81">三、Token Assignment 的微观解释：路由分数为什么会选中它</text>
+<path d="M360 306 L360 320" stroke="#a5b4fc" stroke-width="2" marker-end="url(#a)"/>
+<rect x="24" y="320" width="672" height="44" rx="8" fill="#eef2ff" stroke="#c7d2fe"/>
+<text x="44" y="348" font-size="14" fill="#312e81">四、专家角色的中观解释：我们能不能准确描述一个专家的专长</text>
+<path d="M360 364 L360 378" stroke="#a5b4fc" stroke-width="2" marker-end="url(#a)"/>
+<rect x="24" y="378" width="672" height="44" rx="8" fill="#eef2ff" stroke="#c7d2fe"/>
+<text x="44" y="406" font-size="14" fill="#312e81">五、DeepSeekMoE 的细粒度专家：在解释性上得到什么、失去什么</text>
+<path d="M360 422 L360 436" stroke="#a5b4fc" stroke-width="2" marker-end="url(#a)"/>
+<rect x="24" y="436" width="672" height="44" rx="8" fill="#eef2ff" stroke="#c7d2fe"/>
+<text x="44" y="464" font-size="14" fill="#312e81">六、从解释到治理：可解释性在大模型系统里到底要解决什么问题</text>
+<path d="M360 480 L360 494" stroke="#a5b4fc" stroke-width="2" marker-end="url(#a)"/>
+<rect x="24" y="494" width="672" height="44" rx="8" fill="#eef2ff" stroke="#c7d2fe"/>
+<text x="44" y="522" font-size="14" fill="#312e81">七、局限与争议：为什么 Router 可解释性目前仍未形成成熟范式</text>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#a5b4fc"/></marker></defs>
+</svg>

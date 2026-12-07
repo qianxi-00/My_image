@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="736" height="322" viewBox="0 0 736 322" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Microsoft YaHei,sans-serif">
+<rect width="736" height="322" fill="#ffffff"/>
+<text x="24" y="40" font-size="18" font-weight="600" fill="#1f2937">横向对比与工程账：赢了什么，付出了什么</text>
+<text x="24" y="66" font-size="12.5" fill="#6b7280">具体内容（据原文表格自绘）</text>
+<text x="24" y="114" font-size="13" fill="#374151">评测规模</text>
+<rect x="240" y="100" width="118.7" height="20" rx="4" fill="#6366f1" opacity="0.92"/>
+<text x="368.7" y="114" font-size="12.5" fill="#374151">27</text>
+<text x="24" y="148" font-size="13" fill="#374151">Best RPA-F1</text>
+<rect x="240" y="134" width="316.5" height="20" rx="4" fill="#6366f1" opacity="0.87"/>
+<text x="566.5" y="148" font-size="12.5" fill="#374151">72</text>
+<text x="24" y="182" font-size="13" fill="#374151">VUS-PR</text>
+<rect x="240" y="168" width="316.5" height="20" rx="4" fill="#6366f1" opacity="0.82"/>
+<text x="566.5" y="182" font-size="12.5" fill="#374151">72</text>
+<text x="24" y="216" font-size="13" fill="#374151">VUS-ROC</text>
+<rect x="240" y="202" width="400.0" height="20" rx="4" fill="#6366f1" opacity="0.77"/>
+<text x="650.0" y="216" font-size="12.5" fill="#374151">91</text>
+<text x="24" y="250" font-size="13" fill="#374151">显存</text>
+<rect x="240" y="236" width="4.4" height="20" rx="4" fill="#6366f1" opacity="0.72"/>
+<text x="254.4" y="250" font-size="12.5" fill="#374151">1</text>
+</svg>

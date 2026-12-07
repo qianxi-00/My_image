@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="736" height="220" viewBox="0 0 736 220" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Microsoft YaHei,sans-serif">
+<rect width="736" height="220" fill="#ffffff"/>
+<text x="24" y="40" font-size="18" font-weight="600" fill="#1f2937">导语</text>
+<text x="24" y="66" font-size="12.5" fill="#6b7280">附录 A.4 的案例（据原文表格自绘）</text>
+<text x="24" y="114" font-size="13" fill="#374151">Edit</text>
+<rect x="240" y="100" width="400.0" height="20" rx="4" fill="#6366f1" opacity="0.92"/>
+<text x="650.0" y="114" font-size="12.5" fill="#374151">14</text>
+<text x="24" y="148" font-size="13" fill="#374151">Record</text>
+<rect x="240" y="134" width="85.7" height="20" rx="4" fill="#6366f1" opacity="0.87"/>
+<text x="335.7" y="148" font-size="12.5" fill="#374151">3</text>
+</svg>
