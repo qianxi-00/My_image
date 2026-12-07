@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="268" viewBox="0 0 720 268" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Microsoft YaHei,sans-serif">
+<rect width="720" height="268" fill="#ffffff"/>
+<text x="24" y="40" font-size="18" font-weight="600" fill="#1f2937">工程账：位宽、精度与三个模型上的横向对比</text>
+<text x="24" y="66" font-size="12.5" fill="#6b7280">论文报告的口径（据原文表格自绘）</text>
+<text x="24" y="110" font-size="13" fill="#374151">模型</text>
+<rect x="240" y="96" width="85.7" height="20" rx="4" fill="#6366f1" opacity="0.92"/>
+<text x="335.7" y="110" font-size="12.5" fill="#374151">3</text>
+<text x="24" y="144" font-size="13" fill="#374151">标称位宽</text>
+<rect x="240" y="130" width="57.1" height="20" rx="4" fill="#6366f1" opacity="0.87"/>
+<text x="307.1" y="144" font-size="12.5" fill="#374151">2</text>
+<text x="24" y="178" font-size="13" fill="#374151">比特用量</text>
+<rect x="240" y="164" width="400.0" height="20" rx="4" fill="#6366f1" opacity="0.82"/>
+<text x="650.0" y="178" font-size="12.5" fill="#374151">14</text>
+<text x="24" y="212" font-size="13" fill="#374151">平均精度</text>
+<rect x="240" y="198" width="57.1" height="20" rx="4" fill="#6366f1" opacity="0.77"/>
+<text x="307.1" y="212" font-size="12.5" fill="#374151">2</text>
+</svg>
