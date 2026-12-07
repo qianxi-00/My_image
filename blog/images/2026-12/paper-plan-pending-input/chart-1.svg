@@ -1,11 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="200" viewBox="0 0 720 200" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Microsoft YaHei,sans-serif">
-<rect width="720" height="200" fill="#ffffff"/>
-<text x="24" y="40" font-size="18" font-weight="600" fill="#1f2937">机制拆解（二）：关键设计与取舍</text>
-<text x="24" y="66" font-size="12.5" fill="#6b7280">设计动作（据原文表格自绘）</text>
-<text x="24" y="110" font-size="13" fill="#374151">2-layer lookahead</text>
-<rect x="240" y="96" width="100.0" height="20" rx="4" fill="#6366f1" opacity="0.92"/>
-<text x="350.0" y="110" font-size="12.5" fill="#374151">2</text>
-<text x="24" y="144" font-size="13" fill="#374151">吞吐</text>
-<rect x="240" y="130" width="400.0" height="20" rx="4" fill="#6366f1" opacity="0.87"/>
-<text x="650.0" y="144" font-size="12.5" fill="#374151">8</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="302" viewBox="0 0 720 302" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Microsoft YaHei,sans-serif">
+<rect width="720" height="302" fill="#ffffff"/>
+<text x="24" y="40" font-size="18" font-weight="600" fill="#1f2937">横向对比与工程账</text>
+<text x="24" y="66" font-size="12.5" fill="#6b7280">自报关键读数（据原文表格自绘）</text>
+<text x="24" y="110" font-size="13" fill="#374151">MSA2（arXiv 2612.07395）</text>
+<rect x="240" y="96" width="400.0" height="20" rx="4" fill="#6366f1" opacity="0.92"/>
+<text x="650.0" y="110" font-size="12.5" fill="#374151">4.48</text>
+<text x="24" y="144" font-size="13" fill="#374151">XPool（arXiv 2612.05921）</text>
+<rect x="240" y="130" width="307.1" height="20" rx="4" fill="#6366f1" opacity="0.87"/>
+<text x="557.1" y="144" font-size="12.5" fill="#374151">3.44</text>
+<text x="24" y="178" font-size="13" fill="#374151">NCA（arXiv 2612.00550）</text>
+<rect x="240" y="164" width="357.1" height="20" rx="4" fill="#6366f1" opacity="0.82"/>
+<text x="607.1" y="178" font-size="12.5" fill="#374151">4</text>
+<text x="24" y="212" font-size="13" fill="#374151">DisSparse（github.com/nnur…</text>
+<rect x="240" y="198" width="178.6" height="20" rx="4" fill="#6366f1" opacity="0.77"/>
+<text x="428.6" y="212" font-size="12.5" fill="#374151">2</text>
+<text x="24" y="246" font-size="13" fill="#374151">prompt-based SD（arXiv 261…</text>
+<rect x="240" y="232" width="89.3" height="20" rx="4" fill="#6366f1" opacity="0.72"/>
+<text x="339.3" y="246" font-size="12.5" fill="#374151">1</text>
 </svg>
