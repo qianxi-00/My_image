@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="404" viewBox="0 0 720 404" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Microsoft YaHei,sans-serif">
+<rect width="720" height="404" fill="#ffffff"/>
+<text x="24" y="40" font-size="18" font-weight="600" fill="#1f2937">结果读数：规划器输在哪一档</text>
+<text x="24" y="66" font-size="12.5" fill="#6b7280">设置（据原文表格自绘）</text>
+<text x="24" y="110" font-size="13" fill="#374151">锚定混合检索</text>
+<rect x="240" y="96" width="47.4" height="20" rx="4" fill="#6366f1" opacity="0.92"/>
+<text x="297.4" y="110" font-size="12.5" fill="#374151">18</text>
+<text x="24" y="144" font-size="13" fill="#374151">BM25</text>
+<rect x="240" y="130" width="47.4" height="20" rx="4" fill="#6366f1" opacity="0.87"/>
+<text x="297.4" y="144" font-size="12.5" fill="#374151">18</text>
+<text x="24" y="178" font-size="13" fill="#374151">最佳直接规划</text>
+<rect x="240" y="164" width="47.4" height="20" rx="4" fill="#6366f1" opacity="0.82"/>
+<text x="297.4" y="178" font-size="12.5" fill="#374151">18</text>
+<text x="24" y="212" font-size="13" fill="#374151">锚定混合检索</text>
+<rect x="240" y="198" width="400.0" height="20" rx="4" fill="#6366f1" opacity="0.77"/>
+<text x="650.0" y="212" font-size="12.5" fill="#374151">152</text>
+<text x="24" y="246" font-size="13" fill="#374151">规划方法</text>
+<rect x="240" y="232" width="400.0" height="20" rx="4" fill="#6366f1" opacity="0.72"/>
+<text x="650.0" y="246" font-size="12.5" fill="#374151">152</text>
+<text x="24" y="280" font-size="13" fill="#374151">最佳规划器</text>
+<rect x="240" y="266" width="15.8" height="20" rx="4" fill="#6366f1" opacity="0.67"/>
+<text x="265.8" y="280" font-size="12.5" fill="#374151">6</text>
+<text x="24" y="314" font-size="13" fill="#374151">最佳规划器</text>
+<rect x="240" y="300" width="23.7" height="20" rx="4" fill="#6366f1" opacity="0.62"/>
+<text x="273.7" y="314" font-size="12.5" fill="#374151">9</text>
+<text x="24" y="348" font-size="13" fill="#374151">规划器引导重排</text>
+<rect x="240" y="334" width="15.8" height="20" rx="4" fill="#6366f1" opacity="0.57"/>
+<text x="265.8" y="348" font-size="12.5" fill="#374151">6</text>
+</svg>
