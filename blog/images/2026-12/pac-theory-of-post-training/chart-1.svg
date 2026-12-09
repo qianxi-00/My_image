@@ -1,14 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="234" viewBox="0 0 720 234" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Microsoft YaHei,sans-serif">
-<rect width="720" height="234" fill="#ffffff"/>
-<text x="24" y="40" font-size="18" font-weight="600" fill="#1f2937">结论：这套结论怎么用、边界在哪</text>
-<text x="24" y="66" font-size="12.5" fill="#6b7280">该做什么（据原文表格自绘）</text>
-<text x="24" y="110" font-size="13" fill="#374151">目标是扩大可解问题集合</text>
-<rect x="240" y="96" width="399.2" height="20" rx="4" fill="#6366f1" opacity="0.92"/>
-<text x="649.2" y="110" font-size="12.5" fill="#374151">2606.22</text>
-<text x="24" y="144" font-size="13" fill="#374151">评估口径只有 pass@1</text>
-<rect x="240" y="130" width="399.4" height="20" rx="4" fill="#6366f1" opacity="0.87"/>
-<text x="649.4" y="144" font-size="12.5" fill="#374151">2607.27</text>
-<text x="24" y="178" font-size="13" fill="#374151">验证器只能证伪、不能证实</text>
-<rect x="240" y="164" width="400.0" height="20" rx="4" fill="#6366f1" opacity="0.82"/>
-<text x="650.0" y="178" font-size="12.5" fill="#374151">2611.17</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="200" viewBox="0 0 720 200" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Microsoft YaHei,sans-serif">
+<rect width="720" height="200" fill="#ffffff"/>
+<text x="24" y="40" font-size="18" font-weight="600" fill="#1f2937">机制拆解一：可见性、擦除与可行性边界</text>
+<text x="24" y="66" font-size="12.5" fill="#6b7280">单独调整的代价（据原文表格自绘）</text>
+<text x="24" y="110" font-size="13" fill="#374151">`n`</text>
+<rect x="240" y="96" width="2.0" height="20" rx="4" fill="#6366f1" opacity="0.92"/>
+<text x="252.0" y="110" font-size="12.5" fill="#374151">0</text>
+<text x="24" y="144" font-size="13" fill="#374151">`c`</text>
+<rect x="240" y="130" width="2.0" height="20" rx="4" fill="#6366f1" opacity="0.87"/>
+<text x="252.0" y="144" font-size="12.5" fill="#374151">0</text>
 </svg>
