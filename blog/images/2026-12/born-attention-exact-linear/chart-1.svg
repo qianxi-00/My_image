@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="268" viewBox="0 0 720 268" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Microsoft YaHei,sans-serif">
+<rect width="720" height="268" fill="#ffffff"/>
+<text x="24" y="40" font-size="18" font-weight="600" fill="#1f2937">工程账与横向对比：交叉点在 16k–32k，质量账在 nats</text>
+<text x="24" y="66" font-size="12.5" fill="#6b7280">Born 常数态解码（据原文表格自绘）</text>
+<text x="24" y="110" font-size="13" fill="#374151">解码显存（每层）</text>
+<rect x="240" y="96" width="160.0" height="20" rx="4" fill="#6366f1" opacity="0.92"/>
+<text x="410.0" y="110" font-size="12.5" fill="#374151">6.4</text>
+<text x="24" y="144" font-size="13" fill="#374151">每 token 解码延迟</text>
+<rect x="240" y="130" width="3.0" height="20" rx="4" fill="#6366f1" opacity="0.87"/>
+<text x="253.0" y="144" font-size="12.5" fill="#374151">0.12</text>
+<text x="24" y="178" font-size="13" fill="#374151">预填反超区间</text>
+<rect x="240" y="164" width="400.0" height="20" rx="4" fill="#6366f1" opacity="0.82"/>
+<text x="650.0" y="178" font-size="12.5" fill="#374151">16</text>
+<text x="24" y="212" font-size="13" fill="#374151">128k 预填相对倍数</text>
+<rect x="240" y="198" width="100.0" height="20" rx="4" fill="#6366f1" opacity="0.77"/>
+<text x="350.0" y="212" font-size="12.5" fill="#374151">4</text>
+</svg>
