@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="268" viewBox="0 0 720 268" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Microsoft YaHei,sans-serif">
+<rect width="720" height="268" fill="#ffffff"/>
+<text x="24" y="40" font-size="18" font-weight="600" fill="#1f2937">导语</text>
+<text x="24" y="66" font-size="12.5" fill="#6b7280">证据来源（据原文表格自绘）</text>
+<text x="24" y="110" font-size="13" fill="#374151">权重空间误差 / 激活加权误差</text>
+<rect x="240" y="96" width="306.9" height="20" rx="4" fill="#6366f1" opacity="0.92"/>
+<text x="556.9" y="110" font-size="12.5" fill="#374151">2004</text>
+<text x="24" y="144" font-size="13" fill="#374151">逐层直接测校准损失</text>
+<rect x="240" y="130" width="306.9" height="20" rx="4" fill="#6366f1" opacity="0.87"/>
+<text x="556.9" y="144" font-size="12.5" fill="#374151">2004</text>
+<text x="24" y="178" font-size="13" fill="#374151">一阶函数空间灵敏度（ΔW 经 logit Jaco…</text>
+<rect x="240" y="164" width="400.0" height="20" rx="4" fill="#6366f1" opacity="0.82"/>
+<text x="650.0" y="178" font-size="12.5" fill="#374151">2612.03</text>
+<text x="24" y="212" font-size="13" fill="#374151">层级二次型 / 测地距离度量</text>
+<rect x="240" y="198" width="400.0" height="20" rx="4" fill="#6366f1" opacity="0.77"/>
+<text x="650.0" y="212" font-size="12.5" fill="#374151">2612.09</text>
+</svg>
