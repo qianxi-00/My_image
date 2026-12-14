@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="336" viewBox="0 0 720 336" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Microsoft YaHei,sans-serif">
+<rect width="720" height="336" fill="#ffffff"/>
+<text x="24" y="40" font-size="18" font-weight="600" fill="#1f2937">证明助手有代数，却没有可执行的群论算法</text>
+<text x="24" y="66" font-size="12.5" fill="#6b7280">Lean 4 侧对应（论文节）（据原文表格自绘）</text>
+<text x="24" y="110" font-size="13" fill="#374151">`src/permutat.cc`</text>
+<rect x="240" y="96" width="161.5" height="20" rx="4" fill="#6366f1" opacity="0.92"/>
+<text x="411.5" y="110" font-size="12.5" fill="#374151">2.1</text>
+<text x="24" y="144" font-size="13" fill="#374151">`lib/zmodnz.gi`</text>
+<rect x="240" y="130" width="169.2" height="20" rx="4" fill="#6366f1" opacity="0.87"/>
+<text x="419.2" y="144" font-size="12.5" fill="#374151">2.2</text>
+<text x="24" y="178" font-size="13" fill="#374151">`lib/stbc.gi`</text>
+<rect x="240" y="164" width="238.5" height="20" rx="4" fill="#6366f1" opacity="0.82"/>
+<text x="488.5" y="178" font-size="12.5" fill="#374151">3.1</text>
+<text x="24" y="212" font-size="13" fill="#374151">`lib/partitio.gi`</text>
+<rect x="240" y="198" width="307.7" height="20" rx="4" fill="#6366f1" opacity="0.77"/>
+<text x="557.7" y="212" font-size="12.5" fill="#374151">4</text>
+<text x="24" y="246" font-size="13" fill="#374151">`lib/zmodnze.gi`</text>
+<rect x="240" y="232" width="392.3" height="20" rx="4" fill="#6366f1" opacity="0.72"/>
+<text x="642.3" y="246" font-size="12.5" fill="#374151">5.1</text>
+<text x="24" y="280" font-size="13" fill="#374151">`Gap/Atlas.lean`（Lean 侧）</text>
+<rect x="240" y="266" width="400.0" height="20" rx="4" fill="#6366f1" opacity="0.67"/>
+<text x="650.0" y="280" font-size="12.5" fill="#374151">5.2</text>
+</svg>
