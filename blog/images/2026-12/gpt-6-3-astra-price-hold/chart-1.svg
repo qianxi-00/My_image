@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="370" viewBox="0 0 720 370" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Microsoft YaHei,sans-serif">
+<rect width="720" height="370" fill="#ffffff"/>
+<text x="24" y="40" font-size="18" font-weight="600" fill="#1f2937">机制拆解二：基准口径与成本账</text>
+<text x="24" y="66" font-size="12.5" fill="#6b7280">数值（据原文表格自绘）</text>
+<text x="24" y="110" font-size="13" fill="#374151">输入单价</text>
+<rect x="240" y="96" width="2.0" height="20" rx="4" fill="#6366f1" opacity="0.92"/>
+<text x="252.0" y="110" font-size="12.5" fill="#374151">8</text>
+<text x="24" y="144" font-size="13" fill="#374151">输出单价</text>
+<rect x="240" y="130" width="2.0" height="20" rx="4" fill="#6366f1" opacity="0.87"/>
+<text x="252.0" y="144" font-size="12.5" fill="#374151">40</text>
+<text x="24" y="178" font-size="13" fill="#374151">上下文窗口</text>
+<rect x="240" y="164" width="400.0" height="20" rx="4" fill="#6366f1" opacity="0.82"/>
+<text x="650.0" y="178" font-size="12.5" fill="#374151">1.05e+06</text>
+<text x="24" y="212" font-size="13" fill="#374151">Terminal-Bench 4.1</text>
+<rect x="240" y="198" width="2.0" height="20" rx="4" fill="#6366f1" opacity="0.77"/>
+<text x="252.0" y="212" font-size="12.5" fill="#374151">67.3</text>
+<text x="24" y="246" font-size="13" fill="#374151">订阅侧用量</text>
+<rect x="240" y="232" width="2.0" height="20" rx="4" fill="#6366f1" opacity="0.72"/>
+<text x="252.0" y="246" font-size="12.5" fill="#374151">3</text>
+<text x="24" y="280" font-size="13" fill="#374151">Intelligence Index</text>
+<rect x="240" y="266" width="2.0" height="20" rx="4" fill="#6366f1" opacity="0.67"/>
+<text x="252.0" y="280" font-size="12.5" fill="#374151">64</text>
+<text x="24" y="314" font-size="13" fill="#374151">单任务成本</text>
+<rect x="240" y="300" width="2.0" height="20" rx="4" fill="#6366f1" opacity="0.62"/>
+<text x="252.0" y="314" font-size="12.5" fill="#374151">4</text>
+</svg>
