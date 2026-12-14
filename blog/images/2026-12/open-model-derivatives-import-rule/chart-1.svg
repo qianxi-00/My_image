@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="234" viewBox="0 0 720 234" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Microsoft YaHei,sans-serif">
+<rect width="720" height="234" fill="#ffffff"/>
+<text x="24" y="40" font-size="18" font-weight="600" fill="#1f2937">GGUF 下载量背后的迁移成本</text>
+<text x="24" y="66" font-size="12.5" fill="#6b7280">月 GGUF 下载量（据原文表格自绘）</text>
+<text x="24" y="110" font-size="13" fill="#374151">Qwen</text>
+<rect x="240" y="96" width="400.0" height="20" rx="4" fill="#6366f1" opacity="0.92"/>
+<text x="650.0" y="110" font-size="12.5" fill="#374151">3960</text>
+<text x="24" y="144" font-size="13" fill="#374151">Gemma</text>
+<rect x="240" y="130" width="210.1" height="20" rx="4" fill="#6366f1" opacity="0.87"/>
+<text x="460.1" y="144" font-size="12.5" fill="#374151">2080</text>
+<text x="24" y="178" font-size="13" fill="#374151">Llama</text>
+<rect x="240" y="164" width="75.8" height="20" rx="4" fill="#6366f1" opacity="0.82"/>
+<text x="325.8" y="178" font-size="12.5" fill="#374151">750</text>
+</svg>
