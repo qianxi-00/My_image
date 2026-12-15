@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="808" viewBox="0 0 800 808" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif">
+<defs>
+<filter id="cardShadow" x="-4%" y="-4%" width="108%" height="112%">
+<feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.06"/>
+</filter>
+<marker id="arrowHead" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M 1 1 L 9 5 L 1 9 z" fill="#94a3b8"/>
+</marker>
+<marker id="arrowHeadAccent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M 1 1 L 9 5 L 1 9 z" fill="#4f46e5"/>
+</marker>
+</defs>
+<rect x="1" y="1" width="798" height="806" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<path d="M 15 2 H 785 A 13 13 0 0 1 798 15 V 78 H 2 V 15 A 13 13 0 0 1 15 2 Z" fill="#f8fafc"/>
+<line x1="2" y1="78" x2="798" y2="78" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="20" y="19" width="4" height="42" rx="2" fill="#4f46e5"/>
+<text x="34" y="39" font-size="18" font-weight="700" fill="#1f2937">γ=0.9 下两条路径的折扣回报逐步累加</text>
+<text x="34" y="61" font-size="12.5" fill="#6b7280">三步的权重依次是 1、0.9、0.81，越晚拿到的奖励打折越狠</text>
+<rect x="706" y="22" width="72" height="24" rx="12" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1"/>
+<text x="742.0" y="38" font-size="11.5" font-weight="600" fill="#4f46e5" text-anchor="middle">实例推演</text>
+<rect x="24" y="98" width="752" height="64" rx="11" fill="#f0f9ff" stroke="#0284c7" stroke-width="1.4" filter="url(#cardShadow)"/>
+<rect x="24" y="98" width="6" height="64" rx="3" fill="#0284c7"/>
+<rect x="42" y="110" width="60" height="20" rx="6" fill="#0284c7"/>
+<text x="72" y="124" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">INPUT</text>
+<text x="112" y="124" font-size="13.5" font-weight="700" fill="#0369a1">输入</text>
+<text x="112.0" y="145.0" font-size="12.5" fill="#1f2937"><tspan x="112.0" dy="0">γ=0.9；路径 A 奖励=[+2,+1,+1]；路径 B 奖励=[0,0,+6]</tspan></text>
+<line x1="400.0" y1="164" x2="400.0" y2="181" stroke="#6366f1" stroke-width="2" marker-end="url(#arrowHeadAccent)"/>
+<rect x="24" y="184" width="752" height="112" rx="11" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3" filter="url(#cardShadow)"/>
+<circle cx="54" cy="210" r="14" fill="#4f46e5"/>
+<text x="54" y="214.5" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<text x="80" y="212" font-size="14" font-weight="700" fill="#1f2937">第 1 步，权重 γ⁰=1</text>
+<text x="80.0" y="232.0" font-size="12.5" fill="#374151"><tspan x="80.0" dy="0">路径 A：2×1=2.00；路径 B：0×1=0.00</tspan></text>
+<rect x="80" y="254.0" width="678" height="26.0" rx="7" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1"/>
+<text x="92" y="271.0" font-size="11.5" font-weight="700" fill="#4f46e5">→</text>
+<text x="110.0" y="271.0" font-size="11.8" fill="#1f2937" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace"><tspan x="110.0" dy="0">累计 G_A=2.00，G_B=0.00</tspan></text>
+<line x1="400.0" y1="298" x2="400.0" y2="315" stroke="#6366f1" stroke-width="2" marker-end="url(#arrowHeadAccent)"/>
+<rect x="24" y="318" width="752" height="112" rx="11" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3" filter="url(#cardShadow)"/>
+<circle cx="54" cy="344" r="14" fill="#4f46e5"/>
+<text x="54" y="348.5" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<text x="80" y="346" font-size="14" font-weight="700" fill="#1f2937">第 2 步，权重 γ¹=0.9</text>
+<text x="80.0" y="366.0" font-size="12.5" fill="#374151"><tspan x="80.0" dy="0">路径 A：2.00+1×0.9=2.90；路径 B：0.00+0×0.9=0.00</tspan></text>
+<rect x="80" y="388.0" width="678" height="26.0" rx="7" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1"/>
+<text x="92" y="405.0" font-size="11.5" font-weight="700" fill="#4f46e5">→</text>
+<text x="110.0" y="405.0" font-size="11.8" fill="#1f2937" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace"><tspan x="110.0" dy="0">累计 G_A=2.90，G_B=0.00</tspan></text>
+<line x1="400.0" y1="432" x2="400.0" y2="449" stroke="#6366f1" stroke-width="2" marker-end="url(#arrowHeadAccent)"/>
+<rect x="24" y="452" width="752" height="112" rx="11" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3" filter="url(#cardShadow)"/>
+<circle cx="54" cy="478" r="14" fill="#4f46e5"/>
+<text x="54" y="482.5" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<text x="80" y="480" font-size="14" font-weight="700" fill="#1f2937">第 3 步，权重 γ²=0.81</text>
+<text x="80.0" y="500.0" font-size="12.5" fill="#374151"><tspan x="80.0" dy="0">路径 A：2.90+1×0.81=3.71；路径 B：0.00+6×0.81=4.86</tspan></text>
+<rect x="80" y="522.0" width="678" height="26.0" rx="7" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1"/>
+<text x="92" y="539.0" font-size="11.5" font-weight="700" fill="#4f46e5">→</text>
+<text x="110.0" y="539.0" font-size="11.8" fill="#1f2937" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace"><tspan x="110.0" dy="0">累计 G_A=3.71，G_B=4.86</tspan></text>
+<line x1="400.0" y1="566" x2="400.0" y2="583" stroke="#6366f1" stroke-width="2" marker-end="url(#arrowHeadAccent)"/>
+<rect x="24" y="586" width="752" height="112" rx="11" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3" filter="url(#cardShadow)"/>
+<circle cx="54" cy="612" r="14" fill="#4f46e5"/>
+<text x="54" y="616.5" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<text x="80" y="614" font-size="14" font-weight="700" fill="#1f2937">对照 LLM 的 50 个 token</text>
+<text x="80.0" y="634.0" font-size="12.5" fill="#374151"><tspan x="80.0" dy="0">末位 R=+1 的权重是 0.9^49≈0.0057，几乎被折没；若 γ=1，50 个 token 权重全为 1，这一分变成平均主义</tspan></text>
+<rect x="80" y="656.0" width="678" height="26.0" rx="7" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1"/>
+<text x="92" y="673.0" font-size="11.5" font-weight="700" fill="#4f46e5">→</text>
+<text x="110.0" y="673.0" font-size="11.8" fill="#1f2937" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace"><tspan x="110.0" dy="0">稀疏信号在 γ&lt;1 时被压扁，在 γ=1 时被摊平</tspan></text>
+<line x1="400.0" y1="700" x2="400.0" y2="717" stroke="#6366f1" stroke-width="2" marker-end="url(#arrowHeadAccent)"/>
+<rect x="24" y="720" width="752" height="64" rx="11" fill="#ecfdf5" stroke="#059669" stroke-width="1.4" filter="url(#cardShadow)"/>
+<rect x="24" y="720" width="6" height="64" rx="3" fill="#059669"/>
+<rect x="42" y="732" width="66" height="20" rx="6" fill="#059669"/>
+<text x="75" y="746" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">OUTPUT</text>
+<text x="118" y="746" font-size="13.5" font-weight="700" fill="#047857">输出</text>
+<text x="118.0" y="767.0" font-size="12.5" fill="#1f2937" font-weight="500"><tspan x="118.0" dy="0">选 B（4.86 &gt; 3.71）；LLM 端要解决的是同一分钱该记在哪个 token 头上的信用分配问题</tspan></text>
+</svg>
