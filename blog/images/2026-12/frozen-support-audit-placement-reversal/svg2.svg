@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="388" viewBox="0 0 820 388" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif">
+<defs>
+<filter id="cardShadow" x="-4%" y="-4%" width="108%" height="112%">
+<feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.06"/>
+</filter>
+<marker id="arrowHead" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M 1 1 L 9 5 L 1 9 z" fill="#94a3b8"/>
+</marker>
+<marker id="arrowHeadAccent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M 1 1 L 9 5 L 1 9 z" fill="#4f46e5"/>
+</marker>
+</defs>
+<rect x="1" y="1" width="818" height="386" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<path d="M 15 2 H 805 A 13 13 0 0 1 818 15 V 78 H 2 V 15 A 13 13 0 0 1 15 2 Z" fill="#f8fafc"/>
+<line x1="2" y1="78" x2="818" y2="78" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="20" y="19" width="4" height="42" rx="2" fill="#4f46e5"/>
+<text x="34" y="39" font-size="18" font-weight="700" fill="#1f2937">同一多重集，两种落点：谁在被漏掉</text>
+<text x="34" y="61" font-size="12.5" fill="#6b7280">数值为示意走查口径，用于展示反转方向</text>
+<rect x="726" y="22" width="72" height="24" rx="12" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1"/>
+<text x="762.0" y="38" font-size="11.5" font-weight="600" fill="#4f46e5" text-anchor="middle">多维对比</text>
+<rect x="24.0" y="94" width="10" height="10" rx="3" fill="#4f46e5"/>
+<text x="39.0" y="103.5" font-size="11.5" font-weight="600" fill="#374151">池化AUC(相对)</text>
+<rect x="142.5" y="94" width="10" height="10" rx="3" fill="#0284c7"/>
+<text x="157.5" y="103.5" font-size="11.5" font-weight="600" fill="#374151">稠密污染召回(%)</text>
+<rect x="269.3" y="94" width="10" height="10" rx="3" fill="#059669"/>
+<text x="284.3" y="103.5" font-size="11.5" font-weight="600" fill="#374151">稀有干净误干预(%)</text>
+<rect x="407.6" y="94" width="10" height="10" rx="3" fill="#d97706"/>
+<text x="422.6" y="103.5" font-size="11.5" font-weight="600" fill="#374151">校准后召回差(pp)</text>
+<rect x="24" y="126" width="772" height="114" rx="11" fill="#eef2ff" stroke="#4f46e5" stroke-width="1.8" filter="url(#cardShadow)"/>
+<text x="38" y="151" font-size="14" font-weight="700" fill="#1f2937">随机放置臂</text>
+<rect x="38" y="159" width="58" height="18" rx="9" fill="#4f46e5"/>
+<text x="67" y="171.5" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">综合优胜</text>
+<text x="38.0" y="189.0" font-size="11.2" fill="#64748b"><tspan x="38.0" dy="0">扰动按支撑占比铺开，稀有区也吃到</tspan><tspan x="38.0" dy="15.5">40条污染</tspan></text>
+<line x1="240" y1="136" x2="240" y2="230" stroke="#e2e8f0" stroke-width="1"/>
+<text x="254" y="151.5" font-size="11.5" fill="#64748b">池化AUC(相对)</text>
+<rect x="366" y="141.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="141.0" width="308.9" height="13" rx="4" fill="#4f46e5" opacity="0.78"/>
+<text x="704" y="151.5" font-size="11.8" font-weight="500" fill="#1f2937">81</text>
+<text x="254" y="175.5" font-size="11.5" fill="#64748b">稠密污染召回(%)</text>
+<rect x="366" y="165.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="165.0" width="328.0" height="13" rx="4" fill="#0284c7" opacity="1.0"/>
+<text x="704" y="175.5" font-size="11.8" font-weight="700" fill="#0284c7">★ 85</text>
+<text x="254" y="199.5" font-size="11.5" fill="#64748b">稀有干净误干预(%)</text>
+<rect x="366" y="189.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="189.0" width="328.0" height="13" rx="4" fill="#059669" opacity="1.0"/>
+<text x="704" y="199.5" font-size="11.8" font-weight="700" fill="#059669">★ 10</text>
+<text x="254" y="223.5" font-size="11.5" fill="#64748b">校准后召回差(pp)</text>
+<rect x="366" y="213.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="213.0" width="13.1" height="13" rx="4" fill="#d97706" opacity="1.0"/>
+<text x="704" y="223.5" font-size="11.8" font-weight="700" fill="#d97706">★</text>
+<rect x="24" y="252" width="772" height="114" rx="11" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.1" filter="url(#cardShadow)"/>
+<text x="38" y="277" font-size="14" font-weight="700" fill="#1f2937">稠密放置臂</text>
+<text x="38.0" y="295.0" font-size="11.2" fill="#64748b"><tspan x="38.0" dy="0">扰动全压进稠密区，检测器更自信但</tspan><tspan x="38.0" dy="15.5">漏掉更多真污染</tspan></text>
+<line x1="240" y1="262" x2="240" y2="356" stroke="#e2e8f0" stroke-width="1"/>
+<text x="254" y="277.5" font-size="11.5" fill="#64748b">池化AUC(相对)</text>
+<rect x="366" y="267.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="267.0" width="328.0" height="13" rx="4" fill="#4f46e5" opacity="1.0"/>
+<text x="704" y="277.5" font-size="11.8" font-weight="700" fill="#4f46e5">★ 86</text>
+<text x="254" y="301.5" font-size="11.5" fill="#64748b">稠密污染召回(%)</text>
+<rect x="366" y="291.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="291.0" width="308.7" height="13" rx="4" fill="#0284c7" opacity="0.78"/>
+<text x="704" y="301.5" font-size="11.8" font-weight="500" fill="#1f2937">80</text>
+<text x="254" y="325.5" font-size="11.5" fill="#64748b">稀有干净误干预(%)</text>
+<rect x="366" y="315.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="315.0" width="328.0" height="13" rx="4" fill="#059669" opacity="1.0"/>
+<text x="704" y="325.5" font-size="11.8" font-weight="700" fill="#059669">★ 10</text>
+<text x="254" y="349.5" font-size="11.5" fill="#64748b">校准后召回差(pp)</text>
+<rect x="366" y="339.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="339.0" width="328.0" height="13" rx="4" fill="#d97706" opacity="0.78"/>
+<text x="704" y="349.5" font-size="11.8" font-weight="500" fill="#1f2937">-5</text>
+</svg>
