@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="530" viewBox="0 0 840 530" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="564" viewBox="0 0 840 564" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif">
 <defs>
 <filter id="cardShadow" x="-4%" y="-4%" width="108%" height="112%">
 <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.06"/>
@@ -10,55 +10,55 @@
 <path d="M 1 1 L 9 5 L 1 9 z" fill="#4f46e5"/>
 </marker>
 </defs>
-<rect x="1" y="1" width="838" height="528" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="1" y="1" width="838" height="562" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
 <path d="M 15 2 H 825 A 13 13 0 0 1 838 15 V 78 H 2 V 15 A 13 13 0 0 1 15 2 Z" fill="#f8fafc"/>
 <line x1="2" y1="78" x2="838" y2="78" stroke="#e2e8f0" stroke-width="1"/>
 <rect x="20" y="19" width="4" height="42" rx="2" fill="#4f46e5"/>
-<text x="34" y="39" font-size="18" font-weight="700" fill="#1f2937">Prefill 与 Decode 的瓶颈切换</text>
-<text x="34" y="61" font-size="12.5" fill="#6b7280">同一张卡，两个阶段撞的是不同的墙</text>
+<text x="34" y="39" font-size="18" font-weight="700" fill="#1f2937">一次对话请求在 GPU 上的两段旅程</text>
+<text x="34" y="61" font-size="12.5" fill="#6b7280">同一个 7B 模型，前半段缺算力，后半段缺带宽</text>
 <rect x="725" y="22" width="93" height="24" rx="12" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1"/>
 <text x="771.5" y="38" font-size="11.5" font-weight="600" fill="#4f46e5" text-anchor="middle">架构与数据流</text>
-<rect x="24.0" y="104.0" width="233.3" height="139.0" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" filter="url(#cardShadow)"/>
+<rect x="24.0" y="104.0" width="233.3" height="156.0" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" filter="url(#cardShadow)"/>
 <rect x="36.0" y="116.0" width="26" height="20" rx="6" fill="#475569"/>
 <text x="49.0" y="130.0" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">01</text>
 <rect x="201.3" y="116.0" width="44.0" height="20" rx="10" fill="#e2e8f0"/>
 <text x="223.3" y="129.5" font-size="10.5" font-weight="600" fill="#334155" text-anchor="middle">输入</text>
 <text x="36.0" y="156.0" font-size="13.8" fill="#1f2937" font-weight="700"><tspan x="36.0" dy="0">输入提示词</tspan></text>
-<text x="36.0" y="179.0" font-size="12.0" fill="#374151"><tspan x="36.0" dy="0">一次送入 L 个 token，序列内并行</tspan></text>
-<line x1="260.3" y1="173.5" x2="298.3" y2="173.5" stroke="#6366f1" stroke-width="2" marker-end="url(#arrowHeadAccent)"/>
-<rect x="303.3" y="104.0" width="233.3" height="139.0" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" filter="url(#cardShadow)"/>
-<rect x="315.3" y="116.0" width="26" height="20" rx="6" fill="#475569"/>
+<text x="36.0" y="179.0" font-size="12.0" fill="#374151"><tspan x="36.0" dy="0">N 个 token 一次性送入，长度 N 直接</tspan><tspan x="36.0" dy="17.0">决定这一步的矩阵规模</tspan></text>
+<line x1="260.3" y1="182.0" x2="298.3" y2="182.0" stroke="#6366f1" stroke-width="2" marker-end="url(#arrowHeadAccent)"/>
+<rect x="303.3" y="104.0" width="233.3" height="156.0" rx="12" fill="#eef2ff" stroke="#6366f1" stroke-width="2" filter="url(#cardShadow)"/>
+<rect x="315.3" y="116.0" width="26" height="20" rx="6" fill="#4f46e5"/>
 <text x="328.3" y="130.0" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">02</text>
-<rect x="434.9" y="116.0" width="89.8" height="20" rx="10" fill="#e2e8f0"/>
-<text x="479.8" y="129.5" font-size="10.5" font-weight="600" fill="#334155" text-anchor="middle">Compute-Bound</text>
-<text x="315.3" y="156.0" font-size="13.8" fill="#1f2937" font-weight="700"><tspan x="315.3" dy="0">Prefill 矩阵×矩阵</tspan></text>
-<text x="315.3" y="179.0" font-size="12.0" fill="#374151"><tspan x="315.3" dy="0">权重被整段复用，算术强度≈L，通常</tspan><tspan x="315.3" dy="17.0">超过 150</tspan></text>
-<line x1="539.7" y1="173.5" x2="577.7" y2="173.5" stroke="#6366f1" stroke-width="2" marker-end="url(#arrowHeadAccent)"/>
-<rect x="582.7" y="104.0" width="233.3" height="139.0" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" filter="url(#cardShadow)"/>
+<rect x="468.7" y="116.0" width="56.0" height="20" rx="10" fill="#dbeafe"/>
+<text x="496.7" y="129.5" font-size="10.5" font-weight="600" fill="#1d4ed8" text-anchor="middle">计算密集</text>
+<text x="315.3" y="156.0" font-size="13.8" fill="#1f2937" font-weight="700"><tspan x="315.3" dy="0">Prefill 阶段</tspan></text>
+<text x="315.3" y="179.0" font-size="12.0" fill="#374151"><tspan x="315.3" dy="0">矩阵乘矩阵，N 个 token 并行计算，</tspan><tspan x="315.3" dy="17.0">算术强度随 N 上升，落在 Roofline</tspan><tspan x="315.3" dy="17.0">拐点右侧</tspan></text>
+<line x1="539.7" y1="182.0" x2="577.7" y2="182.0" stroke="#6366f1" stroke-width="2" marker-end="url(#arrowHeadAccent)"/>
+<rect x="582.7" y="104.0" width="233.3" height="156.0" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" filter="url(#cardShadow)"/>
 <rect x="594.7" y="116.0" width="26" height="20" rx="6" fill="#475569"/>
 <text x="607.7" y="130.0" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">03</text>
 <rect x="760.0" y="116.0" width="44.0" height="20" rx="10" fill="#e2e8f0"/>
 <text x="782.0" y="129.5" font-size="10.5" font-weight="600" fill="#334155" text-anchor="middle">显存</text>
-<text x="594.7" y="156.0" font-size="13.8" fill="#1f2937" font-weight="700"><tspan x="594.7" dy="0">写 KV Cache</tspan></text>
-<text x="594.7" y="179.0" font-size="12.0" fill="#374151"><tspan x="594.7" dy="0">K/V 张量落显存，序列越长占得越多</tspan></text>
-<path d="M 699.3 245.0 V 271.0 H 280.3 V 295.0" fill="none" stroke="#6366f1" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#arrowHeadAccent)"/>
-<rect x="163.7" y="299.0" width="233.3" height="139.0" rx="12" fill="#eef2ff" stroke="#6366f1" stroke-width="2" filter="url(#cardShadow)"/>
-<rect x="175.7" y="311.0" width="26" height="20" rx="6" fill="#4f46e5"/>
-<text x="188.7" y="325.0" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">04</text>
-<rect x="300.9" y="311.0" width="84.1" height="20" rx="10" fill="#dbeafe"/>
-<text x="342.9" y="324.5" font-size="10.5" font-weight="600" fill="#1d4ed8" text-anchor="middle">Memory-Bound</text>
-<text x="175.7" y="351.0" font-size="13.8" fill="#1f2937" font-weight="700"><tspan x="175.7" dy="0">Decode 矩阵×向量</tspan></text>
-<text x="175.7" y="374.0" font-size="12.0" fill="#374151"><tspan x="175.7" dy="0">每步只生成 1 token/batch，权重与</tspan><tspan x="175.7" dy="17.0">KV 被反复搬运</tspan></text>
-<line x1="400.0" y1="368.5" x2="438.0" y2="368.5" stroke="#6366f1" stroke-width="2" marker-end="url(#arrowHeadAccent)"/>
-<rect x="443.0" y="299.0" width="233.3" height="139.0" rx="12" fill="#eef2ff" stroke="#6366f1" stroke-width="2" filter="url(#cardShadow)"/>
-<rect x="455.0" y="311.0" width="26" height="20" rx="6" fill="#4f46e5"/>
-<text x="468.0" y="325.0" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">05</text>
-<rect x="620.3" y="311.0" width="44.0" height="20" rx="10" fill="#dbeafe"/>
-<text x="642.3" y="324.5" font-size="10.5" font-weight="600" fill="#1d4ed8" text-anchor="middle">判据</text>
-<text x="455.0" y="351.0" font-size="13.8" fill="#1f2937" font-weight="700"><tspan x="455.0" dy="0">Roofline 拐点</tspan></text>
-<text x="455.0" y="374.0" font-size="12.0" fill="#374151"><tspan x="455.0" dy="0">80GB/2TB/s/300TFLOPS 的拐点约</tspan><tspan x="455.0" dy="17.0">150 FLOPs/Byte</tspan></text>
-<rect x="24" y="464.0" width="792" height="42.0" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
-<rect x="36" y="474.0" width="66" height="22" rx="6" fill="#4f46e5"/>
-<text x="69" y="489.0" font-size="11.5" font-weight="700" fill="#ffffff" text-anchor="middle">核心结论</text>
-<text x="114.0" y="489.0" font-size="12.5" fill="#1f2937" font-weight="500"><tspan x="114.0" dy="0">Prefill 看算力，Decode 看带宽；拐点 150 决定优化优先级</tspan></text>
+<text x="594.7" y="156.0" font-size="13.8" fill="#1f2937" font-weight="700"><tspan x="594.7" dy="0">写出 KV Cache</tspan></text>
+<text x="594.7" y="179.0" font-size="12.0" fill="#374151"><tspan x="594.7" dy="0">每 token 每层存 K 与 V，7B FP16</tspan><tspan x="594.7" dy="17.0">约 0.5MB 每 token，随上下文线性膨</tspan><tspan x="594.7" dy="17.0">胀</tspan></text>
+<path d="M 699.3 262.0 V 288.0 H 280.3 V 312.0" fill="none" stroke="#6366f1" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#arrowHeadAccent)"/>
+<rect x="163.7" y="316.0" width="233.3" height="156.0" rx="12" fill="#eef2ff" stroke="#6366f1" stroke-width="2" filter="url(#cardShadow)"/>
+<rect x="175.7" y="328.0" width="26" height="20" rx="6" fill="#4f46e5"/>
+<text x="188.7" y="342.0" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">04</text>
+<rect x="329.0" y="328.0" width="56.0" height="20" rx="10" fill="#dbeafe"/>
+<text x="357.0" y="341.5" font-size="10.5" font-weight="600" fill="#1d4ed8" text-anchor="middle">带宽受限</text>
+<text x="175.7" y="368.0" font-size="13.8" fill="#1f2937" font-weight="700"><tspan x="175.7" dy="0">Decode 阶段</tspan></text>
+<text x="175.7" y="391.0" font-size="12.0" fill="#374151"><tspan x="175.7" dy="0">每次只算 1 个新 token，矩阵乘向量</tspan><tspan x="175.7" dy="17.0">，14GB 权重被完整搬一遍，落在拐点</tspan><tspan x="175.7" dy="17.0">左侧</tspan></text>
+<line x1="400.0" y1="394.0" x2="438.0" y2="394.0" stroke="#6366f1" stroke-width="2" marker-end="url(#arrowHeadAccent)"/>
+<rect x="443.0" y="316.0" width="233.3" height="156.0" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" filter="url(#cardShadow)"/>
+<rect x="455.0" y="328.0" width="26" height="20" rx="6" fill="#475569"/>
+<text x="468.0" y="342.0" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">05</text>
+<rect x="620.3" y="328.0" width="44.0" height="20" rx="10" fill="#e2e8f0"/>
+<text x="642.3" y="341.5" font-size="10.5" font-weight="600" fill="#334155" text-anchor="middle">循环</text>
+<text x="455.0" y="368.0" font-size="13.8" fill="#1f2937" font-weight="700"><tspan x="455.0" dy="0">采样与回填</tspan></text>
+<text x="455.0" y="391.0" font-size="12.0" fill="#374151"><tspan x="455.0" dy="0">采样出的新 token 追加进 KV Cache，</tspan><tspan x="455.0" dy="17.0">循环回到 Decode 直到结束符</tspan></text>
+<rect x="24" y="498.0" width="792" height="42.0" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<rect x="36" y="508.0" width="66" height="22" rx="6" fill="#4f46e5"/>
+<text x="69" y="523.0" font-size="11.5" font-weight="700" fill="#ffffff" text-anchor="middle">核心结论</text>
+<text x="114.0" y="523.0" font-size="12.5" fill="#1f2937" font-weight="500"><tspan x="114.0" dy="0">Prefill 缺算力、Decode 缺带宽，两条优化路线从这一步开始分岔</tspan></text>
 </svg>
