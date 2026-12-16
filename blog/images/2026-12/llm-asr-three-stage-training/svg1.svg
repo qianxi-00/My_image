@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="371" viewBox="0 0 840 371" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif">
+<defs>
+<filter id="cardShadow" x="-4%" y="-4%" width="108%" height="112%">
+<feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.06"/>
+</filter>
+<marker id="arrowHead" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M 1 1 L 9 5 L 1 9 z" fill="#94a3b8"/>
+</marker>
+<marker id="arrowHeadAccent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M 1 1 L 9 5 L 1 9 z" fill="#4f46e5"/>
+</marker>
+</defs>
+<rect x="1" y="1" width="838" height="369" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<path d="M 15 2 H 825 A 13 13 0 0 1 838 15 V 78 H 2 V 15 A 13 13 0 0 1 15 2 Z" fill="#f8fafc"/>
+<line x1="2" y1="78" x2="838" y2="78" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="20" y="19" width="4" height="42" rx="2" fill="#4f46e5"/>
+<text x="34" y="39" font-size="18" font-weight="700" fill="#1f2937">LLM-ASR 三段训练流水线</text>
+<text x="34" y="61" font-size="12.5" fill="#6b7280">编码器 CTC 预训练 → 适配器与解码器 SFT → 解码器 GRPO 后训练</text>
+<rect x="725" y="22" width="93" height="24" rx="12" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1"/>
+<text x="771.5" y="38" font-size="11.5" font-weight="600" fill="#4f46e5" text-anchor="middle">架构与数据流</text>
+<rect x="24.0" y="104.0" width="171.0" height="175.0" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" filter="url(#cardShadow)"/>
+<rect x="36.0" y="116.0" width="26" height="20" rx="6" fill="#475569"/>
+<text x="49.0" y="130.0" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">01</text>
+<rect x="139.0" y="116.0" width="44.0" height="20" rx="10" fill="#e2e8f0"/>
+<text x="161.0" y="129.5" font-size="10.5" font-weight="600" fill="#334155" text-anchor="middle">输入</text>
+<text x="36.0" y="156.0" font-size="13.8" fill="#1f2937" font-weight="700"><tspan x="36.0" dy="0">阶段一 编码器 CTC 预</tspan><tspan x="36.0" dy="19.0">训练</tspan></text>
+<text x="36.0" y="198.0" font-size="12.0" fill="#374151"><tspan x="36.0" dy="0">音频切帧后送入声学编码器</tspan><tspan x="36.0" dy="17.0">，用 CTC 损失学出帧与词</tspan><tspan x="36.0" dy="17.0">元之间的单调对齐</tspan></text>
+<line x1="198.0" y1="191.5" x2="226.0" y2="191.5" stroke="#6366f1" stroke-width="2" marker-end="url(#arrowHeadAccent)"/>
+<rect x="231.0" y="104.0" width="171.0" height="175.0" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" filter="url(#cardShadow)"/>
+<rect x="243.0" y="116.0" width="26" height="20" rx="6" fill="#475569"/>
+<text x="256.0" y="130.0" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">02</text>
+<rect x="346.0" y="116.0" width="44.0" height="20" rx="10" fill="#e2e8f0"/>
+<text x="368.0" y="129.5" font-size="10.5" font-weight="600" fill="#334155" text-anchor="middle">投影</text>
+<text x="243.0" y="156.0" font-size="13.8" fill="#1f2937" font-weight="700"><tspan x="243.0" dy="0">阶段二 适配器与解码器</tspan><tspan x="243.0" dy="19.0">SFT</tspan></text>
+<text x="243.0" y="198.0" font-size="12.0" fill="#374151"><tspan x="243.0" dy="0">适配器把编码器隐维投到语</tspan><tspan x="243.0" dy="17.0">言模型隐维，监督微调让解</tspan><tspan x="243.0" dy="17.0">码器学会转写与改写</tspan></text>
+<line x1="405.0" y1="191.5" x2="433.0" y2="191.5" stroke="#6366f1" stroke-width="2" marker-end="url(#arrowHeadAccent)"/>
+<rect x="438.0" y="104.0" width="171.0" height="175.0" rx="12" fill="#eef2ff" stroke="#6366f1" stroke-width="2" filter="url(#cardShadow)"/>
+<rect x="450.0" y="116.0" width="26" height="20" rx="6" fill="#4f46e5"/>
+<text x="463.0" y="130.0" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">03</text>
+<rect x="553.0" y="116.0" width="44.0" height="20" rx="10" fill="#dbeafe"/>
+<text x="575.0" y="129.5" font-size="10.5" font-weight="600" fill="#1d4ed8" text-anchor="middle">强化</text>
+<text x="450.0" y="156.0" font-size="13.8" fill="#1f2937" font-weight="700"><tspan x="450.0" dy="0">阶段三 解码器 GRPO 后</tspan><tspan x="450.0" dy="19.0">训练</tspan></text>
+<text x="450.0" y="198.0" font-size="12.0" fill="#374151"><tspan x="450.0" dy="0">同一音频采一组假设，按词</tspan><tspan x="450.0" dy="17.0">错误率算奖励并在组内标准</tspan><tspan x="450.0" dy="17.0">化，梯度只落在解码器</tspan></text>
+<line x1="612.0" y1="191.5" x2="640.0" y2="191.5" stroke="#6366f1" stroke-width="2" marker-end="url(#arrowHeadAccent)"/>
+<rect x="645.0" y="104.0" width="171.0" height="175.0" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" filter="url(#cardShadow)"/>
+<rect x="657.0" y="116.0" width="26" height="20" rx="6" fill="#475569"/>
+<text x="670.0" y="130.0" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">04</text>
+<rect x="760.0" y="116.0" width="44.0" height="20" rx="10" fill="#e2e8f0"/>
+<text x="782.0" y="129.5" font-size="10.5" font-weight="600" fill="#334155" text-anchor="middle">输出</text>
+<text x="657.0" y="156.0" font-size="13.8" fill="#1f2937" font-weight="700"><tspan x="657.0" dy="0">阶段四 榜单评测</tspan></text>
+<text x="657.0" y="179.0" font-size="12.0" fill="#374151"><tspan x="657.0" dy="0">在英文识别的 1B 参数档位</tspan><tspan x="657.0" dy="17.0">比较词错误率，同时记录每</tspan><tspan x="657.0" dy="17.0">一步冻结与更新的参数范围</tspan></text>
+<rect x="24" y="305.0" width="792" height="42.0" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<rect x="36" y="315.0" width="66" height="22" rx="6" fill="#4f46e5"/>
+<text x="69" y="330.0" font-size="11.5" font-weight="700" fill="#ffffff" text-anchor="middle">核心结论</text>
+<text x="114.0" y="330.0" font-size="12.5" fill="#1f2937" font-weight="500"><tspan x="114.0" dy="0">三段训练各自只动一部分参数，错误率的改善来自对齐方式的切换与解码器策略的配合，而非单点堆参数。</tspan></text>
+</svg>
