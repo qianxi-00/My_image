@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="202" viewBox="0 0 720 202" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif">
+<defs>
+<filter id="cardShadow" x="-4%" y="-4%" width="108%" height="112%">
+<feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.06"/>
+</filter>
+<marker id="arrowHead" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M 1 1 L 9 5 L 1 9 z" fill="#94a3b8"/>
+</marker>
+<marker id="arrowHeadAccent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M 1 1 L 9 5 L 1 9 z" fill="#4f46e5"/>
+</marker>
+</defs>
+<rect x="1" y="1" width="718" height="200" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<path d="M 15 2 H 705 A 13 13 0 0 1 718 15 V 78 H 2 V 15 A 13 13 0 0 1 15 2 Z" fill="#f8fafc"/>
+<line x1="2" y1="78" x2="718" y2="78" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="20" y="19" width="4" height="42" rx="2" fill="#4f46e5"/>
+<text x="34" y="39" font-size="18" font-weight="700" fill="#1f2937">相机说它在半米外，机械臂问往哪伸手</text>
+<text x="34" y="61" font-size="12.5" fill="#6b7280">相机账本（相机系）（据原文表格自绘）</text>
+<rect x="626" y="22" width="72" height="24" rx="12" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1"/>
+<text x="662.0" y="38" font-size="11.5" font-weight="600" fill="#4f46e5" text-anchor="middle">数据对比</text>
+<rect x="236" y="103" width="386" height="20" rx="5" fill="#f1f5f9"/>
+<text x="24" y="117" font-size="13" fill="#374151">「0.50 m」这句话</text>
+<rect x="236" y="103" width="386.0" height="20" rx="5" fill="#6366f1" opacity="0.95"/>
+<text x="630.0" y="117" font-size="12.5" font-weight="600" fill="#1f2937">0.5</text>
+<rect x="236" y="141" width="386" height="20" rx="5" fill="#f1f5f9"/>
+<text x="24" y="155" font-size="13" fill="#374151">红方块这个点</text>
+<rect x="236" y="141" width="4.0" height="20" rx="5" fill="#6366f1" opacity="0.90"/>
+<text x="248.0" y="155" font-size="12.5" font-weight="600" fill="#1f2937">0</text>
+</svg>
