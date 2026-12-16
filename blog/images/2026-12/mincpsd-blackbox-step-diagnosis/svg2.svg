@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="808" viewBox="0 0 800 808" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif">
+<defs>
+<filter id="cardShadow" x="-4%" y="-4%" width="108%" height="112%">
+<feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.06"/>
+</filter>
+<marker id="arrowHead" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M 1 1 L 9 5 L 1 9 z" fill="#94a3b8"/>
+</marker>
+<marker id="arrowHeadAccent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M 1 1 L 9 5 L 1 9 z" fill="#4f46e5"/>
+</marker>
+</defs>
+<rect x="1" y="1" width="798" height="806" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<path d="M 15 2 H 785 A 13 13 0 0 1 798 15 V 78 H 2 V 15 A 13 13 0 0 1 15 2 Z" fill="#f8fafc"/>
+<line x1="2" y1="78" x2="798" y2="78" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="20" y="19" width="4" height="42" rx="2" fill="#4f46e5"/>
+<text x="34" y="39" font-size="18" font-weight="700" fill="#1f2937">一个 token 上的对比校准走查</text>
+<text x="34" y="61" font-size="12.5" fill="#6b7280">候选三 token 的对数概率如何变成自教师目标</text>
+<rect x="706" y="22" width="72" height="24" rx="12" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1"/>
+<text x="742.0" y="38" font-size="11.5" font-weight="600" fill="#4f46e5" text-anchor="middle">实例推演</text>
+<rect x="24" y="98" width="752" height="64" rx="11" fill="#f0f9ff" stroke="#0284c7" stroke-width="1.4" filter="url(#cardShadow)"/>
+<rect x="24" y="98" width="6" height="64" rx="3" fill="#0284c7"/>
+<rect x="42" y="110" width="60" height="20" rx="6" fill="#0284c7"/>
+<text x="72" y="124" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">INPUT</text>
+<text x="112" y="124" font-size="13.5" font-weight="700" fill="#0369a1">输入</text>
+<text x="112.0" y="145.0" font-size="12.5" fill="#1f2937"><tspan x="112.0" dy="0">带提示对数概率 [-1.2, -2.4, -3.0]；安慰剂 [-1.0, -1.6, -2.0]；学生无引导 [-1.5, -1.5, -1.2]</tspan></text>
+<line x1="400.0" y1="164" x2="400.0" y2="181" stroke="#6366f1" stroke-width="2" marker-end="url(#arrowHeadAccent)"/>
+<rect x="24" y="184" width="752" height="112" rx="11" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3" filter="url(#cardShadow)"/>
+<circle cx="54" cy="210" r="14" fill="#4f46e5"/>
+<text x="54" y="214.5" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<text x="80" y="212" font-size="14" font-weight="700" fill="#1f2937">两路 softmax</text>
+<text x="80.0" y="232.0" font-size="12.5" fill="#374151"><tspan x="80.0" dy="0">分别把带提示与带安慰剂的对数概率归一化成分布</tspan></text>
+<rect x="80" y="254.0" width="678" height="26.0" rx="7" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1"/>
+<text x="92" y="271.0" font-size="11.5" font-weight="700" fill="#4f46e5">→</text>
+<text x="110.0" y="271.0" font-size="11.8" fill="#1f2937" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace"><tspan x="110.0" dy="0">带提示 [0.682, 0.205, 0.113]；安慰剂 [0.522, 0.286, 0.192]</tspan></text>
+<line x1="400.0" y1="298" x2="400.0" y2="315" stroke="#6366f1" stroke-width="2" marker-end="url(#arrowHeadAccent)"/>
+<rect x="24" y="318" width="752" height="112" rx="11" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3" filter="url(#cardShadow)"/>
+<circle cx="54" cy="344" r="14" fill="#4f46e5"/>
+<text x="54" y="348.5" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<text x="80" y="346" font-size="14" font-weight="700" fill="#1f2937">逐项取比值</text>
+<text x="80.0" y="366.0" font-size="12.5" fill="#374151"><tspan x="80.0" dy="0">带提示除以安慰剂，剥掉提示造成的整体分布漂移</tspan></text>
+<rect x="80" y="388.0" width="678" height="26.0" rx="7" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1"/>
+<text x="92" y="405.0" font-size="11.5" font-weight="700" fill="#4f46e5">→</text>
+<text x="110.0" y="405.0" font-size="11.8" fill="#1f2937" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace"><tspan x="110.0" dy="0">[1.306, 0.717, 0.588]</tspan></text>
+<line x1="400.0" y1="432" x2="400.0" y2="449" stroke="#6366f1" stroke-width="2" marker-end="url(#arrowHeadAccent)"/>
+<rect x="24" y="452" width="752" height="112" rx="11" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3" filter="url(#cardShadow)"/>
+<circle cx="54" cy="478" r="14" fill="#4f46e5"/>
+<text x="54" y="482.5" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<text x="80" y="480" font-size="14" font-weight="700" fill="#1f2937">重新归一化</text>
+<text x="80.0" y="500.0" font-size="12.5" fill="#374151"><tspan x="80.0" dy="0">三项比值之和为 2.611，除以它得到目标分布</tspan></text>
+<rect x="80" y="522.0" width="678" height="26.0" rx="7" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1"/>
+<text x="92" y="539.0" font-size="11.5" font-weight="700" fill="#4f46e5">→</text>
+<text x="110.0" y="539.0" font-size="11.8" fill="#1f2937" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace"><tspan x="110.0" dy="0">p_cal = [0.500, 0.275, 0.225]</tspan></text>
+<line x1="400.0" y1="566" x2="400.0" y2="583" stroke="#6366f1" stroke-width="2" marker-end="url(#arrowHeadAccent)"/>
+<rect x="24" y="586" width="752" height="112" rx="11" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3" filter="url(#cardShadow)"/>
+<circle cx="54" cy="612" r="14" fill="#4f46e5"/>
+<text x="54" y="616.5" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<text x="80" y="614" font-size="14" font-weight="700" fill="#1f2937">与学生无引导分布算 KL</text>
+<text x="80.0" y="634.0" font-size="12.5" fill="#374151"><tspan x="80.0" dy="0">学生分布 [0.299, 0.299, 0.403] 对 p_cal 求 KL</tspan></text>
+<rect x="80" y="656.0" width="678" height="26.0" rx="7" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1"/>
+<text x="92" y="673.0" font-size="11.5" font-weight="700" fill="#4f46e5">→</text>
+<text x="110.0" y="673.0" font-size="11.8" fill="#1f2937" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace"><tspan x="110.0" dy="0">KL 约 0.104 nats</tspan></text>
+<line x1="400.0" y1="700" x2="400.0" y2="717" stroke="#6366f1" stroke-width="2" marker-end="url(#arrowHeadAccent)"/>
+<rect x="24" y="720" width="752" height="64" rx="11" fill="#ecfdf5" stroke="#059669" stroke-width="1.4" filter="url(#cardShadow)"/>
+<rect x="24" y="720" width="6" height="64" rx="3" fill="#059669"/>
+<rect x="42" y="732" width="66" height="20" rx="6" fill="#059669"/>
+<text x="75" y="746" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">OUTPUT</text>
+<text x="118" y="746" font-size="13.5" font-weight="700" fill="#047857">输出</text>
+<text x="118.0" y="767.0" font-size="12.5" fill="#1f2937" font-weight="500"><tspan x="118.0" dy="0">该位置目标 p_cal = [0.500, 0.275, 0.225]，偏好从第三个候选反转到第一个</tspan></text>
+</svg>
