@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="547" viewBox="0 0 840 547" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif">
+<defs>
+<filter id="cardShadow" x="-4%" y="-4%" width="108%" height="112%">
+<feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.06"/>
+</filter>
+<marker id="arrowHead" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M 1 1 L 9 5 L 1 9 z" fill="#94a3b8"/>
+</marker>
+<marker id="arrowHeadAccent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M 1 1 L 9 5 L 1 9 z" fill="#4f46e5"/>
+</marker>
+</defs>
+<rect x="1" y="1" width="838" height="545" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<path d="M 15 2 H 825 A 13 13 0 0 1 838 15 V 78 H 2 V 15 A 13 13 0 0 1 15 2 Z" fill="#f8fafc"/>
+<line x1="2" y1="78" x2="838" y2="78" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="20" y="19" width="4" height="42" rx="2" fill="#4f46e5"/>
+<text x="34" y="39" font-size="18" font-weight="700" fill="#1f2937">WaDi 一步蒸馏的数据流</text>
+<text x="34" y="61" font-size="12.5" fill="#6b7280">冻结教师 + 低秩旋转生成器 + 可训练 fake score，梯度只落角度矩阵</text>
+<rect x="725" y="22" width="93" height="24" rx="12" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1"/>
+<text x="771.5" y="38" font-size="11.5" font-weight="600" fill="#4f46e5" text-anchor="middle">架构与数据流</text>
+<rect x="24.0" y="104.0" width="233.3" height="156.0" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" filter="url(#cardShadow)"/>
+<rect x="36.0" y="116.0" width="26" height="20" rx="6" fill="#475569"/>
+<text x="49.0" y="130.0" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">01</text>
+<rect x="201.3" y="116.0" width="44.0" height="20" rx="10" fill="#e2e8f0"/>
+<text x="223.3" y="129.5" font-size="10.5" font-weight="600" fill="#334155" text-anchor="middle">参照</text>
+<text x="36.0" y="156.0" font-size="13.8" fill="#1f2937" font-weight="700"><tspan x="36.0" dy="0">教师参照</tspan></text>
+<text x="36.0" y="179.0" font-size="12.0" fill="#374151"><tspan x="36.0" dy="0">多步教师给出噪声预测 ε_real，作为</tspan><tspan x="36.0" dy="17.0">VSD 的参照项，全程不更新</tspan></text>
+<line x1="260.3" y1="182.0" x2="298.3" y2="182.0" stroke="#6366f1" stroke-width="2" marker-end="url(#arrowHeadAccent)"/>
+<rect x="303.3" y="104.0" width="233.3" height="156.0" rx="12" fill="#eef2ff" stroke="#6366f1" stroke-width="2" filter="url(#cardShadow)"/>
+<rect x="315.3" y="116.0" width="26" height="20" rx="6" fill="#4f46e5"/>
+<text x="328.3" y="130.0" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">02</text>
+<rect x="479.2" y="116.0" width="45.5" height="20" rx="10" fill="#dbeafe"/>
+<text x="501.9" y="129.5" font-size="10.5" font-weight="600" fill="#1d4ed8" text-anchor="middle">可训练</text>
+<text x="315.3" y="156.0" font-size="13.8" fill="#1f2937" font-weight="700"><tspan x="315.3" dy="0">低秩旋转生成</tspan></text>
+<text x="315.3" y="179.0" font-size="12.0" fill="#374151"><tspan x="315.3" dy="0">冻结 W0 乘上 R = exp((Θ − Θ^T)/2)</tspan><tspan x="315.3" dy="17.0">得到 W，一步生成 x0</tspan></text>
+<line x1="539.7" y1="182.0" x2="577.7" y2="182.0" stroke="#6366f1" stroke-width="2" marker-end="url(#arrowHeadAccent)"/>
+<rect x="582.7" y="104.0" width="233.3" height="156.0" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" filter="url(#cardShadow)"/>
+<rect x="594.7" y="116.0" width="26" height="20" rx="6" fill="#475569"/>
+<text x="607.7" y="130.0" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">03</text>
+<rect x="760.0" y="116.0" width="44.0" height="20" rx="10" fill="#e2e8f0"/>
+<text x="782.0" y="129.5" font-size="10.5" font-weight="600" fill="#334155" text-anchor="middle">前向</text>
+<text x="594.7" y="156.0" font-size="13.8" fill="#1f2937" font-weight="700"><tspan x="594.7" dy="0">加噪与双预测</tspan></text>
+<text x="594.7" y="179.0" font-size="12.0" fill="#374151"><tspan x="594.7" dy="0">x_t = α_t x0 + σ_t ε 分别送入 fake</tspan><tspan x="594.7" dy="17.0">score 与教师，得到 ε_fake 与 ε</tspan><tspan x="594.7" dy="17.0">_real</tspan></text>
+<path d="M 699.3 262.0 V 288.0 H 280.3 V 312.0" fill="none" stroke="#6366f1" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#arrowHeadAccent)"/>
+<rect x="163.7" y="316.0" width="233.3" height="139.0" rx="12" fill="#eef2ff" stroke="#6366f1" stroke-width="2" filter="url(#cardShadow)"/>
+<rect x="175.7" y="328.0" width="26" height="20" rx="6" fill="#4f46e5"/>
+<text x="188.7" y="342.0" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">04</text>
+<rect x="341.0" y="328.0" width="44.0" height="20" rx="10" fill="#dbeafe"/>
+<text x="363.0" y="341.5" font-size="10.5" font-weight="600" fill="#1d4ed8" text-anchor="middle">反传</text>
+<text x="175.7" y="368.0" font-size="13.8" fill="#1f2937" font-weight="700"><tspan x="175.7" dy="0">差值加权反传</tspan></text>
+<text x="175.7" y="391.0" font-size="12.0" fill="#374151"><tspan x="175.7" dy="0">梯度乘子 (ε_fake − ε_real) 沿 ∂x0/</tspan><tspan x="175.7" dy="17.0">∂W 与 ∂W/∂θ 只落到低秩角度矩阵</tspan></text>
+<line x1="400.0" y1="385.5" x2="438.0" y2="385.5" stroke="#6366f1" stroke-width="2" marker-end="url(#arrowHeadAccent)"/>
+<rect x="443.0" y="316.0" width="233.3" height="139.0" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" filter="url(#cardShadow)"/>
+<rect x="455.0" y="328.0" width="26" height="20" rx="6" fill="#475569"/>
+<text x="468.0" y="342.0" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">05</text>
+<rect x="620.3" y="328.0" width="44.0" height="20" rx="10" fill="#e2e8f0"/>
+<text x="642.3" y="341.5" font-size="10.5" font-weight="600" fill="#334155" text-anchor="middle">部署</text>
+<text x="455.0" y="368.0" font-size="13.8" fill="#1f2937" font-weight="700"><tspan x="455.0" dy="0">合并导出</tspan></text>
+<text x="455.0" y="391.0" font-size="12.0" fill="#374151"><tspan x="455.0" dy="0">旋转结果折回 W0，推理时不再保留适</tspan><tspan x="455.0" dy="17.0">配器算子</tspan></text>
+<rect x="24" y="481.0" width="792" height="42.0" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<rect x="36" y="491.0" width="66" height="22" rx="6" fill="#4f46e5"/>
+<text x="69" y="506.0" font-size="11.5" font-weight="700" fill="#ffffff" text-anchor="middle">核心结论</text>
+<text x="114.0" y="506.0" font-size="12.5" fill="#1f2937" font-weight="500"><tspan x="114.0" dy="0">训练只动低秩角度矩阵，推理把旋转折进权重，参数省九成而不加算子。</tspan></text>
+</svg>
