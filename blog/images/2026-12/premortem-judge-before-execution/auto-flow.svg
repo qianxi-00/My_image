@@ -44,5 +44,5 @@
 <rect x="24" y="271.0" width="792" height="42.0" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
 <rect x="36" y="281.0" width="66" height="22" rx="6" fill="#4f46e5"/>
 <text x="69" y="296.0" font-size="11.5" font-weight="700" fill="#ffffff" text-anchor="middle">核心结论</text>
-<text x="114.0" y="296.0" font-size="12.5" fill="#1f2937" font-weight="500"><tspan x="114.0" dy="0">拆解 PreMortem 基准的判分流水线：448 条 agent 改动、三种信息条件、三种打分协议，统一一套五条改动的示意账本</tspan></text>
+<text x="114.0" y="296.0" font-size="12.5" fill="#1f2937" font-weight="500"><tspan x="114.0" dy="0">拆解 PreMortem 基准的判分流水线：448 条 agent 改动、三种信息条件、三种打分协议，给出 AUROC 0.60</tspan></text>
 </svg>
