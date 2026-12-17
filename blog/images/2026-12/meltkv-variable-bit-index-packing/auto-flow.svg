@@ -23,7 +23,7 @@
 <text x="49.0" y="130.0" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">01</text>
 <rect x="191.6" y="116.0" width="53.7" height="20" rx="10" fill="#e2e8f0"/>
 <text x="218.5" y="129.5" font-size="10.5" font-weight="600" fill="#334155" text-anchor="middle">Stage 1</text>
-<text x="36.0" y="156.0" font-size="13.8" fill="#1f2937" font-weight="700"><tspan x="36.0" dy="0">2-bit 索引为什么在显存里占着</tspan></text>
+<text x="36.0" y="156.0" font-size="13.8" fill="#1f2937" font-weight="700"><tspan x="36.0" dy="0">有效 2-bit，物理为何按 8-b</tspan></text>
 <text x="36.0" y="179.0" font-size="12.0" fill="#374151"><tspan x="36.0" dy="0">第 1 环节核心推演</tspan></text>
 <line x1="260.3" y1="174.5" x2="298.3" y2="174.5" stroke="#6366f1" stroke-width="2" marker-end="url(#arrowHeadAccent)"/>
 <rect x="303.3" y="104.0" width="233.3" height="141.0" rx="12" fill="#eef2ff" stroke="#6366f1" stroke-width="2" filter="url(#cardShadow)"/>
