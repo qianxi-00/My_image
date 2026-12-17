@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="530" viewBox="0 0 840 530" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif">
+<defs>
+<filter id="cardShadow" x="-4%" y="-4%" width="108%" height="112%">
+<feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.06"/>
+</filter>
+<marker id="arrowHead" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M 1 1 L 9 5 L 1 9 z" fill="#94a3b8"/>
+</marker>
+<marker id="arrowHeadAccent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M 1 1 L 9 5 L 1 9 z" fill="#4f46e5"/>
+</marker>
+</defs>
+<rect x="1" y="1" width="838" height="528" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<path d="M 15 2 H 825 A 13 13 0 0 1 838 15 V 78 H 2 V 15 A 13 13 0 0 1 15 2 Z" fill="#f8fafc"/>
+<line x1="2" y1="78" x2="838" y2="78" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="20" y="19" width="4" height="42" rx="2" fill="#4f46e5"/>
+<text x="34" y="39" font-size="18" font-weight="700" fill="#1f2937">原生稀疏支持集的发现与独立验收</text>
+<text x="34" y="61" font-size="12.5" fill="#6b7280">关键不是找重要通道，而是让一个全新解码器只靠这组通道就能干活</text>
+<rect x="725" y="22" width="93" height="24" rx="12" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1"/>
+<text x="771.5" y="38" font-size="11.5" font-weight="600" fill="#4f46e5" text-anchor="middle">架构与数据流</text>
+<rect x="24.0" y="104.0" width="233.3" height="139.0" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" filter="url(#cardShadow)"/>
+<rect x="36.0" y="116.0" width="26" height="20" rx="6" fill="#475569"/>
+<text x="49.0" y="130.0" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">01</text>
+<rect x="201.3" y="116.0" width="44.0" height="20" rx="10" fill="#e2e8f0"/>
+<text x="223.3" y="129.5" font-size="10.5" font-weight="600" fill="#334155" text-anchor="middle">输入</text>
+<text x="36.0" y="156.0" font-size="13.8" fill="#1f2937" font-weight="700"><tspan x="36.0" dy="0">稠密特征入口</tspan></text>
+<text x="36.0" y="179.0" font-size="12.0" fill="#374151"><tspan x="36.0" dy="0">冻结视觉编码器输出 H×W×384 的空间</tspan><tspan x="36.0" dy="17.0">特征图，下游分割默认整块使用</tspan></text>
+<line x1="260.3" y1="173.5" x2="298.3" y2="173.5" stroke="#6366f1" stroke-width="2" marker-end="url(#arrowHeadAccent)"/>
+<rect x="303.3" y="104.0" width="233.3" height="139.0" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" filter="url(#cardShadow)"/>
+<rect x="315.3" y="116.0" width="26" height="20" rx="6" fill="#475569"/>
+<text x="328.3" y="130.0" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">02</text>
+<rect x="480.7" y="116.0" width="44.0" height="20" rx="10" fill="#e2e8f0"/>
+<text x="502.7" y="129.5" font-size="10.5" font-weight="600" fill="#334155" text-anchor="middle">搜索</text>
+<text x="315.3" y="156.0" font-size="13.8" fill="#1f2937" font-weight="700"><tspan x="315.3" dy="0">粗到细反向搜索</tspan></text>
+<text x="315.3" y="179.0" font-size="12.0" fill="#374151"><tspan x="315.3" dy="0">从全量开始整块删除通道，失败即回退</tspan><tspan x="315.3" dy="17.0">并把块宽减半，候选逐步收紧</tspan></text>
+<line x1="539.7" y1="173.5" x2="577.7" y2="173.5" stroke="#6366f1" stroke-width="2" marker-end="url(#arrowHeadAccent)"/>
+<rect x="582.7" y="104.0" width="233.3" height="139.0" rx="12" fill="#eef2ff" stroke="#6366f1" stroke-width="2" filter="url(#cardShadow)"/>
+<rect x="594.7" y="116.0" width="26" height="20" rx="6" fill="#4f46e5"/>
+<text x="607.7" y="130.0" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">03</text>
+<rect x="760.0" y="116.0" width="44.0" height="20" rx="10" fill="#dbeafe"/>
+<text x="782.0" y="129.5" font-size="10.5" font-weight="600" fill="#1d4ed8" text-anchor="middle">约束</text>
+<text x="594.7" y="156.0" font-size="13.8" fill="#1f2937" font-weight="700"><tspan x="594.7" dy="0">物理删除</tspan></text>
+<text x="594.7" y="179.0" font-size="12.0" fill="#374151"><tspan x="594.7" dy="0">把其余通道从张量里真正切掉，而不是</tspan><tspan x="594.7" dy="17.0">置零、掩码或加权，杜绝解码器绕过</tspan></text>
+<path d="M 699.3 245.0 V 271.0 H 140.7 V 295.0" fill="none" stroke="#6366f1" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#arrowHeadAccent)"/>
+<rect x="24.0" y="299.0" width="233.3" height="139.0" rx="12" fill="#eef2ff" stroke="#6366f1" stroke-width="2" filter="url(#cardShadow)"/>
+<rect x="36.0" y="311.0" width="26" height="20" rx="6" fill="#4f46e5"/>
+<text x="49.0" y="325.0" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">04</text>
+<rect x="201.3" y="311.0" width="44.0" height="20" rx="10" fill="#dbeafe"/>
+<text x="223.3" y="324.5" font-size="10.5" font-weight="600" fill="#1d4ed8" text-anchor="middle">隔离</text>
+<text x="36.0" y="351.0" font-size="13.8" fill="#1f2937" font-weight="700"><tspan x="36.0" dy="0">丢弃发现模型</tspan></text>
+<text x="36.0" y="374.0" font-size="12.0" fill="#374151"><tspan x="36.0" dy="0">搜索阶段用过的解码器全部作废，验收</tspan><tspan x="36.0" dy="17.0">必须从零训练一个全新解码器</tspan></text>
+<line x1="260.3" y1="368.5" x2="298.3" y2="368.5" stroke="#6366f1" stroke-width="2" marker-end="url(#arrowHeadAccent)"/>
+<rect x="303.3" y="299.0" width="233.3" height="139.0" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" filter="url(#cardShadow)"/>
+<rect x="315.3" y="311.0" width="26" height="20" rx="6" fill="#475569"/>
+<text x="328.3" y="325.0" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">05</text>
+<rect x="480.7" y="311.0" width="44.0" height="20" rx="10" fill="#e2e8f0"/>
+<text x="502.7" y="324.5" font-size="10.5" font-weight="600" fill="#334155" text-anchor="middle">判据</text>
+<text x="315.3" y="351.0" font-size="13.8" fill="#1f2937" font-weight="700"><tspan x="315.3" dy="0">容忍带验收</tspan></text>
+<text x="315.3" y="374.0" font-size="12.0" fill="#374151"><tspan x="315.3" dy="0">新解码器的开发集 Dice 必须仍落在全</tspan><tspan x="315.3" dy="17.0">量解码器的容忍带内才接受该子集</tspan></text>
+<line x1="539.7" y1="368.5" x2="577.7" y2="368.5" stroke="#6366f1" stroke-width="2" marker-end="url(#arrowHeadAccent)"/>
+<rect x="582.7" y="299.0" width="233.3" height="139.0" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" filter="url(#cardShadow)"/>
+<rect x="594.7" y="311.0" width="26" height="20" rx="6" fill="#475569"/>
+<text x="607.7" y="325.0" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">06</text>
+<rect x="760.0" y="311.0" width="44.0" height="20" rx="10" fill="#e2e8f0"/>
+<text x="782.0" y="324.5" font-size="10.5" font-weight="600" fill="#334155" text-anchor="middle">输出</text>
+<text x="594.7" y="351.0" font-size="13.8" fill="#1f2937" font-weight="700"><tspan x="594.7" dy="0">固定数据集级支持集</tspan></text>
+<text x="594.7" y="374.0" font-size="12.0" fill="#374151"><tspan x="594.7" dy="0">得到一组所有图像共享的通道坐标，可</tspan><tspan x="594.7" dy="17.0">保存、可复用、可迁移</tspan></text>
+<rect x="24" y="464.0" width="792" height="42.0" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<rect x="36" y="474.0" width="66" height="22" rx="6" fill="#4f46e5"/>
+<text x="69" y="489.0" font-size="11.5" font-weight="700" fill="#ffffff" text-anchor="middle">核心结论</text>
+<text x="114.0" y="489.0" font-size="12.5" fill="#1f2937" font-weight="500"><tspan x="114.0" dy="0">把支持集钉成数据集级常量，并用从零重训的解码器验收，是把「重要性排序」升级为「可独立运行的最小表示」的关键一步。</tspan></text>
+</svg>
