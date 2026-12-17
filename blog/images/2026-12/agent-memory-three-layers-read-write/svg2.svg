@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="824" viewBox="0 0 800 824" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif">
+<defs>
+<filter id="cardShadow" x="-4%" y="-4%" width="108%" height="112%">
+<feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.06"/>
+</filter>
+<marker id="arrowHead" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M 1 1 L 9 5 L 1 9 z" fill="#94a3b8"/>
+</marker>
+<marker id="arrowHeadAccent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M 1 1 L 9 5 L 1 9 z" fill="#4f46e5"/>
+</marker>
+</defs>
+<rect x="1" y="1" width="798" height="822" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<path d="M 15 2 H 785 A 13 13 0 0 1 798 15 V 78 H 2 V 15 A 13 13 0 0 1 15 2 Z" fill="#f8fafc"/>
+<line x1="2" y1="78" x2="798" y2="78" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="20" y="19" width="4" height="42" rx="2" fill="#4f46e5"/>
+<text x="34" y="39" font-size="18" font-weight="700" fill="#1f2937">三次跨周会话的记忆走查</text>
+<text x="34" y="61" font-size="12.5" fill="#6b7280">day1 写入 / day9 覆写 / day21 加权召回</text>
+<rect x="706" y="22" width="72" height="24" rx="12" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1"/>
+<text x="742.0" y="38" font-size="11.5" font-weight="600" fill="#4f46e5" text-anchor="middle">实例推演</text>
+<rect x="24" y="98" width="752" height="64" rx="11" fill="#f0f9ff" stroke="#0284c7" stroke-width="1.4" filter="url(#cardShadow)"/>
+<rect x="24" y="98" width="6" height="64" rx="3" fill="#0284c7"/>
+<rect x="42" y="110" width="60" height="20" rx="6" fill="#0284c7"/>
+<text x="72" y="124" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">INPUT</text>
+<text x="112" y="124" font-size="13.5" font-weight="700" fill="#0369a1">day1 首轮输入</text>
+<text x="112.0" y="145.0" font-size="12.5" fill="#1f2937"><tspan x="112.0" dy="0">生产环境 Ubuntu 24.04 + SQLite WAL 模式，单机 8 核</tspan></text>
+<line x1="400.0" y1="164" x2="400.0" y2="181" stroke="#6366f1" stroke-width="2" marker-end="url(#arrowHeadAccent)"/>
+<rect x="24" y="184" width="752" height="128" rx="11" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3" filter="url(#cardShadow)"/>
+<circle cx="54" cy="210" r="14" fill="#4f46e5"/>
+<text x="54" y="214.5" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<text x="80" y="212" font-size="14" font-weight="700" fill="#1f2937">day1 抽取并落库</text>
+<text x="80.0" y="232.0" font-size="12.5" fill="#374151"><tspan x="80.0" dy="0">反思提炼器抽出三条语义事实，写五元组 (key, value, ts, source, adopt)</tspan></text>
+<rect x="80" y="254.0" width="678" height="42.0" rx="7" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1"/>
+<text x="92" y="271.0" font-size="11.5" font-weight="700" fill="#4f46e5">→</text>
+<text x="110.0" y="271.0" font-size="11.8" fill="#1f2937" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace"><tspan x="110.0" dy="0">(db_engine, SQLite, day1, s#1, 1/1) / (wal_mode, on, day1, s#1, 1/1) / (os, Ubuntu 24.04, day1, s#1,</tspan><tspan x="110.0" dy="16.0">1/2)</tspan></text>
+<line x1="400.0" y1="314" x2="400.0" y2="331" stroke="#6366f1" stroke-width="2" marker-end="url(#arrowHeadAccent)"/>
+<rect x="24" y="334" width="752" height="112" rx="11" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3" filter="url(#cardShadow)"/>
+<circle cx="54" cy="360" r="14" fill="#4f46e5"/>
+<text x="54" y="364.5" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<text x="80" y="362" font-size="14" font-weight="700" fill="#1f2937">day9 命中同键冲突</text>
+<text x="80.0" y="382.0" font-size="12.5" fill="#374151"><tspan x="80.0" dy="0">新事实 db_engine=Postgres 16 与库中 SQLite 同键不同值，比较时间戳 day9 &gt; day1 后覆写</tspan></text>
+<rect x="80" y="404.0" width="678" height="26.0" rx="7" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1"/>
+<text x="92" y="421.0" font-size="11.5" font-weight="700" fill="#4f46e5">→</text>
+<text x="110.0" y="421.0" font-size="11.8" fill="#1f2937" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace"><tspan x="110.0" dy="0">mem_7f 活跃；mem_3a 标记 superseded_by=mem_7f，valid_until=day9，移入冷表</tspan></text>
+<line x1="400.0" y1="448" x2="400.0" y2="465" stroke="#6366f1" stroke-width="2" marker-end="url(#arrowHeadAccent)"/>
+<rect x="24" y="468" width="752" height="112" rx="11" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3" filter="url(#cardShadow)"/>
+<circle cx="54" cy="494" r="14" fill="#4f46e5"/>
+<text x="54" y="498.5" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<text x="80" y="496" font-size="14" font-weight="700" fill="#1f2937">day21 加权召回打分</text>
+<text x="80.0" y="516.0" font-size="12.5" fill="#374151"><tspan x="80.0" dy="0">score = 0.5*s + 0.3*exp(-delta/30) + 0.2*a，对三条候选逐项代入</tspan></text>
+<rect x="80" y="538.0" width="678" height="26.0" rx="7" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1"/>
+<text x="92" y="555.0" font-size="11.5" font-weight="700" fill="#4f46e5">→</text>
+<text x="110.0" y="555.0" font-size="11.8" fill="#1f2937" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace"><tspan x="110.0" dy="0">Postgres 事实 0.861；未过滤的旧 SQLite 值 0.689；os 事实 0.524</tspan></text>
+<line x1="400.0" y1="582" x2="400.0" y2="599" stroke="#6366f1" stroke-width="2" marker-end="url(#arrowHeadAccent)"/>
+<rect x="24" y="602" width="752" height="112" rx="11" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3" filter="url(#cardShadow)"/>
+<circle cx="54" cy="628" r="14" fill="#4f46e5"/>
+<text x="54" y="632.5" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<text x="80" y="630" font-size="14" font-weight="700" fill="#1f2937">过滤与截断注入</text>
+<text x="80.0" y="650.0" font-size="12.5" fill="#374151"><tspan x="80.0" dy="0">先过滤 valid_until IS NULL，再按阈值 0.6 取 top-2，拼成记忆块前置到工作记忆</tspan></text>
+<rect x="80" y="672.0" width="678" height="26.0" rx="7" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1"/>
+<text x="92" y="689.0" font-size="11.5" font-weight="700" fill="#4f46e5">→</text>
+<text x="110.0" y="689.0" font-size="11.8" fill="#1f2937" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace"><tspan x="110.0" dy="0">注入 2 条、约 120 token；工作记忆保留最近 6 轮 + 一条滚动摘要</tspan></text>
+<line x1="400.0" y1="716" x2="400.0" y2="733" stroke="#6366f1" stroke-width="2" marker-end="url(#arrowHeadAccent)"/>
+<rect x="24" y="736" width="752" height="64" rx="11" fill="#ecfdf5" stroke="#059669" stroke-width="1.4" filter="url(#cardShadow)"/>
+<rect x="24" y="736" width="6" height="64" rx="3" fill="#059669"/>
+<rect x="42" y="748" width="66" height="20" rx="6" fill="#059669"/>
+<text x="75" y="762" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">OUTPUT</text>
+<text x="118" y="762" font-size="13.5" font-weight="700" fill="#047857">第 3 次会话首答</text>
+<text x="118.0" y="783.0" font-size="12.5" fill="#1f2937" font-weight="500"><tspan x="118.0" dy="0">直接按 Postgres 16 重算连接池，不再复读 WAL 建议；db_engine 仅一条活跃值</tspan></text>
+</svg>
