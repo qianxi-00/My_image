@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="648" viewBox="0 0 820 648" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif">
+<defs>
+<filter id="cardShadow" x="-4%" y="-4%" width="108%" height="112%">
+<feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.06"/>
+</filter>
+<marker id="arrowHead" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M 1 1 L 9 5 L 1 9 z" fill="#94a3b8"/>
+</marker>
+<marker id="arrowHeadAccent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M 1 1 L 9 5 L 1 9 z" fill="#4f46e5"/>
+</marker>
+</defs>
+<rect x="1" y="1" width="818" height="646" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<path d="M 15 2 H 805 A 13 13 0 0 1 818 15 V 78 H 2 V 15 A 13 13 0 0 1 15 2 Z" fill="#f8fafc"/>
+<line x1="2" y1="78" x2="818" y2="78" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="20" y="19" width="4" height="42" rx="2" fill="#4f46e5"/>
+<text x="34" y="39" font-size="18" font-weight="700" fill="#1f2937">单循环 ReAct vs 静态 Pipeline vs 动态 DAG 状态图</text>
+<text x="34" y="61" font-size="12.5" fill="#6b7280">以自动调研报告生成为例，按五个工程维度打分（0–5 分）</text>
+<rect x="726" y="22" width="72" height="24" rx="12" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1"/>
+<text x="762.0" y="38" font-size="11.5" font-weight="600" fill="#4f46e5" text-anchor="middle">多维对比</text>
+<rect x="24.0" y="94" width="10" height="10" rx="3" fill="#4f46e5"/>
+<text x="39.0" y="103.5" font-size="11.5" font-weight="600" fill="#374151">灵活度</text>
+<rect x="96.5" y="94" width="10" height="10" rx="3" fill="#0284c7"/>
+<text x="111.5" y="103.5" font-size="11.5" font-weight="600" fill="#374151">可控性</text>
+<rect x="169.0" y="94" width="10" height="10" rx="3" fill="#059669"/>
+<text x="184.0" y="103.5" font-size="11.5" font-weight="600" fill="#374151">可恢复性</text>
+<rect x="253.0" y="94" width="10" height="10" rx="3" fill="#d97706"/>
+<text x="268.0" y="103.5" font-size="11.5" font-weight="600" fill="#374151">成本可预测</text>
+<rect x="348.5" y="94" width="10" height="10" rx="3" fill="#e11d48"/>
+<text x="363.5" y="103.5" font-size="11.5" font-weight="600" fill="#374151">实现复杂度</text>
+<rect x="24" y="126" width="772" height="138" rx="11" fill="#eef2ff" stroke="#4f46e5" stroke-width="1.8" filter="url(#cardShadow)"/>
+<text x="38" y="151" font-size="14" font-weight="700" fill="#1f2937">单循环 ReAct</text>
+<rect x="38" y="159" width="58" height="18" rx="9" fill="#4f46e5"/>
+<text x="67" y="171.5" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">综合优胜</text>
+<text x="38.0" y="189.0" font-size="11.2" fill="#64748b"><tspan x="38.0" dy="0">边走边想，遇到缺口能绕，但路径不</tspan><tspan x="38.0" dy="15.5">可复现、预算容易失控</tspan></text>
+<line x1="240" y1="136" x2="240" y2="254" stroke="#e2e8f0" stroke-width="1"/>
+<text x="254" y="151.5" font-size="11.5" fill="#64748b">灵活度</text>
+<rect x="366" y="141.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="141.0" width="328.0" height="13" rx="4" fill="#4f46e5" opacity="1.0"/>
+<text x="704" y="151.5" font-size="11.8" font-weight="700" fill="#4f46e5">★ 5</text>
+<text x="254" y="175.5" font-size="11.5" fill="#64748b">可控性</text>
+<rect x="366" y="165.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="165.0" width="131.2" height="13" rx="4" fill="#0284c7" opacity="0.78"/>
+<text x="704" y="175.5" font-size="11.8" font-weight="500" fill="#1f2937">2</text>
+<text x="254" y="199.5" font-size="11.5" fill="#64748b">可恢复性</text>
+<rect x="366" y="189.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="189.0" width="65.6" height="13" rx="4" fill="#059669" opacity="0.78"/>
+<text x="704" y="199.5" font-size="11.8" font-weight="500" fill="#1f2937">1</text>
+<text x="254" y="223.5" font-size="11.5" fill="#64748b">成本可预测</text>
+<rect x="366" y="213.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="213.0" width="65.6" height="13" rx="4" fill="#d97706" opacity="1.0"/>
+<text x="704" y="223.5" font-size="11.8" font-weight="700" fill="#d97706">★ 1</text>
+<text x="254" y="247.5" font-size="11.5" fill="#64748b">实现复杂度</text>
+<rect x="366" y="237.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="237.0" width="164.0" height="13" rx="4" fill="#e11d48" opacity="0.78"/>
+<text x="704" y="247.5" font-size="11.8" font-weight="500" fill="#1f2937">2</text>
+<rect x="24" y="276" width="772" height="138" rx="11" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.1" filter="url(#cardShadow)"/>
+<text x="38" y="301" font-size="14" font-weight="700" fill="#1f2937">静态 Pipeline</text>
+<text x="38.0" y="319.0" font-size="11.2" fill="#64748b"><tspan x="38.0" dy="0">步骤固定、成本可算，但任何缺口都</tspan><tspan x="38.0" dy="15.5">要整条流水线重跑</tspan></text>
+<line x1="240" y1="286" x2="240" y2="404" stroke="#e2e8f0" stroke-width="1"/>
+<text x="254" y="301.5" font-size="11.5" fill="#64748b">灵活度</text>
+<rect x="366" y="291.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="291.0" width="65.6" height="13" rx="4" fill="#4f46e5" opacity="0.78"/>
+<text x="704" y="301.5" font-size="11.8" font-weight="500" fill="#1f2937">1</text>
+<text x="254" y="325.5" font-size="11.5" fill="#64748b">可控性</text>
+<rect x="366" y="315.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="315.0" width="328.0" height="13" rx="4" fill="#0284c7" opacity="1.0"/>
+<text x="704" y="325.5" font-size="11.8" font-weight="700" fill="#0284c7">★ 5</text>
+<text x="254" y="349.5" font-size="11.5" fill="#64748b">可恢复性</text>
+<rect x="366" y="339.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="339.0" width="196.8" height="13" rx="4" fill="#059669" opacity="0.78"/>
+<text x="704" y="349.5" font-size="11.8" font-weight="500" fill="#1f2937">3</text>
+<text x="254" y="373.5" font-size="11.5" fill="#64748b">成本可预测</text>
+<rect x="366" y="363.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="363.0" width="328.0" height="13" rx="4" fill="#d97706" opacity="0.78"/>
+<text x="704" y="373.5" font-size="11.8" font-weight="500" fill="#1f2937">5</text>
+<text x="254" y="397.5" font-size="11.5" fill="#64748b">实现复杂度</text>
+<rect x="366" y="387.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="387.0" width="164.0" height="13" rx="4" fill="#e11d48" opacity="0.78"/>
+<text x="704" y="397.5" font-size="11.8" font-weight="500" fill="#1f2937">2</text>
+<rect x="24" y="426" width="772" height="138" rx="11" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.1" filter="url(#cardShadow)"/>
+<text x="38" y="451" font-size="14" font-weight="700" fill="#1f2937">动态 DAG 状态图</text>
+<text x="38.0" y="469.0" font-size="11.2" fill="#64748b"><tspan x="38.0" dy="0">显式状态加条件边，只补失败分支；</tspan><tspan x="38.0" dy="15.5">代价是 Schema 与并发控制要设计好</tspan></text>
+<line x1="240" y1="436" x2="240" y2="554" stroke="#e2e8f0" stroke-width="1"/>
+<text x="254" y="451.5" font-size="11.5" fill="#64748b">灵活度</text>
+<rect x="366" y="441.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="441.0" width="262.4" height="13" rx="4" fill="#4f46e5" opacity="0.78"/>
+<text x="704" y="451.5" font-size="11.8" font-weight="500" fill="#1f2937">4</text>
+<text x="254" y="475.5" font-size="11.5" fill="#64748b">可控性</text>
+<rect x="366" y="465.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="465.0" width="262.4" height="13" rx="4" fill="#0284c7" opacity="0.78"/>
+<text x="704" y="475.5" font-size="11.8" font-weight="500" fill="#1f2937">4</text>
+<text x="254" y="499.5" font-size="11.5" fill="#64748b">可恢复性</text>
+<rect x="366" y="489.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="489.0" width="328.0" height="13" rx="4" fill="#059669" opacity="1.0"/>
+<text x="704" y="499.5" font-size="11.8" font-weight="700" fill="#059669">★ 5</text>
+<text x="254" y="523.5" font-size="11.5" fill="#64748b">成本可预测</text>
+<rect x="366" y="513.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="513.0" width="262.4" height="13" rx="4" fill="#d97706" opacity="0.78"/>
+<text x="704" y="523.5" font-size="11.8" font-weight="500" fill="#1f2937">4</text>
+<text x="254" y="547.5" font-size="11.5" fill="#64748b">实现复杂度</text>
+<rect x="366" y="537.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="537.0" width="328.0" height="13" rx="4" fill="#e11d48" opacity="1.0"/>
+<text x="704" y="547.5" font-size="11.8" font-weight="700" fill="#e11d48">★ 4</text>
+<rect x="24" y="584.0" width="772" height="42.0" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<rect x="36" y="594.0" width="66" height="22" rx="6" fill="#4f46e5"/>
+<text x="69" y="609.0" font-size="11.5" font-weight="700" fill="#ffffff" text-anchor="middle">对比结论</text>
+<text x="114.0" y="609.0" font-size="12.5" fill="#1f2937" font-weight="500"><tspan x="114.0" dy="0">灵活性与可控性不是二选一，关键是把路由写成显式条件边。</tspan></text>
+</svg>
