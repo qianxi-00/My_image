@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="826" viewBox="0 0 800 826" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif">
+<defs>
+<filter id="cardShadow" x="-4%" y="-4%" width="108%" height="112%">
+<feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.06"/>
+</filter>
+<marker id="arrowHead" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M 1 1 L 9 5 L 1 9 z" fill="#94a3b8"/>
+</marker>
+<marker id="arrowHeadAccent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M 1 1 L 9 5 L 1 9 z" fill="#4f46e5"/>
+</marker>
+</defs>
+<rect x="1" y="1" width="798" height="824" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<path d="M 15 2 H 785 A 13 13 0 0 1 798 15 V 78 H 2 V 15 A 13 13 0 0 1 15 2 Z" fill="#f8fafc"/>
+<line x1="2" y1="78" x2="798" y2="78" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="20" y="19" width="4" height="42" rx="2" fill="#4f46e5"/>
+<text x="34" y="39" font-size="18" font-weight="700" fill="#1f2937">一次全绿 pytest 的四条路线记账</text>
+<text x="34" y="61" font-size="12.5" fill="#6b7280">同一份 400 token 的回显，四条路线给出四个不同的上下文占位</text>
+<rect x="706" y="22" width="72" height="24" rx="12" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1"/>
+<text x="742.0" y="38" font-size="11.5" font-weight="600" fill="#4f46e5" text-anchor="middle">实例推演</text>
+<rect x="24" y="98" width="752" height="82" rx="11" fill="#f0f9ff" stroke="#0284c7" stroke-width="1.4" filter="url(#cardShadow)"/>
+<rect x="24" y="98" width="6" height="82" rx="3" fill="#0284c7"/>
+<rect x="42" y="110" width="60" height="20" rx="6" fill="#0284c7"/>
+<text x="72" y="124" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">INPUT</text>
+<text x="112" y="124" font-size="13.5" font-weight="700" fill="#0369a1">输入</text>
+<text x="112.0" y="145.0" font-size="12.5" fill="#1f2937"><tspan x="112.0" dy="0">pytest 全绿 40 行 / 1,600 字节 ≈ 400 token；固定上下文 6,000 token/轮，共 8 轮；另有一次 12,000</tspan><tspan x="112.0" dy="18.0">token 文件读</tspan></text>
+<line x1="400.0" y1="182" x2="400.0" y2="199" stroke="#6366f1" stroke-width="2" marker-end="url(#arrowHeadAccent)"/>
+<rect x="24" y="202" width="752" height="112" rx="11" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3" filter="url(#cardShadow)"/>
+<circle cx="54" cy="228" r="14" fill="#4f46e5"/>
+<text x="54" y="232.5" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<text x="80" y="230" font-size="14" font-weight="700" fill="#1f2937">直通记账</text>
+<text x="80.0" y="250.0" font-size="12.5" fill="#374151"><tspan x="80.0" dy="0">400 token 进上下文，8 轮重发</tspan></text>
+<rect x="80" y="272.0" width="678" height="26.0" rx="7" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1"/>
+<text x="92" y="289.0" font-size="11.5" font-weight="700" fill="#4f46e5">→</text>
+<text x="110.0" y="289.0" font-size="11.8" fill="#1f2937" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace"><tspan x="110.0" dy="0">单轮 6,400 token，输出段占位合计 3,200 token</tspan></text>
+<line x1="400.0" y1="316" x2="400.0" y2="333" stroke="#6366f1" stroke-width="2" marker-end="url(#arrowHeadAccent)"/>
+<rect x="24" y="336" width="752" height="112" rx="11" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3" filter="url(#cardShadow)"/>
+<circle cx="54" cy="362" r="14" fill="#4f46e5"/>
+<text x="54" y="366.5" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<text x="80" y="364" font-size="14" font-weight="700" fill="#1f2937">过滤器记账</text>
+<text x="80.0" y="384.0" font-size="12.5" fill="#374151"><tspan x="80.0" dy="0">3 行摘要约 40 token，输出段降 90%</tspan></text>
+<rect x="80" y="406.0" width="678" height="26.0" rx="7" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1"/>
+<text x="92" y="423.0" font-size="11.5" font-weight="700" fill="#4f46e5">→</text>
+<text x="110.0" y="423.0" font-size="11.8" fill="#1f2937" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace"><tspan x="110.0" dy="0">单轮 6,040 token，整段仅降 5.6%</tspan></text>
+<line x1="400.0" y1="450" x2="400.0" y2="467" stroke="#6366f1" stroke-width="2" marker-end="url(#arrowHeadAccent)"/>
+<rect x="24" y="470" width="752" height="112" rx="11" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3" filter="url(#cardShadow)"/>
+<circle cx="54" cy="496" r="14" fill="#4f46e5"/>
+<text x="54" y="500.5" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<text x="80" y="498" font-size="14" font-weight="700" fill="#1f2937">大文件重读</text>
+<text x="80.0" y="518.0" font-size="12.5" fill="#374151"><tspan x="80.0" dy="0">12,000 token 文件不进上下文，便宜模型回 900 token 摘要</tspan></text>
+<rect x="80" y="540.0" width="678" height="26.0" rx="7" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1"/>
+<text x="92" y="557.0" font-size="11.5" font-weight="700" fill="#4f46e5">→</text>
+<text x="110.0" y="557.0" font-size="11.8" fill="#1f2937" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace"><tspan x="110.0" dy="0">单轮 18,400 → 6,940 token，降 62.3%，多一次调用</tspan></text>
+<line x1="400.0" y1="584" x2="400.0" y2="601" stroke="#6366f1" stroke-width="2" marker-end="url(#arrowHeadAccent)"/>
+<rect x="24" y="604" width="752" height="112" rx="11" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3" filter="url(#cardShadow)"/>
+<circle cx="54" cy="630" r="14" fill="#4f46e5"/>
+<text x="54" y="634.5" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<text x="80" y="632" font-size="14" font-weight="700" fill="#1f2937">代理清洗</text>
+<text x="80.0" y="652.0" font-size="12.5" fill="#374151"><tspan x="80.0" dy="0">进入对话前一次清洗，前缀稳定不破缓存</tspan></text>
+<rect x="80" y="674.0" width="678" height="26.0" rx="7" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1"/>
+<text x="92" y="691.0" font-size="11.5" font-weight="700" fill="#4f46e5">→</text>
+<text x="110.0" y="691.0" font-size="11.8" fill="#1f2937" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace"><tspan x="110.0" dy="0">无重算浪费，占位数不变但缓存命中保住了</tspan></text>
+<line x1="400.0" y1="718" x2="400.0" y2="735" stroke="#6366f1" stroke-width="2" marker-end="url(#arrowHeadAccent)"/>
+<rect x="24" y="738" width="752" height="64" rx="11" fill="#ecfdf5" stroke="#059669" stroke-width="1.4" filter="url(#cardShadow)"/>
+<rect x="24" y="738" width="6" height="64" rx="3" fill="#059669"/>
+<rect x="42" y="750" width="66" height="20" rx="6" fill="#059669"/>
+<text x="75" y="764" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">OUTPUT</text>
+<text x="118" y="764" font-size="13.5" font-weight="700" fill="#047857">输出</text>
+<text x="118.0" y="785.0" font-size="12.5" fill="#1f2937" font-weight="500"><tspan x="118.0" dy="0">输出段 -90% ≠ 上下文 -90%（实际 -5.6%）；大文件重读单轮 -62.3%；缓存与轮数是决定真实收益的两个乘数</tspan></text>
+</svg>
