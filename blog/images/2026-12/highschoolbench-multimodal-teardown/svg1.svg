@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="564" viewBox="0 0 840 564" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif">
+<defs>
+<filter id="cardShadow" x="-4%" y="-4%" width="108%" height="112%">
+<feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.06"/>
+</filter>
+<marker id="arrowHead" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M 1 1 L 9 5 L 1 9 z" fill="#94a3b8"/>
+</marker>
+<marker id="arrowHeadAccent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M 1 1 L 9 5 L 1 9 z" fill="#4f46e5"/>
+</marker>
+</defs>
+<rect x="1" y="1" width="838" height="562" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<path d="M 15 2 H 825 A 13 13 0 0 1 838 15 V 78 H 2 V 15 A 13 13 0 0 1 15 2 Z" fill="#f8fafc"/>
+<line x1="2" y1="78" x2="838" y2="78" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="20" y="19" width="4" height="42" rx="2" fill="#4f46e5"/>
+<text x="34" y="39" font-size="18" font-weight="700" fill="#1f2937">HighSchoolBench 四段构建管线</text>
+<text x="34" y="61" font-size="12.5" fill="#6b7280">24 份 9–12 年级测评与竞赛 → 9,856 道题 → 22 个模型的双轨榜单</text>
+<rect x="725" y="22" width="93" height="24" rx="12" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1"/>
+<text x="771.5" y="38" font-size="11.5" font-weight="600" fill="#4f46e5" text-anchor="middle">架构与数据流</text>
+<rect x="24.0" y="104.0" width="233.3" height="156.0" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" filter="url(#cardShadow)"/>
+<rect x="36.0" y="116.0" width="26" height="20" rx="6" fill="#475569"/>
+<text x="49.0" y="130.0" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">01</text>
+<rect x="201.3" y="116.0" width="44.0" height="20" rx="10" fill="#e2e8f0"/>
+<text x="223.3" y="129.5" font-size="10.5" font-weight="600" fill="#334155" text-anchor="middle">输入</text>
+<text x="36.0" y="156.0" font-size="13.8" fill="#1f2937" font-weight="700"><tspan x="36.0" dy="0">真题采集</tspan></text>
+<text x="36.0" y="179.0" font-size="12.0" fill="#374151"><tspan x="36.0" dy="0">覆盖 11 个学科的 24 份考试与竞赛材</tspan><tspan x="36.0" dy="17.0">料，保留原始段落、公式、图表与地图</tspan></text>
+<line x1="260.3" y1="182.0" x2="298.3" y2="182.0" stroke="#6366f1" stroke-width="2" marker-end="url(#arrowHeadAccent)"/>
+<rect x="303.3" y="104.0" width="233.3" height="156.0" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" filter="url(#cardShadow)"/>
+<rect x="315.3" y="116.0" width="26" height="20" rx="6" fill="#475569"/>
+<text x="328.3" y="130.0" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">02</text>
+<rect x="480.7" y="116.0" width="44.0" height="20" rx="10" fill="#e2e8f0"/>
+<text x="502.7" y="129.5" font-size="10.5" font-weight="600" fill="#334155" text-anchor="middle">清洗</text>
+<text x="315.3" y="156.0" font-size="13.8" fill="#1f2937" font-weight="700"><tspan x="315.3" dy="0">源特异预处理</tspan></text>
+<text x="315.3" y="179.0" font-size="12.0" fill="#374151"><tspan x="315.3" dy="0">按来源版式做切分与配对，把图题、表</tspan><tspan x="315.3" dy="17.0">格与其所属题干绑定，避免跨题串行</tspan></text>
+<line x1="539.7" y1="182.0" x2="577.7" y2="182.0" stroke="#6366f1" stroke-width="2" marker-end="url(#arrowHeadAccent)"/>
+<rect x="582.7" y="104.0" width="233.3" height="156.0" rx="12" fill="#eef2ff" stroke="#6366f1" stroke-width="2" filter="url(#cardShadow)"/>
+<rect x="594.7" y="116.0" width="26" height="20" rx="6" fill="#4f46e5"/>
+<text x="607.7" y="130.0" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">03</text>
+<rect x="760.0" y="116.0" width="44.0" height="20" rx="10" fill="#dbeafe"/>
+<text x="782.0" y="129.5" font-size="10.5" font-weight="600" fill="#1d4ed8" text-anchor="middle">抽取</text>
+<text x="594.7" y="156.0" font-size="13.8" fill="#1f2937" font-weight="700"><tspan x="594.7" dy="0">OCR 与信息抽取</tspan></text>
+<text x="594.7" y="179.0" font-size="12.0" fill="#374151"><tspan x="594.7" dy="0">OCR 还原文字与公式，再用大模型把</tspan><tspan x="594.7" dy="17.0">题干、选项、答案与解题过程抽成结构</tspan><tspan x="594.7" dy="17.0">化字段</tspan></text>
+<path d="M 699.3 262.0 V 288.0 H 280.3 V 312.0" fill="none" stroke="#6366f1" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#arrowHeadAccent)"/>
+<rect x="163.7" y="316.0" width="233.3" height="156.0" rx="12" fill="#eef2ff" stroke="#6366f1" stroke-width="2" filter="url(#cardShadow)"/>
+<rect x="175.7" y="328.0" width="26" height="20" rx="6" fill="#4f46e5"/>
+<text x="188.7" y="342.0" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">04</text>
+<rect x="341.0" y="328.0" width="44.0" height="20" rx="10" fill="#dbeafe"/>
+<text x="363.0" y="341.5" font-size="10.5" font-weight="600" fill="#1d4ed8" text-anchor="middle">质检</text>
+<text x="175.7" y="368.0" font-size="13.8" fill="#1f2937" font-weight="700"><tspan x="175.7" dy="0">人工校验</tspan></text>
+<text x="175.7" y="391.0" font-size="12.0" fill="#374151"><tspan x="175.7" dy="0">逐条复核抽取结果与图题对应关系，并</tspan><tspan x="175.7" dy="17.0">开放错误报告入口供社区反馈</tspan></text>
+<line x1="400.0" y1="394.0" x2="438.0" y2="394.0" stroke="#6366f1" stroke-width="2" marker-end="url(#arrowHeadAccent)"/>
+<rect x="443.0" y="316.0" width="233.3" height="156.0" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" filter="url(#cardShadow)"/>
+<rect x="455.0" y="328.0" width="26" height="20" rx="6" fill="#475569"/>
+<text x="468.0" y="342.0" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">05</text>
+<rect x="620.3" y="328.0" width="44.0" height="20" rx="10" fill="#e2e8f0"/>
+<text x="642.3" y="341.5" font-size="10.5" font-weight="600" fill="#334155" text-anchor="middle">输出</text>
+<text x="455.0" y="368.0" font-size="13.8" fill="#1f2937" font-weight="700"><tspan x="455.0" dy="0">双轨分流</tspan></text>
+<text x="455.0" y="391.0" font-size="12.0" fill="#374151"><tspan x="455.0" dy="0">拆成 MCQ 与开放题两个数据集，各自</tspan><tspan x="455.0" dy="17.0">配榜单；30.0% 开放题、26.7% 需读</tspan><tspan x="455.0" dy="17.0">图</tspan></text>
+<rect x="24" y="498.0" width="792" height="42.0" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<rect x="36" y="508.0" width="66" height="22" rx="6" fill="#4f46e5"/>
+<text x="69" y="523.0" font-size="11.5" font-weight="700" fill="#ffffff" text-anchor="middle">核心结论</text>
+<text x="114.0" y="523.0" font-size="12.5" fill="#1f2937" font-weight="500"><tspan x="114.0" dy="0">这条管线把一次性清洗变成可复用流程，出错点集中在图题配对与公式 OCR 两处。</tspan></text>
+</svg>

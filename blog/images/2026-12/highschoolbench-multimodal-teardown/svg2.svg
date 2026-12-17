@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="736" viewBox="0 0 820 736" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif">
+<defs>
+<filter id="cardShadow" x="-4%" y="-4%" width="108%" height="112%">
+<feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.06"/>
+</filter>
+<marker id="arrowHead" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M 1 1 L 9 5 L 1 9 z" fill="#94a3b8"/>
+</marker>
+<marker id="arrowHeadAccent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M 1 1 L 9 5 L 1 9 z" fill="#4f46e5"/>
+</marker>
+</defs>
+<rect x="1" y="1" width="818" height="734" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<path d="M 15 2 H 805 A 13 13 0 0 1 818 15 V 78 H 2 V 15 A 13 13 0 0 1 15 2 Z" fill="#f8fafc"/>
+<line x1="2" y1="78" x2="818" y2="78" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="20" y="19" width="4" height="42" rx="2" fill="#4f46e5"/>
+<text x="34" y="39" font-size="18" font-weight="700" fill="#1f2937">四条模型路线的结构性差异</text>
+<text x="34" y="61" font-size="12.5" fill="#6b7280">刻度为教学示意，用于呈现差异方向，非论文实测分数</text>
+<rect x="726" y="22" width="72" height="24" rx="12" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1"/>
+<text x="762.0" y="38" font-size="11.5" font-weight="600" fill="#4f46e5" text-anchor="middle">多维对比</text>
+<rect x="24.0" y="94" width="10" height="10" rx="3" fill="#4f46e5"/>
+<text x="39.0" y="103.5" font-size="11.5" font-weight="600" fill="#374151">选择题适配</text>
+<rect x="119.5" y="94" width="10" height="10" rx="3" fill="#0284c7"/>
+<text x="134.5" y="103.5" font-size="11.5" font-weight="600" fill="#374151">开放题得分</text>
+<rect x="215.0" y="94" width="10" height="10" rx="3" fill="#059669"/>
+<text x="230.0" y="103.5" font-size="11.5" font-weight="600" fill="#374151">图像题覆盖</text>
+<rect x="310.5" y="94" width="10" height="10" rx="3" fill="#d97706"/>
+<text x="325.5" y="103.5" font-size="11.5" font-weight="600" fill="#374151">few-shot 稳定性</text>
+<rect x="436.6" y="94" width="10" height="10" rx="3" fill="#e11d48"/>
+<text x="451.6" y="103.5" font-size="11.5" font-weight="600" fill="#374151">token 代价</text>
+<rect x="24" y="126" width="772" height="138" rx="11" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.1" filter="url(#cardShadow)"/>
+<text x="38" y="151" font-size="14" font-weight="700" fill="#1f2937">指令微调纯文本</text>
+<text x="38.0" y="169.0" font-size="11.2" fill="#64748b"><tspan x="38.0" dy="0">成本最低，但 26.7% 需图题直接出局</tspan><tspan x="38.0" dy="15.5">，开放题往往只给结论</tspan></text>
+<line x1="240" y1="136" x2="240" y2="254" stroke="#e2e8f0" stroke-width="1"/>
+<text x="254" y="151.5" font-size="11.5" fill="#64748b">选择题适配</text>
+<rect x="366" y="141.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="141.0" width="255.1" height="13" rx="4" fill="#4f46e5" opacity="0.78"/>
+<text x="704" y="151.5" font-size="11.8" font-weight="500" fill="#1f2937">70</text>
+<text x="254" y="175.5" font-size="11.5" fill="#64748b">开放题得分</text>
+<rect x="366" y="165.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="165.0" width="159.4" height="13" rx="4" fill="#0284c7" opacity="0.78"/>
+<text x="704" y="175.5" font-size="11.8" font-weight="500" fill="#1f2937">35</text>
+<text x="254" y="199.5" font-size="11.5" fill="#64748b">图像题覆盖</text>
+<rect x="366" y="189.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="189.0" width="13.1" height="13" rx="4" fill="#059669" opacity="0.78"/>
+<text x="704" y="199.5" font-size="11.8" font-weight="500" fill="#1f2937"></text>
+<text x="254" y="223.5" font-size="11.5" fill="#64748b">few-shot 稳定性</text>
+<rect x="366" y="213.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="213.0" width="328.0" height="13" rx="4" fill="#d97706" opacity="1.0"/>
+<text x="704" y="223.5" font-size="11.8" font-weight="700" fill="#d97706">★ 60</text>
+<text x="254" y="247.5" font-size="11.5" fill="#64748b">token 代价</text>
+<rect x="366" y="237.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="237.0" width="65.6" height="13" rx="4" fill="#e11d48" opacity="0.78"/>
+<text x="704" y="247.5" font-size="11.8" font-weight="500" fill="#1f2937">20</text>
+<rect x="24" y="276" width="772" height="138" rx="11" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.1" filter="url(#cardShadow)"/>
+<text x="38" y="301" font-size="14" font-weight="700" fill="#1f2937">指令微调视觉语言</text>
+<text x="38.0" y="319.0" font-size="11.2" fill="#64748b"><tspan x="38.0" dy="0">读图是强项，多步推导与书写完整过</tspan><tspan x="38.0" dy="15.5">程仍不稳定</tspan></text>
+<line x1="240" y1="286" x2="240" y2="404" stroke="#e2e8f0" stroke-width="1"/>
+<text x="254" y="301.5" font-size="11.5" fill="#64748b">选择题适配</text>
+<rect x="366" y="291.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="291.0" width="284.3" height="13" rx="4" fill="#4f46e5" opacity="0.78"/>
+<text x="704" y="301.5" font-size="11.8" font-weight="500" fill="#1f2937">78</text>
+<text x="254" y="325.5" font-size="11.5" fill="#64748b">开放题得分</text>
+<rect x="366" y="315.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="315.0" width="205.0" height="13" rx="4" fill="#0284c7" opacity="0.78"/>
+<text x="704" y="325.5" font-size="11.8" font-weight="500" fill="#1f2937">45</text>
+<text x="254" y="349.5" font-size="11.5" fill="#64748b">图像题覆盖</text>
+<rect x="366" y="339.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="339.0" width="307.5" height="13" rx="4" fill="#059669" opacity="0.78"/>
+<text x="704" y="349.5" font-size="11.8" font-weight="500" fill="#1f2937">75</text>
+<text x="254" y="373.5" font-size="11.5" fill="#64748b">few-shot 稳定性</text>
+<rect x="366" y="363.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="363.0" width="300.7" height="13" rx="4" fill="#d97706" opacity="0.78"/>
+<text x="704" y="373.5" font-size="11.8" font-weight="500" fill="#1f2937">55</text>
+<text x="254" y="397.5" font-size="11.5" fill="#64748b">token 代价</text>
+<rect x="366" y="387.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="387.0" width="131.2" height="13" rx="4" fill="#e11d48" opacity="0.78"/>
+<text x="704" y="397.5" font-size="11.8" font-weight="500" fill="#1f2937">40</text>
+<rect x="24" y="426" width="772" height="138" rx="11" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.1" filter="url(#cardShadow)"/>
+<text x="38" y="451" font-size="14" font-weight="700" fill="#1f2937">推理型纯文本</text>
+<text x="38.0" y="469.0" font-size="11.2" fill="#64748b"><tspan x="38.0" dy="0">选择题领先，但缺视觉输入，图像题</tspan><tspan x="38.0" dy="15.5">与图文多步题拿不到分</tspan></text>
+<line x1="240" y1="436" x2="240" y2="554" stroke="#e2e8f0" stroke-width="1"/>
+<text x="254" y="451.5" font-size="11.5" fill="#64748b">选择题适配</text>
+<rect x="366" y="441.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="441.0" width="320.7" height="13" rx="4" fill="#4f46e5" opacity="0.78"/>
+<text x="704" y="451.5" font-size="11.8" font-weight="500" fill="#1f2937">88</text>
+<text x="254" y="475.5" font-size="11.5" fill="#64748b">开放题得分</text>
+<rect x="366" y="465.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="465.0" width="250.6" height="13" rx="4" fill="#0284c7" opacity="0.78"/>
+<text x="704" y="475.5" font-size="11.8" font-weight="500" fill="#1f2937">55</text>
+<text x="254" y="499.5" font-size="11.5" fill="#64748b">图像题覆盖</text>
+<rect x="366" y="489.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="489.0" width="13.1" height="13" rx="4" fill="#059669" opacity="0.78"/>
+<text x="704" y="499.5" font-size="11.8" font-weight="500" fill="#1f2937"></text>
+<text x="254" y="523.5" font-size="11.5" fill="#64748b">few-shot 稳定性</text>
+<rect x="366" y="513.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="513.0" width="246.0" height="13" rx="4" fill="#d97706" opacity="0.78"/>
+<text x="704" y="523.5" font-size="11.8" font-weight="500" fill="#1f2937">45</text>
+<text x="254" y="547.5" font-size="11.5" fill="#64748b">token 代价</text>
+<rect x="366" y="537.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="537.0" width="246.0" height="13" rx="4" fill="#e11d48" opacity="0.78"/>
+<text x="704" y="547.5" font-size="11.8" font-weight="500" fill="#1f2937">75</text>
+<rect x="24" y="576" width="772" height="138" rx="11" fill="#eef2ff" stroke="#4f46e5" stroke-width="1.8" filter="url(#cardShadow)"/>
+<text x="38" y="601" font-size="14" font-weight="700" fill="#1f2937">推理型视觉语言</text>
+<rect x="38" y="609" width="58" height="18" rx="9" fill="#4f46e5"/>
+<text x="67" y="621.5" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">综合优胜</text>
+<text x="38.0" y="639.0" font-size="11.2" fill="#64748b"><tspan x="38.0" dy="0">上限最高，token 与延迟代价也最高</tspan><tspan x="38.0" dy="15.5">，few-shot 增益反而最不确定</tspan></text>
+<line x1="240" y1="586" x2="240" y2="704" stroke="#e2e8f0" stroke-width="1"/>
+<text x="254" y="601.5" font-size="11.5" fill="#64748b">选择题适配</text>
+<rect x="366" y="591.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="591.0" width="328.0" height="13" rx="4" fill="#4f46e5" opacity="1.0"/>
+<text x="704" y="601.5" font-size="11.8" font-weight="700" fill="#4f46e5">★ 90</text>
+<text x="254" y="625.5" font-size="11.5" fill="#64748b">开放题得分</text>
+<rect x="366" y="615.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="615.0" width="328.0" height="13" rx="4" fill="#0284c7" opacity="1.0"/>
+<text x="704" y="625.5" font-size="11.8" font-weight="700" fill="#0284c7">★ 72</text>
+<text x="254" y="649.5" font-size="11.5" fill="#64748b">图像题覆盖</text>
+<rect x="366" y="639.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="639.0" width="328.0" height="13" rx="4" fill="#059669" opacity="1.0"/>
+<text x="704" y="649.5" font-size="11.8" font-weight="700" fill="#059669">★ 80</text>
+<text x="254" y="673.5" font-size="11.5" fill="#64748b">few-shot 稳定性</text>
+<rect x="366" y="663.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="663.0" width="218.7" height="13" rx="4" fill="#d97706" opacity="0.78"/>
+<text x="704" y="673.5" font-size="11.8" font-weight="500" fill="#1f2937">40</text>
+<text x="254" y="697.5" font-size="11.5" fill="#64748b">token 代价</text>
+<rect x="366" y="687.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="687.0" width="328.0" height="13" rx="4" fill="#e11d48" opacity="1.0"/>
+<text x="704" y="697.5" font-size="11.8" font-weight="700" fill="#e11d48">★ 100</text>
+</svg>
