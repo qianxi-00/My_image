@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="640" viewBox="0 0 820 640" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif">
+<defs>
+<filter id="cardShadow" x="-4%" y="-4%" width="108%" height="112%">
+<feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.06"/>
+</filter>
+<marker id="arrowHead" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M 1 1 L 9 5 L 1 9 z" fill="#94a3b8"/>
+</marker>
+<marker id="arrowHeadAccent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M 1 1 L 9 5 L 1 9 z" fill="#4f46e5"/>
+</marker>
+</defs>
+<rect x="1" y="1" width="818" height="638" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<path d="M 15 2 H 805 A 13 13 0 0 1 818 15 V 78 H 2 V 15 A 13 13 0 0 1 15 2 Z" fill="#f8fafc"/>
+<line x1="2" y1="78" x2="818" y2="78" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="20" y="19" width="4" height="42" rx="2" fill="#4f46e5"/>
+<text x="34" y="39" font-size="18" font-weight="700" fill="#1f2937">四条路线的维度对照</text>
+<text x="34" y="61" font-size="12.5" fill="#6b7280">分数为示意性归一化打分，用于呈现路线间的结构性差异</text>
+<rect x="726" y="22" width="72" height="24" rx="12" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1"/>
+<text x="762.0" y="38" font-size="11.5" font-weight="600" fill="#4f46e5" text-anchor="middle">多维对比</text>
+<rect x="24.0" y="94" width="10" height="10" rx="3" fill="#4f46e5"/>
+<text x="39.0" y="103.5" font-size="11.5" font-weight="600" fill="#374151">领域相关性</text>
+<rect x="119.5" y="94" width="10" height="10" rx="3" fill="#0284c7"/>
+<text x="134.5" y="103.5" font-size="11.5" font-weight="600" fill="#374151">标注可用率</text>
+<rect x="215.0" y="94" width="10" height="10" rx="3" fill="#059669"/>
+<text x="230.0" y="103.5" font-size="11.5" font-weight="600" fill="#374151">单位成本</text>
+<rect x="299.0" y="94" width="10" height="10" rx="3" fill="#d97706"/>
+<text x="314.0" y="103.5" font-size="11.5" font-weight="600" fill="#374151">跨领域迁移</text>
+<rect x="24" y="126" width="772" height="114" rx="11" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.1" filter="url(#cardShadow)"/>
+<text x="38" y="151" font-size="14" font-weight="700" fill="#1f2937">预采池加固定策略</text>
+<text x="38.0" y="169.0" font-size="11.2" fill="#64748b"><tspan x="38.0" dy="0">成本低但分布由视频池决定</tspan></text>
+<line x1="240" y1="136" x2="240" y2="230" stroke="#e2e8f0" stroke-width="1"/>
+<text x="254" y="151.5" font-size="11.5" fill="#64748b">领域相关性</text>
+<rect x="366" y="141.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="141.0" width="184.5" height="13" rx="4" fill="#4f46e5" opacity="0.78"/>
+<text x="704" y="151.5" font-size="11.8" font-weight="500" fill="#1f2937">45</text>
+<text x="254" y="175.5" font-size="11.5" fill="#64748b">标注可用率</text>
+<rect x="366" y="165.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="165.0" width="220.0" height="13" rx="4" fill="#0284c7" opacity="0.78"/>
+<text x="704" y="175.5" font-size="11.8" font-weight="500" fill="#1f2937">55</text>
+<text x="254" y="199.5" font-size="11.5" fill="#64748b">单位成本</text>
+<rect x="366" y="189.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="189.0" width="318.9" height="13" rx="4" fill="#059669" opacity="0.78"/>
+<text x="704" y="199.5" font-size="11.8" font-weight="500" fill="#1f2937">70</text>
+<text x="254" y="223.5" font-size="11.5" fill="#64748b">跨领域迁移</text>
+<rect x="366" y="213.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="213.0" width="154.4" height="13" rx="4" fill="#d97706" opacity="0.78"/>
+<text x="704" y="223.5" font-size="11.8" font-weight="500" fill="#1f2937">40</text>
+<rect x="24" y="252" width="772" height="114" rx="11" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.1" filter="url(#cardShadow)"/>
+<text x="38" y="277" font-size="14" font-weight="700" fill="#1f2937">仅自进化采集</text>
+<text x="38.0" y="295.0" font-size="11.2" fill="#64748b"><tspan x="38.0" dy="0">检索变准，标注仍是瓶颈</tspan></text>
+<line x1="240" y1="262" x2="240" y2="356" stroke="#e2e8f0" stroke-width="1"/>
+<text x="254" y="277.5" font-size="11.5" fill="#64748b">领域相关性</text>
+<rect x="366" y="267.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="267.0" width="319.8" height="13" rx="4" fill="#4f46e5" opacity="0.78"/>
+<text x="704" y="277.5" font-size="11.8" font-weight="500" fill="#1f2937">78</text>
+<text x="254" y="301.5" font-size="11.5" fill="#64748b">标注可用率</text>
+<rect x="366" y="291.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="291.0" width="220.0" height="13" rx="4" fill="#0284c7" opacity="0.78"/>
+<text x="704" y="301.5" font-size="11.8" font-weight="500" fill="#1f2937">55</text>
+<text x="254" y="325.5" font-size="11.5" fill="#64748b">单位成本</text>
+<rect x="366" y="315.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="315.0" width="296.1" height="13" rx="4" fill="#059669" opacity="0.78"/>
+<text x="704" y="325.5" font-size="11.8" font-weight="500" fill="#1f2937">65</text>
+<text x="254" y="349.5" font-size="11.5" fill="#64748b">跨领域迁移</text>
+<rect x="366" y="339.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="339.0" width="270.1" height="13" rx="4" fill="#d97706" opacity="0.78"/>
+<text x="704" y="349.5" font-size="11.8" font-weight="500" fill="#1f2937">70</text>
+<rect x="24" y="378" width="772" height="114" rx="11" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.1" filter="url(#cardShadow)"/>
+<text x="38" y="403" font-size="14" font-weight="700" fill="#1f2937">仅自进化标注</text>
+<text x="38.0" y="421.0" font-size="11.2" fill="#64748b"><tspan x="38.0" dy="0">策略会改，但喂进来的视频仍跑偏</tspan></text>
+<line x1="240" y1="388" x2="240" y2="482" stroke="#e2e8f0" stroke-width="1"/>
+<text x="254" y="403.5" font-size="11.5" fill="#64748b">领域相关性</text>
+<rect x="366" y="393.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="393.0" width="184.5" height="13" rx="4" fill="#4f46e5" opacity="0.78"/>
+<text x="704" y="403.5" font-size="11.8" font-weight="500" fill="#1f2937">45</text>
+<text x="254" y="427.5" font-size="11.5" fill="#64748b">标注可用率</text>
+<rect x="366" y="417.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="417.0" width="320.0" height="13" rx="4" fill="#0284c7" opacity="0.78"/>
+<text x="704" y="427.5" font-size="11.8" font-weight="500" fill="#1f2937">80</text>
+<text x="254" y="451.5" font-size="11.5" fill="#64748b">单位成本</text>
+<rect x="366" y="441.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="441.0" width="282.4" height="13" rx="4" fill="#059669" opacity="1.0"/>
+<text x="704" y="451.5" font-size="11.8" font-weight="700" fill="#059669">★ 62</text>
+<text x="254" y="475.5" font-size="11.5" fill="#64748b">跨领域迁移</text>
+<rect x="366" y="465.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="465.0" width="262.4" height="13" rx="4" fill="#d97706" opacity="0.78"/>
+<text x="704" y="475.5" font-size="11.8" font-weight="500" fill="#1f2937">68</text>
+<rect x="24" y="504" width="772" height="114" rx="11" fill="#eef2ff" stroke="#4f46e5" stroke-width="1.8" filter="url(#cardShadow)"/>
+<text x="38" y="529" font-size="14" font-weight="700" fill="#1f2937">双闭环自进化</text>
+<rect x="38" y="537" width="58" height="18" rx="9" fill="#4f46e5"/>
+<text x="67" y="549.5" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">综合优胜</text>
+<text x="38.0" y="567.0" font-size="11.2" fill="#64748b"><tspan x="38.0" dy="0">两维同时解锁，代价是每轮评测开销</tspan></text>
+<line x1="240" y1="514" x2="240" y2="608" stroke="#e2e8f0" stroke-width="1"/>
+<text x="254" y="529.5" font-size="11.5" fill="#64748b">领域相关性</text>
+<rect x="366" y="519.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="519.0" width="328.0" height="13" rx="4" fill="#4f46e5" opacity="1.0"/>
+<text x="704" y="529.5" font-size="11.8" font-weight="700" fill="#4f46e5">★ 80</text>
+<text x="254" y="553.5" font-size="11.5" fill="#64748b">标注可用率</text>
+<rect x="366" y="543.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="543.0" width="328.0" height="13" rx="4" fill="#0284c7" opacity="1.0"/>
+<text x="704" y="553.5" font-size="11.8" font-weight="700" fill="#0284c7">★ 82</text>
+<text x="254" y="577.5" font-size="11.5" fill="#64748b">单位成本</text>
+<rect x="366" y="567.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="567.0" width="328.0" height="13" rx="4" fill="#059669" opacity="0.78"/>
+<text x="704" y="577.5" font-size="11.8" font-weight="500" fill="#1f2937">72</text>
+<text x="254" y="601.5" font-size="11.5" fill="#64748b">跨领域迁移</text>
+<rect x="366" y="591.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="591.0" width="328.0" height="13" rx="4" fill="#d97706" opacity="1.0"/>
+<text x="704" y="601.5" font-size="11.8" font-weight="700" fill="#d97706">★ 85</text>
+</svg>
