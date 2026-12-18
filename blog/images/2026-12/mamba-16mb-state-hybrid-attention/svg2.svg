@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="942" viewBox="0 0 800 942" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif">
+<defs>
+<filter id="cardShadow" x="-4%" y="-4%" width="108%" height="112%">
+<feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.06"/>
+</filter>
+<marker id="arrowHead" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M 1 1 L 9 5 L 1 9 z" fill="#94a3b8"/>
+</marker>
+<marker id="arrowHeadAccent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M 1 1 L 9 5 L 1 9 z" fill="#4f46e5"/>
+</marker>
+</defs>
+<rect x="1" y="1" width="798" height="940" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<path d="M 15 2 H 785 A 13 13 0 0 1 798 15 V 78 H 2 V 15 A 13 13 0 0 1 15 2 Z" fill="#f8fafc"/>
+<line x1="2" y1="78" x2="798" y2="78" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="20" y="19" width="4" height="42" rx="2" fill="#4f46e5"/>
+<text x="34" y="39" font-size="18" font-weight="700" fill="#1f2937">100K 文档找电话号：纯 Mamba 与 7:1 混合</text>
+<text x="34" y="61" font-size="12.5" fill="#6b7280">以 32 层、d_model=2048、d_state=64、GQA 8 头为示例口径</text>
+<rect x="706" y="22" width="72" height="24" rx="12" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1"/>
+<text x="742.0" y="38" font-size="11.5" font-weight="600" fill="#4f46e5" text-anchor="middle">实例推演</text>
+<rect x="24" y="98" width="752" height="64" rx="11" fill="#f0f9ff" stroke="#0284c7" stroke-width="1.4" filter="url(#cardShadow)"/>
+<rect x="24" y="98" width="6" height="64" rx="3" fill="#0284c7"/>
+<rect x="42" y="110" width="60" height="20" rx="6" fill="#0284c7"/>
+<text x="72" y="124" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">INPUT</text>
+<text x="112" y="124" font-size="13.5" font-weight="700" fill="#0369a1">输入</text>
+<text x="112.0" y="145.0" font-size="12.5" fill="#1f2937"><tspan x="112.0" dy="0">100K token 文档，电话 021-5550-1234 在第 87,432 个 token</tspan></text>
+<line x1="400.0" y1="164" x2="400.0" y2="181" stroke="#6366f1" stroke-width="2" marker-end="url(#arrowHeadAccent)"/>
+<rect x="24" y="184" width="752" height="112" rx="11" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3" filter="url(#cardShadow)"/>
+<circle cx="54" cy="210" r="14" fill="#4f46e5"/>
+<text x="54" y="214.5" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<text x="80" y="212" font-size="14" font-weight="700" fill="#1f2937">纯 Mamba 状态</text>
+<text x="80.0" y="232.0" font-size="12.5" fill="#374151"><tspan x="80.0" dy="0">每层 2048×64×4B=512KB，32 层合计 512KB×32=16MB</tspan></text>
+<rect x="80" y="254.0" width="678" height="26.0" rx="7" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1"/>
+<text x="92" y="271.0" font-size="11.5" font-weight="700" fill="#4f46e5">→</text>
+<text x="110.0" y="271.0" font-size="11.8" fill="#1f2937" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace"><tspan x="110.0" dy="0">16MB 固定状态</tspan></text>
+<line x1="400.0" y1="298" x2="400.0" y2="315" stroke="#6366f1" stroke-width="2" marker-end="url(#arrowHeadAccent)"/>
+<rect x="24" y="318" width="752" height="112" rx="11" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3" filter="url(#cardShadow)"/>
+<circle cx="54" cy="344" r="14" fill="#4f46e5"/>
+<text x="54" y="348.5" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<text x="80" y="346" font-size="14" font-weight="700" fill="#1f2937">读到电话位置</text>
+<text x="80.0" y="366.0" font-size="12.5" fill="#374151"><tspan x="80.0" dy="0">第 87,432 个 token 被写入状态，后面 12,568 个 token 继续覆写同一块状态</tspan></text>
+<rect x="80" y="388.0" width="678" height="26.0" rx="7" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1"/>
+<text x="92" y="405.0" font-size="11.5" font-weight="700" fill="#4f46e5">→</text>
+<text x="110.0" y="405.0" font-size="11.8" fill="#1f2937" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace"><tspan x="110.0" dy="0">细节被逐步稀释</tspan></text>
+<line x1="400.0" y1="432" x2="400.0" y2="449" stroke="#6366f1" stroke-width="2" marker-end="url(#arrowHeadAccent)"/>
+<rect x="24" y="452" width="752" height="112" rx="11" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3" filter="url(#cardShadow)"/>
+<circle cx="54" cy="478" r="14" fill="#4f46e5"/>
+<text x="54" y="482.5" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<text x="80" y="480" font-size="14" font-weight="700" fill="#1f2937">混合层排布</text>
+<text x="80.0" y="500.0" font-size="12.5" fill="#374151"><tspan x="80.0" dy="0">32 层拆成 28 层 Mamba 加 4 层全注意力，注意力放在第 8、16、24、32 层</tspan></text>
+<rect x="80" y="522.0" width="678" height="26.0" rx="7" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1"/>
+<text x="92" y="539.0" font-size="11.5" font-weight="700" fill="#4f46e5">→</text>
+<text x="110.0" y="539.0" font-size="11.8" fill="#1f2937" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace"><tspan x="110.0" dy="0">仅 4 层保留 KV</tspan></text>
+<line x1="400.0" y1="566" x2="400.0" y2="583" stroke="#6366f1" stroke-width="2" marker-end="url(#arrowHeadAccent)"/>
+<rect x="24" y="586" width="752" height="112" rx="11" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3" filter="url(#cardShadow)"/>
+<circle cx="54" cy="612" r="14" fill="#4f46e5"/>
+<text x="54" y="616.5" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<text x="80" y="614" font-size="14" font-weight="700" fill="#1f2937">KV Cache 计算</text>
+<text x="80.0" y="634.0" font-size="12.5" fill="#374151"><tspan x="80.0" dy="0">每层每 token 2×8×128×2B=4KB；100K×4KB×4=1.6GB，对比 32 层 12.8GB 省 87.5%</tspan></text>
+<rect x="80" y="656.0" width="678" height="26.0" rx="7" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1"/>
+<text x="92" y="673.0" font-size="11.5" font-weight="700" fill="#4f46e5">→</text>
+<text x="110.0" y="673.0" font-size="11.8" fill="#1f2937" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace"><tspan x="110.0" dy="0">1.6GB KV 加 16MB 状态</tspan></text>
+<line x1="400.0" y1="700" x2="400.0" y2="717" stroke="#6366f1" stroke-width="2" marker-end="url(#arrowHeadAccent)"/>
+<rect x="24" y="720" width="752" height="112" rx="11" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3" filter="url(#cardShadow)"/>
+<circle cx="54" cy="746" r="14" fill="#4f46e5"/>
+<text x="54" y="750.5" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+<text x="80" y="748" font-size="14" font-weight="700" fill="#1f2937">检索对齐</text>
+<text x="80.0" y="768.0" font-size="12.5" fill="#374151"><tspan x="80.0" dy="0">问题 token 在注意力层直接与电话位置做点积，绕开状态压缩的遗忘通道</tspan></text>
+<rect x="80" y="790.0" width="678" height="26.0" rx="7" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1"/>
+<text x="92" y="807.0" font-size="11.5" font-weight="700" fill="#4f46e5">→</text>
+<text x="110.0" y="807.0" font-size="11.8" fill="#1f2937" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace"><tspan x="110.0" dy="0">召回约 62% 升到 98%</tspan></text>
+<line x1="400.0" y1="834" x2="400.0" y2="851" stroke="#6366f1" stroke-width="2" marker-end="url(#arrowHeadAccent)"/>
+<rect x="24" y="854" width="752" height="64" rx="11" fill="#ecfdf5" stroke="#059669" stroke-width="1.4" filter="url(#cardShadow)"/>
+<rect x="24" y="854" width="6" height="64" rx="3" fill="#059669"/>
+<rect x="42" y="866" width="66" height="20" rx="6" fill="#059669"/>
+<text x="75" y="880" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">OUTPUT</text>
+<text x="118" y="880" font-size="13.5" font-weight="700" fill="#047857">输出</text>
+<text x="118.0" y="901.0" font-size="12.5" fill="#1f2937" font-weight="500"><tspan x="118.0" dy="0">答出 021-5550-1234，KV Cache 省 87.5%</tspan></text>
+</svg>
