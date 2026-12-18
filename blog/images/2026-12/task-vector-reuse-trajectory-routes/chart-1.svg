@@ -20,18 +20,18 @@
 <text x="662.0" y="38" font-size="11.5" font-weight="600" fill="#4f46e5" text-anchor="middle">数据对比</text>
 <rect x="236" y="103" width="386" height="20" rx="5" fill="#f1f5f9"/>
 <text x="24" y="117" font-size="13" fill="#374151">SFT-then-Eval</text>
-<rect x="236" y="103" width="17.5" height="20" rx="5" fill="#6366f1" opacity="0.95"/>
-<text x="261.5" y="117" font-size="12.5" font-weight="600" fill="#1f2937">1</text>
+<rect x="236" y="103" width="4.0" height="20" rx="5" fill="#6366f1" opacity="0.95"/>
+<text x="248.0" y="117" font-size="12.5" font-weight="600" fill="#1f2937">1</text>
 <rect x="236" y="141" width="386" height="20" rx="5" fill="#f1f5f9"/>
 <text x="24" y="155" font-size="13" fill="#374151">直传任务向量</text>
 <rect x="236" y="141" width="4.0" height="20" rx="5" fill="#6366f1" opacity="0.90"/>
 <text x="248.0" y="155" font-size="12.5" font-weight="600" fill="#1f2937">0</text>
 <rect x="236" y="179" width="386" height="20" rx="5" fill="#f1f5f9"/>
 <text x="24" y="193" font-size="13" fill="#374151">PCA 引导修正</text>
-<rect x="236" y="179" width="17.5" height="20" rx="5" fill="#6366f1" opacity="0.85"/>
-<text x="261.5" y="193" font-size="12.5" font-weight="600" fill="#1f2937">1</text>
+<rect x="236" y="179" width="386.0" height="20" rx="5" fill="#6366f1" opacity="0.85"/>
+<text x="630.0" y="193" font-size="12.5" font-weight="600" fill="#1f2937">100</text>
 <rect x="236" y="217" width="386" height="20" rx="5" fill="#f1f5f9"/>
 <text x="24" y="231" font-size="13" fill="#374151">热启动续训</text>
-<rect x="236" y="217" width="386.0" height="20" rx="5" fill="#6366f1" opacity="0.80"/>
-<text x="630.0" y="231" font-size="12.5" font-weight="600" fill="#1f2937">22</text>
+<rect x="236" y="217" width="84.9" height="20" rx="5" fill="#6366f1" opacity="0.80"/>
+<text x="328.9" y="231" font-size="12.5" font-weight="600" fill="#1f2937">22</text>
 </svg>
