@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="646" viewBox="0 0 820 646" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif">
+<defs>
+<filter id="cardShadow" x="-4%" y="-4%" width="108%" height="112%">
+<feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.06"/>
+</filter>
+<marker id="arrowHead" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M 1 1 L 9 5 L 1 9 z" fill="#94a3b8"/>
+</marker>
+<marker id="arrowHeadAccent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M 1 1 L 9 5 L 1 9 z" fill="#4f46e5"/>
+</marker>
+</defs>
+<rect x="1" y="1" width="818" height="644" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<path d="M 15 2 H 805 A 13 13 0 0 1 818 15 V 78 H 2 V 15 A 13 13 0 0 1 15 2 Z" fill="#f8fafc"/>
+<line x1="2" y1="78" x2="818" y2="78" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="20" y="19" width="4" height="42" rx="2" fill="#4f46e5"/>
+<text x="34" y="39" font-size="18" font-weight="700" fill="#1f2937">权重编辑处方的自动严格分对照</text>
+<text x="34" y="61" font-size="12.5" fill="#6b7280">三款旗舰模型按适配器谱剖面开处方，满分 240</text>
+<rect x="726" y="22" width="72" height="24" rx="12" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1"/>
+<text x="762.0" y="38" font-size="11.5" font-weight="600" fill="#4f46e5" text-anchor="middle">多维对比</text>
+<rect x="24.0" y="94" width="10" height="10" rx="3" fill="#4f46e5"/>
+<text x="39.0" y="103.5" font-size="11.5" font-weight="600" fill="#374151">自动严格分（满分240）</text>
+<rect x="187.6" y="94" width="10" height="10" rx="3" fill="#0284c7"/>
+<text x="202.6" y="103.5" font-size="11.5" font-weight="600" fill="#374151">Holm 校正后显著性</text>
+<rect x="24" y="126" width="772" height="92" rx="11" fill="#eef2ff" stroke="#4f46e5" stroke-width="1.8" filter="url(#cardShadow)"/>
+<text x="38" y="151" font-size="14" font-weight="700" fill="#1f2937">谱处方最高分</text>
+<rect x="38" y="159" width="58" height="18" rx="9" fill="#4f46e5"/>
+<text x="67" y="171.5" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">综合优胜</text>
+<text x="38.0" y="189.0" font-size="11.2" fill="#64748b"><tspan x="38.0" dy="0">三款旗舰给处方的最高自动严格分，</tspan><tspan x="38.0" dy="15.5">未通过 Holm 校正</tspan></text>
+<line x1="240" y1="136" x2="240" y2="208" stroke="#e2e8f0" stroke-width="1"/>
+<text x="254" y="164.5" font-size="11.5" fill="#64748b">自动严格分（满分…</text>
+<rect x="366" y="154.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="154.0" width="328.0" height="13" rx="4" fill="#4f46e5" opacity="1.0"/>
+<text x="704" y="164.5" font-size="11.8" font-weight="700" fill="#4f46e5">★ 203</text>
+<text x="254" y="188.5" font-size="11.5" fill="#64748b">Holm 校正后显著性</text>
+<rect x="366" y="178.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="178.0" width="13.1" height="13" rx="4" fill="#0284c7" opacity="1.0"/>
+<text x="704" y="188.5" font-size="11.8" font-weight="700" fill="#0284c7">★</text>
+<rect x="24" y="230" width="772" height="76" rx="11" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.1" filter="url(#cardShadow)"/>
+<text x="38" y="255" font-size="14" font-weight="700" fill="#1f2937">固定消融</text>
+<text x="38.0" y="273.0" font-size="11.2" fill="#64748b"><tspan x="38.0" dy="0">与最高分仅差 3 分，说明处方增益未</tspan><tspan x="38.0" dy="15.5">与朴素消融拉开</tspan></text>
+<line x1="240" y1="240" x2="240" y2="296" stroke="#e2e8f0" stroke-width="1"/>
+<text x="254" y="260.5" font-size="11.5" fill="#64748b">自动严格分（满分…</text>
+<rect x="366" y="250.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="250.0" width="323.2" height="13" rx="4" fill="#4f46e5" opacity="0.78"/>
+<text x="704" y="260.5" font-size="11.8" font-weight="500" fill="#1f2937">200</text>
+<text x="254" y="284.5" font-size="11.5" fill="#64748b">Holm 校正后显著性</text>
+<rect x="366" y="274.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="274.0" width="13.1" height="13" rx="4" fill="#0284c7" opacity="1.0"/>
+<text x="704" y="284.5" font-size="11.8" font-weight="700" fill="#0284c7">★</text>
+<rect x="24" y="318" width="772" height="76" rx="11" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.1" filter="url(#cardShadow)"/>
+<text x="38" y="343" font-size="14" font-weight="700" fill="#1f2937">原始基座</text>
+<text x="38.0" y="361.0" font-size="11.2" fill="#64748b"><tspan x="38.0" dy="0">不动权重的基座成绩，已高于完整适</tspan><tspan x="38.0" dy="15.5">配器</tspan></text>
+<line x1="240" y1="328" x2="240" y2="384" stroke="#e2e8f0" stroke-width="1"/>
+<text x="254" y="348.5" font-size="11.5" fill="#64748b">自动严格分（满分…</text>
+<rect x="366" y="338.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="338.0" width="316.7" height="13" rx="4" fill="#4f46e5" opacity="0.78"/>
+<text x="704" y="348.5" font-size="11.8" font-weight="500" fill="#1f2937">196</text>
+<text x="254" y="372.5" font-size="11.5" fill="#64748b">Holm 校正后显著性</text>
+<rect x="366" y="362.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="362.0" width="13.1" height="13" rx="4" fill="#0284c7" opacity="1.0"/>
+<text x="704" y="372.5" font-size="11.8" font-weight="700" fill="#0284c7">★</text>
+<rect x="24" y="406" width="772" height="68" rx="11" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.1" filter="url(#cardShadow)"/>
+<text x="38" y="431" font-size="14" font-weight="700" fill="#1f2937">完整适配器</text>
+<text x="38.0" y="449.0" font-size="11.2" fill="#64748b"><tspan x="38.0" dy="0">整块 LoRA 权重反而低于基座 2 分</tspan></text>
+<line x1="240" y1="416" x2="240" y2="464" stroke="#e2e8f0" stroke-width="1"/>
+<text x="254" y="432.5" font-size="11.5" fill="#64748b">自动严格分（满分…</text>
+<rect x="366" y="422.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="422.0" width="313.5" height="13" rx="4" fill="#4f46e5" opacity="0.78"/>
+<text x="704" y="432.5" font-size="11.8" font-weight="500" fill="#1f2937">194</text>
+<text x="254" y="456.5" font-size="11.5" fill="#64748b">Holm 校正后显著性</text>
+<rect x="366" y="446.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="446.0" width="13.1" height="13" rx="4" fill="#0284c7" opacity="1.0"/>
+<text x="704" y="456.5" font-size="11.8" font-weight="700" fill="#0284c7">★</text>
+<rect x="24" y="486" width="772" height="76" rx="11" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.1" filter="url(#cardShadow)"/>
+<text x="38" y="511" font-size="14" font-weight="700" fill="#1f2937">随机掩码</text>
+<text x="38.0" y="529.0" font-size="11.2" fill="#64748b"><tspan x="38.0" dy="0">随机改权重的下界，与完整适配器只</tspan><tspan x="38.0" dy="15.5">差 1 分</tspan></text>
+<line x1="240" y1="496" x2="240" y2="552" stroke="#e2e8f0" stroke-width="1"/>
+<text x="254" y="516.5" font-size="11.5" fill="#64748b">自动严格分（满分…</text>
+<rect x="366" y="506.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="506.0" width="311.8" height="13" rx="4" fill="#4f46e5" opacity="0.78"/>
+<text x="704" y="516.5" font-size="11.8" font-weight="500" fill="#1f2937">193</text>
+<text x="254" y="540.5" font-size="11.5" fill="#64748b">Holm 校正后显著性</text>
+<rect x="366" y="530.0" width="328" height="13" rx="4" fill="#e2e8f0" opacity="0.6"/>
+<rect x="366" y="530.0" width="13.1" height="13" rx="4" fill="#0284c7" opacity="1.0"/>
+<text x="704" y="540.5" font-size="11.8" font-weight="700" fill="#0284c7">★</text>
+<rect x="24" y="582.0" width="772" height="42.0" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<rect x="36" y="592.0" width="66" height="22" rx="6" fill="#4f46e5"/>
+<text x="69" y="607.0" font-size="11.5" font-weight="700" fill="#ffffff" text-anchor="middle">对比结论</text>
+<text x="114.0" y="607.0" font-size="12.5" fill="#1f2937" font-weight="500"><tspan x="114.0" dy="0">五种权重编辑对照全部未过 Holm 校正，谱处方的 203 分不足以支撑权重级结论。</tspan></text>
+</svg>
