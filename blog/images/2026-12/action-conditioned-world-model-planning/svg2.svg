@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="978" viewBox="0 0 800 978" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif">
+<defs>
+<filter id="cardShadow" x="-4%" y="-4%" width="108%" height="112%">
+<feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.06"/>
+</filter>
+<marker id="arrowHead" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M 1 1 L 9 5 L 1 9 z" fill="#94a3b8"/>
+</marker>
+<marker id="arrowHeadAccent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M 1 1 L 9 5 L 1 9 z" fill="#4f46e5"/>
+</marker>
+</defs>
+<rect x="1" y="1" width="798" height="976" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<path d="M 15 2 H 785 A 13 13 0 0 1 798 15 V 78 H 2 V 15 A 13 13 0 0 1 15 2 Z" fill="#f8fafc"/>
+<line x1="2" y1="78" x2="798" y2="78" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="20" y="19" width="4" height="42" rx="2" fill="#4f46e5"/>
+<text x="34" y="39" font-size="18" font-weight="700" fill="#1f2937">候选动作 A 与 B 的未来分叉走查</text>
+<text x="34" y="61" font-size="12.5" fill="#6b7280">同一帧观测、同样 16 步动作块，只改接触高度</text>
+<rect x="706" y="22" width="72" height="24" rx="12" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1"/>
+<text x="742.0" y="38" font-size="11.5" font-weight="600" fill="#4f46e5" text-anchor="middle">实例推演</text>
+<rect x="24" y="98" width="752" height="82" rx="11" fill="#f0f9ff" stroke="#0284c7" stroke-width="1.4" filter="url(#cardShadow)"/>
+<rect x="24" y="98" width="6" height="82" rx="3" fill="#0284c7"/>
+<rect x="42" y="110" width="60" height="20" rx="6" fill="#0284c7"/>
+<text x="72" y="124" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">INPUT</text>
+<text x="112" y="124" font-size="13.5" font-weight="700" fill="#0369a1">当前观测与状态</text>
+<text x="112.0" y="145.0" font-size="12.5" fill="#1f2937"><tspan x="112.0" dy="0">牛奶盒质心 (0.55,0.05,0.06) m，高 0.14 m，底宽 0.06 m，质量 0.4 kg，摩擦系数 0.3；末端 (0.42,</tspan><tspan x="112.0" dy="18.0">0.05,0.18) m；A 支推顶（接触高 0.12 m），B 支推底（接触高 0.05 m），沿 +x 各推 0.10 m / 16 步</tspan></text>
+<line x1="400.0" y1="182" x2="400.0" y2="199" stroke="#6366f1" stroke-width="2" marker-end="url(#arrowHeadAccent)"/>
+<rect x="24" y="202" width="752" height="112" rx="11" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3" filter="url(#cardShadow)"/>
+<circle cx="54" cy="228" r="14" fill="#4f46e5"/>
+<text x="54" y="232.5" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<text x="80" y="230" font-size="14" font-weight="700" fill="#1f2937">编码观测</text>
+<text x="80.0" y="250.0" font-size="12.5" fill="#374151"><tspan x="80.0" dy="0">两路 224×224 画面各 196 个 patch，融合成 192 个 32 维隐 token</tspan></text>
+<rect x="80" y="272.0" width="678" height="26.0" rx="7" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1"/>
+<text x="92" y="289.0" font-size="11.5" font-weight="700" fill="#4f46e5">→</text>
+<text x="110.0" y="289.0" font-size="11.8" fill="#1f2937" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace"><tspan x="110.0" dy="0">192×32 隐网格</tspan></text>
+<line x1="400.0" y1="316" x2="400.0" y2="333" stroke="#6366f1" stroke-width="2" marker-end="url(#arrowHeadAccent)"/>
+<rect x="24" y="336" width="752" height="130" rx="11" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3" filter="url(#cardShadow)"/>
+<circle cx="54" cy="362" r="14" fill="#4f46e5"/>
+<text x="54" y="366.5" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<text x="80" y="364" font-size="14" font-weight="700" fill="#1f2937">算物理门槛</text>
+<text x="80.0" y="384.0" font-size="12.5" fill="#374151"><tspan x="80.0" dy="0">倾覆需力矩 0.4×9.8×0.03 = 0.118 N·m，A 支力臂 0.12 m 故 F&gt;0.98 N 即翻；滑动需 F&gt;0.3×0.4×9.8 = 1.18 N</tspan><tspan x="80.0" dy="18.0">，B 支力臂 0.05 m 力矩仅 0.06 N·m</tspan></text>
+<rect x="80" y="424.0" width="678" height="26.0" rx="7" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1"/>
+<text x="92" y="441.0" font-size="11.5" font-weight="700" fill="#4f46e5">→</text>
+<text x="110.0" y="441.0" font-size="11.8" fill="#1f2937" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace"><tspan x="110.0" dy="0">A 倾覆阈 0.98 N / B 滑动阈 1.18 N</tspan></text>
+<line x1="400.0" y1="468" x2="400.0" y2="485" stroke="#6366f1" stroke-width="2" marker-end="url(#arrowHeadAccent)"/>
+<rect x="24" y="488" width="752" height="112" rx="11" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3" filter="url(#cardShadow)"/>
+<circle cx="54" cy="514" r="14" fill="#4f46e5"/>
+<text x="54" y="518.5" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<text x="80" y="516" font-size="14" font-weight="700" fill="#1f2937">A 支滚动 16 帧</text>
+<text x="80.0" y="536.0" font-size="12.5" fill="#374151"><tspan x="80.0" dy="0">第 12 帧解码出盒体绕底边转 62°、洒漏像素占 8.3%，奖励模型 -1、置信 0.87</tspan></text>
+<rect x="80" y="558.0" width="678" height="26.0" rx="7" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1"/>
+<text x="92" y="575.0" font-size="11.5" font-weight="700" fill="#4f46e5">→</text>
+<text x="110.0" y="575.0" font-size="11.8" fill="#1f2937" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace"><tspan x="110.0" dy="0">得分 -1×0.87 + 0.2×0.13 = -0.844</tspan></text>
+<line x1="400.0" y1="602" x2="400.0" y2="619" stroke="#6366f1" stroke-width="2" marker-end="url(#arrowHeadAccent)"/>
+<rect x="24" y="622" width="752" height="112" rx="11" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3" filter="url(#cardShadow)"/>
+<circle cx="54" cy="648" r="14" fill="#4f46e5"/>
+<text x="54" y="652.5" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<text x="80" y="650" font-size="14" font-weight="700" fill="#1f2937">B 支滚动 16 帧</text>
+<text x="80.0" y="670.0" font-size="12.5" fill="#374151"><tspan x="80.0" dy="0">第 12 帧位移 0.075 m、倾角 2°、无洒漏，奖励模型 +1、置信 0.91</tspan></text>
+<rect x="80" y="692.0" width="678" height="26.0" rx="7" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1"/>
+<text x="92" y="709.0" font-size="11.5" font-weight="700" fill="#4f46e5">→</text>
+<text x="110.0" y="709.0" font-size="11.8" fill="#1f2937" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace"><tspan x="110.0" dy="0">得分 +1×0.91 + 0.2×0.09 = +0.93</tspan></text>
+<line x1="400.0" y1="736" x2="400.0" y2="753" stroke="#6366f1" stroke-width="2" marker-end="url(#arrowHeadAccent)"/>
+<rect x="24" y="756" width="752" height="112" rx="11" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3" filter="url(#cardShadow)"/>
+<circle cx="54" cy="782" r="14" fill="#4f46e5"/>
+<text x="54" y="786.5" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+<text x="80" y="784" font-size="14" font-weight="700" fill="#1f2937">择优与截断执行</text>
+<text x="80.0" y="804.0" font-size="12.5" fill="#374151"><tspan x="80.0" dy="0">B 支高 1.77 分，下发其前 4 步；单次滚动 0.35 s 小于 0.5 s 控制周期</tspan></text>
+<rect x="80" y="826.0" width="678" height="26.0" rx="7" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1"/>
+<text x="92" y="843.0" font-size="11.5" font-weight="700" fill="#4f46e5">→</text>
+<text x="110.0" y="843.0" font-size="11.8" fill="#1f2937" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace"><tspan x="110.0" dy="0">下发 B 支前 4 步</tspan></text>
+<line x1="400.0" y1="870" x2="400.0" y2="887" stroke="#6366f1" stroke-width="2" marker-end="url(#arrowHeadAccent)"/>
+<rect x="24" y="890" width="752" height="64" rx="11" fill="#ecfdf5" stroke="#059669" stroke-width="1.4" filter="url(#cardShadow)"/>
+<rect x="24" y="890" width="6" height="64" rx="3" fill="#059669"/>
+<rect x="42" y="902" width="66" height="20" rx="6" fill="#059669"/>
+<text x="75" y="916" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">OUTPUT</text>
+<text x="118" y="916" font-size="13.5" font-weight="700" fill="#047857">最终决策</text>
+<text x="118.0" y="937.0" font-size="12.5" fill="#1f2937" font-weight="500"><tspan x="118.0" dy="0">执行 B 支低位贴底平移，第 12 帧预测洒漏概率由 0.87 降到 0.04，4 步后重观测再滚一轮</tspan></text>
+</svg>
