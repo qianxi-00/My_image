@@ -15,7 +15,7 @@
 <line x1="2" y1="78" x2="798" y2="78" stroke="#e2e8f0" stroke-width="1"/>
 <rect x="20" y="19" width="4" height="42" rx="2" fill="#4f46e5"/>
 <text x="34" y="39" font-size="18" font-weight="700" fill="#1f2937">用倒放对照蒸馏补上视频模型的时序方向 实例推演</text>
-<text x="34" y="61" font-size="12.5" fill="#6b7280">从方向信息在隐层、没进答案的诊断出发，拆解 TRoD 如何用正放/倒放对照和 on-policy</text>
+<text x="34" y="61" font-size="12.5" fill="#6b7280">TRoD 不训练方向判别器，而是把同一视频的正放与精确倒放当作对照探针，用冻结教师的成对分布把</text>
 <rect x="706" y="22" width="72" height="24" rx="12" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1"/>
 <text x="742.0" y="38" font-size="11.5" font-weight="600" fill="#4f46e5" text-anchor="middle">实例推演</text>
 <rect x="24" y="98" width="752" height="64" rx="11" fill="#f0f9ff" stroke="#0284c7" stroke-width="1.4" filter="url(#cardShadow)"/>
