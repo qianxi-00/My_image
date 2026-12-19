@@ -15,7 +15,7 @@
 <line x1="2" y1="78" x2="798" y2="78" stroke="#e2e8f0" stroke-width="1"/>
 <rect x="20" y="19" width="4" height="42" rx="2" fill="#4f46e5"/>
 <text x="34" y="39" font-size="18" font-weight="700" fill="#1f2937">多目标对齐与价值多元性：当&#39;正确&#39;不止一种时，对齐该怎么办 实例推演</text>
-<text x="34" y="61" font-size="12.5" fill="#6b7280">把帮助性、安全性、文化敏感性压进一个标量奖励，会系统性抹平少数群体的偏好。本文从标量化、帕累托对</text>
+<text x="34" y="61" font-size="12.5" fill="#6b7280">具体样例分步走查</text>
 <rect x="706" y="22" width="72" height="24" rx="12" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1"/>
 <text x="742.0" y="38" font-size="11.5" font-weight="600" fill="#4f46e5" text-anchor="middle">实例推演</text>
 <rect x="24" y="98" width="752" height="64" rx="11" fill="#f0f9ff" stroke="#0284c7" stroke-width="1.4" filter="url(#cardShadow)"/>
