@@ -23,7 +23,7 @@
 <text x="49.0" y="130.0" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">01</text>
 <rect x="129.3" y="116.0" width="53.7" height="20" rx="10" fill="#e2e8f0"/>
 <text x="156.2" y="129.5" font-size="10.5" font-weight="600" fill="#334155" text-anchor="middle">Stage 1</text>
-<text x="36.0" y="156.0" font-size="13.8" fill="#1f2937" font-weight="700"><tspan x="36.0" dy="0">先把 4096 个 patch 摆</tspan><tspan x="36.0" dy="19.0">上</tspan></text>
+<text x="36.0" y="156.0" font-size="13.8" fill="#1f2937" font-weight="700"><tspan x="36.0" dy="0">先算一笔账：896×896</tspan><tspan x="36.0" dy="19.0">的图，4</tspan></text>
 <text x="36.0" y="198.0" font-size="12.0" fill="#374151"><tspan x="36.0" dy="0">第 1 环节核心推演</tspan></text>
 <line x1="198.0" y1="174.5" x2="226.0" y2="174.5" stroke="#6366f1" stroke-width="2" marker-end="url(#arrowHeadAccent)"/>
 <rect x="231.0" y="104.0" width="171.0" height="141.0" rx="12" fill="#eef2ff" stroke="#6366f1" stroke-width="2" filter="url(#cardShadow)"/>
@@ -31,15 +31,15 @@
 <text x="256.0" y="130.0" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">02</text>
 <rect x="336.3" y="116.0" width="53.7" height="20" rx="10" fill="#dbeafe"/>
 <text x="363.2" y="129.5" font-size="10.5" font-weight="600" fill="#1d4ed8" text-anchor="middle">Stage 2</text>
-<text x="243.0" y="156.0" font-size="13.8" fill="#1f2937" font-weight="700"><tspan x="243.0" dy="0">六条路线，六种回答</tspan></text>
-<text x="243.0" y="179.0" font-size="12.0" fill="#374151"><tspan x="243.0" dy="0">第 2 环节核心推演</tspan></text>
+<text x="243.0" y="156.0" font-size="13.8" fill="#1f2937" font-weight="700"><tspan x="243.0" dy="0">同一张图走六遍：每条</tspan><tspan x="243.0" dy="19.0">路线输出什么张量</tspan></text>
+<text x="243.0" y="198.0" font-size="12.0" fill="#374151"><tspan x="243.0" dy="0">第 2 环节核心推演</tspan></text>
 <line x1="405.0" y1="174.5" x2="433.0" y2="174.5" stroke="#6366f1" stroke-width="2" marker-end="url(#arrowHeadAccent)"/>
 <rect x="438.0" y="104.0" width="171.0" height="141.0" rx="12" fill="#eef2ff" stroke="#6366f1" stroke-width="2" filter="url(#cardShadow)"/>
 <rect x="450.0" y="116.0" width="26" height="20" rx="6" fill="#4f46e5"/>
 <text x="463.0" y="130.0" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">03</text>
 <rect x="543.3" y="116.0" width="53.7" height="20" rx="10" fill="#dbeafe"/>
 <text x="570.2" y="129.5" font-size="10.5" font-weight="600" fill="#1d4ed8" text-anchor="middle">Stage 3</text>
-<text x="450.0" y="156.0" font-size="13.8" fill="#1f2937" font-weight="700"><tspan x="450.0" dy="0">把同一张图算到底</tspan></text>
+<text x="450.0" y="156.0" font-size="13.8" fill="#1f2937" font-weight="700"><tspan x="450.0" dy="0">六条路线各自在赌什么</tspan></text>
 <text x="450.0" y="179.0" font-size="12.0" fill="#374151"><tspan x="450.0" dy="0">第 3 环节核心推演</tspan></text>
 <line x1="612.0" y1="174.5" x2="640.0" y2="174.5" stroke="#6366f1" stroke-width="2" marker-end="url(#arrowHeadAccent)"/>
 <rect x="645.0" y="104.0" width="171.0" height="141.0" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" filter="url(#cardShadow)"/>
@@ -47,10 +47,10 @@
 <text x="670.0" y="130.0" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">04</text>
 <rect x="750.3" y="116.0" width="53.7" height="20" rx="10" fill="#e2e8f0"/>
 <text x="777.2" y="129.5" font-size="10.5" font-weight="600" fill="#334155" text-anchor="middle">Stage 4</text>
-<text x="657.0" y="156.0" font-size="13.8" fill="#1f2937" font-weight="700"><tspan x="657.0" dy="0">省下来的 token，会不</tspan><tspan x="657.0" dy="19.0">会在别处花</tspan></text>
+<text x="657.0" y="156.0" font-size="13.8" fill="#1f2937" font-weight="700"><tspan x="657.0" dy="0">把六条路线放进同一张</tspan><tspan x="657.0" dy="19.0">账本</tspan></text>
 <text x="657.0" y="198.0" font-size="12.0" fill="#374151"><tspan x="657.0" dy="0">第 4 环节核心推演</tspan></text>
 <rect x="24" y="271.0" width="792" height="42.0" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
 <rect x="36" y="281.0" width="66" height="22" rx="6" fill="#4f46e5"/>
 <text x="69" y="296.0" font-size="11.5" font-weight="700" fill="#ffffff" text-anchor="middle">核心结论</text>
-<text x="114.0" y="296.0" font-size="12.5" fill="#1f2937" font-weight="500"><tspan x="114.0" dy="0">拆解2026年上半年开源VLM视觉Projector的六条路线：MLP直通、PixelShuffle、TokenPacker、D</tspan></text>
+<text x="114.0" y="296.0" font-size="12.5" fill="#1f2937" font-weight="500"><tspan x="114.0" dy="0">2026 年上半年开源 VLM 的视觉 Projector 分化出六条路线：LLaVA 的 MLP 直通、InternVL 的</tspan></text>
 </svg>
