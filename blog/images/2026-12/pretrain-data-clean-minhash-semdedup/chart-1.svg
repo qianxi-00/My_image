@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="svg-title svg-desc" width="820" height="258" viewBox="0 0 820 258" font-family="Inter, -apple-system, &#39;PingFang SC&#39;, &#39;Microsoft YaHei&#39;, monospace">
+<title id="svg-title">同一页抄十遍，模型只学会背答案：显存 / 内存占用对比</title>
+<desc id="svg-desc">同一页抄十遍，模型只学会背答案：显存 / 内存占用对比：共对比 2 项真实定量数据，指标为 显存 / 内存占用对比（越低越优），最优项为 后面每一道关卡都回到这组数字上对照 100GB</desc>
+<defs>
+<filter id="cardShadow" x="-4%" y="-4%" width="108%" height="112%">
+<feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.06"/>
+</filter>
+<marker id="arrowHead" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M 1 1 L 9 5 L 1 9 z" fill="#94a3b8"/>
+</marker>
+<marker id="arrowHeadAccent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M 1 1 L 9 5 L 1 9 z" fill="#4f46e5"/>
+</marker>
+</defs>
+<rect x="1" y="1" width="818" height="256" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<path d="M 15 2 H 805 A 13 13 0 0 1 818 15 V 78 H 2 V 15 A 13 13 0 0 1 15 2 Z" fill="#f8fafc"/>
+<line x1="2" y1="78" x2="818" y2="78" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="20" y="19" width="4" height="42" rx="2" fill="#4f46e5"/>
+<text x="34" y="39" font-size="18" font-weight="700" fill="#1f2937">同一页抄十遍，模型只学会背答案：显存 / 内存占用对比</text>
+<text x="34" y="61" font-size="12.5" fill="#6b7280">基于正文实测数据自绘（显存 / 内存占用对比 · ↓ 越低越优）</text>
+<rect x="725" y="22" width="73" height="24" rx="12" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1"/>
+<text x="761.5" y="38" font-size="11.5" font-weight="600" fill="#4f46e5" text-anchor="middle">定量基准</text>
+<text x="24" y="108" font-size="12" font-weight="600" fill="#374151">指标：显存 / 内存占用对比（单位：GB）</text>
+<rect x="714.2" y="93" width="81.8" height="21" rx="10.5" fill="#f0f9ff" stroke="#0284c7" stroke-width="1"/>
+<text x="755.1" y="107.5" font-size="11" font-weight="600" fill="#0369a1" text-anchor="middle">↓ 越低越优</text>
+<line x1="262.0" y1="118" x2="262.0" y2="210" stroke="#94a3b8" stroke-width="1.3"/>
+<text x="262.0" y="226" font-size="10.5" fill="#64748b" text-anchor="middle">0GB</text>
+<line x1="359.0" y1="118" x2="359.0" y2="210" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="359.0" y="226" font-size="10.5" fill="#64748b" text-anchor="middle">25GB</text>
+<line x1="456.0" y1="118" x2="456.0" y2="210" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="456.0" y="226" font-size="10.5" fill="#64748b" text-anchor="middle">50GB</text>
+<line x1="553.0" y1="118" x2="553.0" y2="210" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="553.0" y="226" font-size="10.5" fill="#64748b" text-anchor="middle">75GB</text>
+<line x1="650.0" y1="118" x2="650.0" y2="210" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="650.0" y="226" font-size="10.5" fill="#64748b" text-anchor="middle">100GB</text>
+<line x1="262" y1="210" x2="650" y2="210" stroke="#94a3b8" stroke-width="1"/>
+<text x="30.0" y="139.0" font-size="12.0" fill="#4f46e5" font-weight="700"><tspan x="30.0" dy="0">后面每一道关卡都回到这组数字上</tspan><tspan x="30.0" dy="15.5">对照</tspan></text>
+<rect x="262" y="135.0" width="388" height="20.0" rx="5" fill="#f1f5f9" opacity="0.85"/>
+<rect x="262.0" y="135.0" width="388.0" height="20.0" rx="5" fill="#4f46e5" opacity="1.0"/>
+<text x="660.0" y="149.5" font-size="11.8" font-weight="700" fill="#4f46e5">★ 100GB</text>
+<rect x="24" y="168" width="772" height="38" rx="6" fill="#f8fafc" opacity="0.72"/>
+<text x="30" y="191.5" font-size="12.5" font-weight="700" fill="#4f46e5">就得</text>
+<rect x="262" y="177.0" width="388" height="20.0" rx="5" fill="#f1f5f9" opacity="0.85"/>
+<rect x="262.0" y="177.0" width="388.0" height="20.0" rx="5" fill="#4f46e5" opacity="1.0"/>
+<text x="660.0" y="191.5" font-size="11.8" font-weight="700" fill="#4f46e5">★ 100GB</text>
+</svg>
