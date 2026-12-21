@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="svg-title svg-desc" width="720" height="224" viewBox="0 0 720 224" font-family="Inter, -apple-system, &#39;PingFang SC&#39;, &#39;Microsoft YaHei&#39;, monospace">
+<title id="svg-title">先定口径：编辑协议到底该比什么</title>
+<desc id="svg-desc">横向对比条形图：一手证据或数据状态，共 2 项实测数据</desc>
+<defs>
+<filter id="cardShadow" x="-4%" y="-4%" width="108%" height="112%">
+<feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.06"/>
+</filter>
+<marker id="arrowHead" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M 1 1 L 9 5 L 1 9 z" fill="#94a3b8"/>
+</marker>
+<marker id="arrowHeadAccent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M 1 1 L 9 5 L 1 9 z" fill="#4f46e5"/>
+</marker>
+</defs>
+<rect x="1" y="1" width="718" height="222" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<path d="M 15 2 H 705 A 13 13 0 0 1 718 15 V 78 H 2 V 15 A 13 13 0 0 1 15 2 Z" fill="#f8fafc"/>
+<line x1="2" y1="78" x2="718" y2="78" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="20" y="19" width="4" height="42" rx="2" fill="#4f46e5"/>
+<text x="34" y="39" font-size="18" font-weight="700" fill="#1f2937">先定口径：编辑协议到底该比什么</text>
+<text x="34" y="61" font-size="12.5" fill="#6b7280">一手证据或数据状态（据原文表格自绘）</text>
+<rect x="625" y="22" width="73" height="24" rx="12" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1"/>
+<text x="661.5" y="38" font-size="11.5" font-weight="600" fill="#4f46e5" text-anchor="middle">数据对比</text>
+<line x1="252.0" y1="94" x2="252.0" y2="178" stroke="#94a3b8" stroke-width="1"/>
+<text x="252.0" y="192" font-size="10.5" fill="#64748b" text-anchor="middle">0</text>
+<line x1="340.0" y1="94" x2="340.0" y2="178" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="340.0" y="192" font-size="10.5" fill="#64748b" text-anchor="middle">150</text>
+<line x1="428.0" y1="94" x2="428.0" y2="178" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="428.0" y="192" font-size="10.5" fill="#64748b" text-anchor="middle">300</text>
+<line x1="516.0" y1="94" x2="516.0" y2="178" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="516.0" y="192" font-size="10.5" fill="#64748b" text-anchor="middle">450</text>
+<line x1="604.0" y1="94" x2="604.0" y2="178" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="604.0" y="192" font-size="10.5" fill="#64748b" text-anchor="middle">600</text>
+<rect x="252" y="107.0" width="352" height="20" rx="5" fill="#f1f5f9"/>
+<text x="24" y="121.5" font-size="12.5" fill="#374151">输出 Token</text>
+<rect x="252" y="107.0" width="352.0" height="20" rx="5" fill="#6366f1" opacity="0.95"/>
+<text x="614.0" y="121.5" font-size="12.5" font-weight="600" fill="#1f2937">600</text>
+<rect x="252" y="145.0" width="352" height="20" rx="5" fill="#f1f5f9"/>
+<text x="24" y="159.5" font-size="12.5" fill="#374151">一次成功率</text>
+<rect x="252" y="145.0" width="52.2" height="20" rx="5" fill="#6366f1" opacity="0.90"/>
+<text x="614.0" y="159.5" font-size="12.5" font-weight="600" fill="#1f2937">89</text>
+</svg>
