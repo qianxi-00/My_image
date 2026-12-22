@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="svg-title svg-desc" width="720" height="338" viewBox="0 0 720 338" font-family="Inter, -apple-system, &#39;PingFang SC&#39;, &#39;Microsoft YaHei&#39;, monospace">
 <title id="svg-title">半间屋子里的坐标难题：为什么点估计不够用</title>
-<desc id="svg-desc">横向对比条形图：骨干规模，共 5 项实测数据</desc>
+<desc id="svg-desc">横向对比条形图：Count，共 5 项实测数据</desc>
 <defs>
 <filter id="cardShadow" x="-4%" y="-4%" width="108%" height="112%">
 <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.06"/>
@@ -17,37 +17,37 @@
 <line x1="2" y1="78" x2="718" y2="78" stroke="#e2e8f0" stroke-width="1"/>
 <rect x="20" y="19" width="4" height="42" rx="2" fill="#4f46e5"/>
 <text x="34" y="39" font-size="18" font-weight="700" fill="#1f2937">半间屋子里的坐标难题：为什么点估计不够用</text>
-<text x="34" y="61" font-size="12.5" fill="#6b7280">骨干规模（据原文表格自绘）</text>
+<text x="34" y="61" font-size="12.5" fill="#6b7280">Count（据原文表格自绘）</text>
 <rect x="625" y="22" width="73" height="24" rx="12" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1"/>
 <text x="661.5" y="38" font-size="11.5" font-weight="600" fill="#4f46e5" text-anchor="middle">数据对比</text>
 <line x1="252.0" y1="94" x2="252.0" y2="292" stroke="#94a3b8" stroke-width="1"/>
 <text x="252.0" y="306" font-size="10.5" fill="#64748b" text-anchor="middle">0</text>
 <line x1="340.0" y1="94" x2="340.0" y2="292" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 3"/>
-<text x="340.0" y="306" font-size="10.5" fill="#64748b" text-anchor="middle">2</text>
+<text x="340.0" y="306" font-size="10.5" fill="#64748b" text-anchor="middle">20</text>
 <line x1="428.0" y1="94" x2="428.0" y2="292" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 3"/>
-<text x="428.0" y="306" font-size="10.5" fill="#64748b" text-anchor="middle">4</text>
+<text x="428.0" y="306" font-size="10.5" fill="#64748b" text-anchor="middle">40</text>
 <line x1="516.0" y1="94" x2="516.0" y2="292" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 3"/>
-<text x="516.0" y="306" font-size="10.5" fill="#64748b" text-anchor="middle">6</text>
+<text x="516.0" y="306" font-size="10.5" fill="#64748b" text-anchor="middle">60</text>
 <line x1="604.0" y1="94" x2="604.0" y2="292" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 3"/>
-<text x="604.0" y="306" font-size="10.5" fill="#64748b" text-anchor="middle">8</text>
+<text x="604.0" y="306" font-size="10.5" fill="#64748b" text-anchor="middle">80</text>
 <rect x="252" y="107.0" width="352" height="20" rx="5" fill="#f1f5f9"/>
-<text x="24" y="121.5" font-size="12.5" fill="#374151">VLM-3R</text>
-<rect x="252" y="107.0" width="308.0" height="20" rx="5" fill="#6366f1" opacity="0.95"/>
-<text x="614.0" y="121.5" font-size="12.5" font-weight="600" fill="#1f2937">7</text>
+<text x="24" y="121.5" font-size="12.5" fill="#374151">Gemini-2.5 Pro</text>
+<rect x="252" y="107.0" width="192.7" height="20" rx="5" fill="#6366f1" opacity="0.95"/>
+<text x="614.0" y="121.5" font-size="12.5" font-weight="600" fill="#1f2937">43.8</text>
 <rect x="252" y="145.0" width="352" height="20" rx="5" fill="#f1f5f9"/>
-<text x="24" y="159.5" font-size="12.5" fill="#374151">Cambrian-S</text>
-<rect x="252" y="145.0" width="308.0" height="20" rx="5" fill="#6366f1" opacity="0.90"/>
-<text x="614.0" y="159.5" font-size="12.5" font-weight="600" fill="#1f2937">7</text>
+<text x="24" y="159.5" font-size="12.5" fill="#374151">VLM-3R (7B)</text>
+<rect x="252" y="145.0" width="308.9" height="20" rx="5" fill="#6366f1" opacity="0.90"/>
+<text x="614.0" y="159.5" font-size="12.5" font-weight="600" fill="#1f2937">70.2</text>
 <rect x="252" y="183.0" width="352" height="20" rx="5" fill="#f1f5f9"/>
-<text x="24" y="197.5" font-size="12.5" fill="#374151">SpatialStack-5B</text>
-<rect x="252" y="183.0" width="220.0" height="20" rx="5" fill="#6366f1" opacity="0.85"/>
-<text x="614.0" y="197.5" font-size="12.5" font-weight="600" fill="#1f2937">5</text>
+<text x="24" y="197.5" font-size="12.5" fill="#374151">GS-Reasoner (pred. depth)</text>
+<rect x="252" y="183.0" width="304.0" height="20" rx="5" fill="#6366f1" opacity="0.85"/>
+<text x="614.0" y="197.5" font-size="12.5" font-weight="600" fill="#1f2937">69.1</text>
 <rect x="252" y="221.0" width="352" height="20" rx="5" fill="#f1f5f9"/>
-<text x="24" y="235.5" font-size="12.5" fill="#374151">GeoThinker</text>
-<rect x="252" y="221.0" width="352.0" height="20" rx="5" fill="#6366f1" opacity="0.80"/>
-<text x="614.0" y="235.5" font-size="12.5" font-weight="600" fill="#1f2937">8</text>
+<text x="24" y="235.5" font-size="12.5" fill="#374151">GS-Reasoner (GT depth)</text>
+<rect x="252" y="221.0" width="312.0" height="20" rx="5" fill="#6366f1" opacity="0.80"/>
+<text x="614.0" y="235.5" font-size="12.5" font-weight="600" fill="#1f2937">70.9</text>
 <rect x="252" y="259.0" width="352" height="20" rx="5" fill="#f1f5f9"/>
-<text x="24" y="273.5" font-size="12.5" fill="#374151">BEEP (Ours)</text>
-<rect x="252" y="259.0" width="176.0" height="20" rx="5" fill="#6366f1" opacity="0.75"/>
-<text x="614.0" y="273.5" font-size="12.5" font-weight="600" fill="#1f2937">4</text>
+<text x="24" y="273.5" font-size="12.5" fill="#374151">BEEP (32 unposed RGB)</text>
+<rect x="252" y="259.0" width="285.6" height="20" rx="5" fill="#6366f1" opacity="0.75"/>
+<text x="614.0" y="273.5" font-size="12.5" font-weight="600" fill="#1f2937">64.9</text>
 </svg>
