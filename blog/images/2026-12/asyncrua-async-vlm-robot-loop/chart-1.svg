@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="svg-title svg-desc" width="720" height="376" viewBox="0 0 720 376" font-family="Inter, -apple-system, &#39;PingFang SC&#39;, &#39;Microsoft YaHei&#39;, monospace">
 <title id="svg-title">时间账本：空闲时间与执行时间的分解对账</title>
-<desc id="svg-desc">横向对比条形图：成功率，共 6 项实测数据</desc>
+<desc id="svg-desc">横向对比条形图：Success rate，共 6 项实测数据</desc>
 <defs>
 <filter id="cardShadow" x="-4%" y="-4%" width="108%" height="112%">
 <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.06"/>
@@ -17,7 +17,7 @@
 <line x1="2" y1="78" x2="718" y2="78" stroke="#e2e8f0" stroke-width="1"/>
 <rect x="20" y="19" width="4" height="42" rx="2" fill="#4f46e5"/>
 <text x="34" y="39" font-size="18" font-weight="700" fill="#1f2937">时间账本：空闲时间与执行时间的分解对账</text>
-<text x="34" y="61" font-size="12.5" fill="#6b7280">成功率（据原文表格自绘）</text>
+<text x="34" y="61" font-size="12.5" fill="#6b7280">Success rate（据原文表格自绘）</text>
 <rect x="625" y="22" width="73" height="24" rx="12" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1"/>
 <text x="661.5" y="38" font-size="11.5" font-weight="600" fill="#4f46e5" text-anchor="middle">数据对比</text>
 <line x1="252.0" y1="94" x2="252.0" y2="330" stroke="#94a3b8" stroke-width="1"/>
