@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="svg-title svg-desc" width="720" height="452" viewBox="0 0 720 452" font-family="Inter, -apple-system, &#39;PingFang SC&#39;, &#39;Microsoft YaHei&#39;, monospace">
 <title id="svg-title">把 360 次试验摊在纸上：从 26/45 到 29.6% 的缺口怎么算</title>
-<desc id="svg-desc">横向对比条形图：实测值，共 8 项实测数据</desc>
+<desc id="svg-desc">横向对比条形图：数值，共 8 项实测数据</desc>
 <defs>
 <filter id="cardShadow" x="-4%" y="-4%" width="108%" height="112%">
 <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.06"/>
@@ -17,49 +17,49 @@
 <line x1="2" y1="78" x2="718" y2="78" stroke="#e2e8f0" stroke-width="1"/>
 <rect x="20" y="19" width="4" height="42" rx="2" fill="#4f46e5"/>
 <text x="34" y="39" font-size="18" font-weight="700" fill="#1f2937">把 360 次试验摊在纸上：从 26/45 到 29.6% 的缺口怎么算</text>
-<text x="34" y="61" font-size="12.5" fill="#6b7280">实测值（据原文表格自绘）</text>
+<text x="34" y="61" font-size="12.5" fill="#6b7280">数值（据原文表格自绘）</text>
 <rect x="625" y="22" width="73" height="24" rx="12" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1"/>
 <text x="661.5" y="38" font-size="11.5" font-weight="600" fill="#4f46e5" text-anchor="middle">数据对比</text>
 <line x1="252.0" y1="94" x2="252.0" y2="406" stroke="#94a3b8" stroke-width="1"/>
 <text x="252.0" y="420" font-size="10.5" fill="#64748b" text-anchor="middle">0</text>
 <line x1="340.0" y1="94" x2="340.0" y2="406" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 3"/>
-<text x="340.0" y="420" font-size="10.5" fill="#64748b" text-anchor="middle">75</text>
+<text x="340.0" y="420" font-size="10.5" fill="#64748b" text-anchor="middle">100</text>
 <line x1="428.0" y1="94" x2="428.0" y2="406" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 3"/>
-<text x="428.0" y="420" font-size="10.5" fill="#64748b" text-anchor="middle">150</text>
+<text x="428.0" y="420" font-size="10.5" fill="#64748b" text-anchor="middle">200</text>
 <line x1="516.0" y1="94" x2="516.0" y2="406" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 3"/>
-<text x="516.0" y="420" font-size="10.5" fill="#64748b" text-anchor="middle">225</text>
+<text x="516.0" y="420" font-size="10.5" fill="#64748b" text-anchor="middle">300</text>
 <line x1="604.0" y1="94" x2="604.0" y2="406" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 3"/>
-<text x="604.0" y="420" font-size="10.5" fill="#64748b" text-anchor="middle">300</text>
+<text x="604.0" y="420" font-size="10.5" fill="#64748b" text-anchor="middle">400</text>
 <rect x="252" y="107.0" width="352" height="20" rx="5" fill="#f1f5f9"/>
-<text x="24" y="121.5" font-size="12.5" fill="#374151">协议 / 智能体 / 试验</text>
-<rect x="252" y="107.0" width="52.8" height="20" rx="5" fill="#6366f1" opacity="0.95"/>
-<text x="614.0" y="121.5" font-size="12.5" font-weight="600" fill="#1f2937">45</text>
+<text x="24" y="121.5" font-size="12.5" fill="#374151">试验总数</text>
+<rect x="252" y="107.0" width="316.8" height="20" rx="5" fill="#6366f1" opacity="0.95"/>
+<text x="614.0" y="121.5" font-size="12.5" font-weight="600" fill="#1f2937">360</text>
 <rect x="252" y="145.0" width="352" height="20" rx="5" fill="#f1f5f9"/>
 <text x="24" y="159.5" font-size="12.5" fill="#374151">完成试验</text>
-<rect x="252" y="145.0" width="81.0" height="20" rx="5" fill="#6366f1" opacity="0.90"/>
+<rect x="252" y="145.0" width="60.7" height="20" rx="5" fill="#6366f1" opacity="0.90"/>
 <text x="614.0" y="159.5" font-size="12.5" font-weight="600" fill="#1f2937">69</text>
 <rect x="252" y="183.0" width="352" height="20" rx="5" fill="#f1f5f9"/>
-<text x="24" y="197.5" font-size="12.5" fill="#374151">未完成试验</text>
-<rect x="252" y="183.0" width="341.4" height="20" rx="5" fill="#6366f1" opacity="0.85"/>
-<text x="614.0" y="197.5" font-size="12.5" font-weight="600" fill="#1f2937">291</text>
+<text x="24" y="197.5" font-size="12.5" fill="#374151">总体完成率（CSR 合并）</text>
+<rect x="252" y="183.0" width="16.9" height="20" rx="5" fill="#6366f1" opacity="0.85"/>
+<text x="614.0" y="197.5" font-size="12.5" font-weight="600" fill="#1f2937">19.2</text>
 <rect x="252" y="221.0" width="352" height="20" rx="5" fill="#f1f5f9"/>
-<text x="24" y="235.5" font-size="12.5" fill="#374151">未完成中至少满足 1 项判据</text>
-<rect x="252" y="221.0" width="218.2" height="20" rx="5" fill="#6366f1" opacity="0.80"/>
-<text x="614.0" y="235.5" font-size="12.5" font-weight="600" fill="#1f2937">186</text>
+<text x="24" y="235.5" font-size="12.5" fill="#374151">领先系统完成率</text>
+<rect x="252" y="221.0" width="50.9" height="20" rx="5" fill="#6366f1" opacity="0.80"/>
+<text x="614.0" y="235.5" font-size="12.5" font-weight="600" fill="#1f2937">57.8</text>
 <rect x="252" y="259.0" width="352" height="20" rx="5" fill="#f1f5f9"/>
-<text x="24" y="273.5" font-size="12.5" fill="#374151">未完成中达到半数判据</text>
-<rect x="252" y="259.0" width="63.4" height="20" rx="5" fill="#6366f1" opacity="0.75"/>
-<text x="614.0" y="273.5" font-size="12.5" font-weight="600" fill="#1f2937">54</text>
+<text x="24" y="273.5" font-size="12.5" fill="#374151">未完成试验</text>
+<rect x="252" y="259.0" width="256.1" height="20" rx="5" fill="#6366f1" opacity="0.75"/>
+<text x="614.0" y="273.5" font-size="12.5" font-weight="600" fill="#1f2937">291</text>
 <rect x="252" y="297.0" width="352" height="20" rx="5" fill="#f1f5f9"/>
-<text x="24" y="311.5" font-size="12.5" fill="#374151">未完成中只差 1 项</text>
-<rect x="252" y="297.0" width="22.3" height="20" rx="5" fill="#6366f1" opacity="0.70"/>
-<text x="614.0" y="311.5" font-size="12.5" font-weight="600" fill="#1f2937">19</text>
+<text x="24" y="311.5" font-size="12.5" fill="#374151">未完成中至少满足 1 项判据</text>
+<rect x="252" y="297.0" width="163.7" height="20" rx="5" fill="#6366f1" opacity="0.70"/>
+<text x="614.0" y="311.5" font-size="12.5" font-weight="600" fill="#1f2937">186</text>
 <rect x="252" y="335.0" width="352" height="20" rx="5" fill="#f1f5f9"/>
-<text x="24" y="349.5" font-size="12.5" fill="#374151">领先系统协议完成</text>
-<rect x="252" y="335.0" width="30.5" height="20" rx="5" fill="#6366f1" opacity="0.65"/>
-<text x="614.0" y="349.5" font-size="12.5" font-weight="600" fill="#1f2937">26</text>
+<text x="24" y="349.5" font-size="12.5" fill="#374151">未完成中满足半数判据</text>
+<rect x="252" y="335.0" width="47.5" height="20" rx="5" fill="#6366f1" opacity="0.65"/>
+<text x="614.0" y="349.5" font-size="12.5" font-weight="600" fill="#1f2937">54</text>
 <rect x="252" y="373.0" width="352" height="20" rx="5" fill="#f1f5f9"/>
-<text x="24" y="387.5" font-size="12.5" fill="#374151">操作 + 仪器控制全过仍缺观测</text>
-<rect x="252" y="373.0" width="34.7" height="20" rx="5" fill="#6366f1" opacity="0.60"/>
-<text x="614.0" y="387.5" font-size="12.5" font-weight="600" fill="#1f2937">29.6</text>
+<text x="24" y="387.5" font-size="12.5" fill="#374151">未完成中仅差 1 项</text>
+<rect x="252" y="373.0" width="16.7" height="20" rx="5" fill="#6366f1" opacity="0.60"/>
+<text x="614.0" y="387.5" font-size="12.5" font-weight="600" fill="#1f2937">19</text>
 </svg>
