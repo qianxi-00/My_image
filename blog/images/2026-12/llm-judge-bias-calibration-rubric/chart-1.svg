@@ -47,7 +47,7 @@
 <rect x="252" y="221.0" width="352.0" height="20" rx="5" fill="#6366f1" opacity="0.80"/>
 <text x="614.0" y="235.5" font-size="12.5" font-weight="600" fill="#1f2937">100</text>
 <rect x="252" y="259.0" width="352" height="20" rx="5" fill="#f1f5f9"/>
-<text x="24" y="273.5" font-size="12.5" fill="#374151">5 维 Rubric 锚定复评（记平口径）</text>
+<text x="24" y="273.5" font-size="12.5" fill="#374151">5 维 Rubric 锚定复评</text>
 <rect x="252" y="259.0" width="352.0" height="20" rx="5" fill="#6366f1" opacity="0.75"/>
 <text x="614.0" y="273.5" font-size="12.5" font-weight="600" fill="#1f2937">100</text>
 </svg>
