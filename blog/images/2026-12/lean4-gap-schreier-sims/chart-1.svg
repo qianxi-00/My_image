@@ -1,23 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="336" viewBox="0 0 720 336" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Microsoft YaHei,sans-serif">
-<rect width="720" height="336" fill="#ffffff"/>
-<text x="24" y="40" font-size="18" font-weight="600" fill="#1f2937">证明助手有代数，却没有可执行的群论算法</text>
-<text x="24" y="66" font-size="12.5" fill="#6b7280">Lean 4 侧对应（论文节）（据原文表格自绘）</text>
-<text x="24" y="110" font-size="13" fill="#374151">`src/permutat.cc`</text>
-<rect x="240" y="96" width="161.5" height="20" rx="4" fill="#6366f1" opacity="0.92"/>
-<text x="411.5" y="110" font-size="12.5" fill="#374151">2.1</text>
-<text x="24" y="144" font-size="13" fill="#374151">`lib/zmodnz.gi`</text>
-<rect x="240" y="130" width="169.2" height="20" rx="4" fill="#6366f1" opacity="0.87"/>
-<text x="419.2" y="144" font-size="12.5" fill="#374151">2.2</text>
-<text x="24" y="178" font-size="13" fill="#374151">`lib/stbc.gi`</text>
-<rect x="240" y="164" width="238.5" height="20" rx="4" fill="#6366f1" opacity="0.82"/>
-<text x="488.5" y="178" font-size="12.5" fill="#374151">3.1</text>
-<text x="24" y="212" font-size="13" fill="#374151">`lib/partitio.gi`</text>
-<rect x="240" y="198" width="307.7" height="20" rx="4" fill="#6366f1" opacity="0.77"/>
-<text x="557.7" y="212" font-size="12.5" fill="#374151">4</text>
-<text x="24" y="246" font-size="13" fill="#374151">`lib/zmodnze.gi`</text>
-<rect x="240" y="232" width="392.3" height="20" rx="4" fill="#6366f1" opacity="0.72"/>
-<text x="642.3" y="246" font-size="12.5" fill="#374151">5.1</text>
-<text x="24" y="280" font-size="13" fill="#374151">`Gap/Atlas.lean`（Lean 侧）</text>
-<rect x="240" y="266" width="400.0" height="20" rx="4" fill="#6366f1" opacity="0.67"/>
-<text x="650.0" y="280" font-size="12.5" fill="#374151">5.2</text>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="svg-title svg-desc" width="720" height="376" viewBox="0 0 720 376" font-family="Inter, -apple-system, &#39;PingFang SC&#39;, &#39;Microsoft YaHei&#39;, monospace">
+<title id="svg-title">Mathlib 已备好群论，缺口在可执行过程</title>
+<desc id="svg-desc">横向对比条形图：Lean 4 侧对应（论文节），共 6 项实测数据</desc>
+<defs>
+<filter id="cardShadow" x="-4%" y="-4%" width="108%" height="112%">
+<feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.06"/>
+</filter>
+<marker id="arrowHead" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M 1 1 L 9 5 L 1 9 z" fill="#94a3b8"/>
+</marker>
+<marker id="arrowHeadAccent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M 1 1 L 9 5 L 1 9 z" fill="#4f46e5"/>
+</marker>
+</defs>
+<rect x="1" y="1" width="718" height="374" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<path d="M 15 2 H 705 A 13 13 0 0 1 718 15 V 78 H 2 V 15 A 13 13 0 0 1 15 2 Z" fill="#f8fafc"/>
+<line x1="2" y1="78" x2="718" y2="78" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="20" y="19" width="4" height="42" rx="2" fill="#4f46e5"/>
+<text x="34" y="39" font-size="18" font-weight="700" fill="#1f2937">Mathlib 已备好群论，缺口在可执行过程</text>
+<text x="34" y="61" font-size="12.5" fill="#6b7280">Lean 4 侧对应（论文节）（据原文表格自绘）</text>
+<rect x="625" y="22" width="73" height="24" rx="12" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1"/>
+<text x="661.5" y="38" font-size="11.5" font-weight="600" fill="#4f46e5" text-anchor="middle">数据对比</text>
+<line x1="252.0" y1="94" x2="252.0" y2="330" stroke="#94a3b8" stroke-width="1"/>
+<text x="252.0" y="344" font-size="10.5" fill="#64748b" text-anchor="middle">0</text>
+<line x1="340.0" y1="94" x2="340.0" y2="330" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="340.0" y="344" font-size="10.5" fill="#64748b" text-anchor="middle">1.5</text>
+<line x1="428.0" y1="94" x2="428.0" y2="330" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="428.0" y="344" font-size="10.5" fill="#64748b" text-anchor="middle">3</text>
+<line x1="516.0" y1="94" x2="516.0" y2="330" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="516.0" y="344" font-size="10.5" fill="#64748b" text-anchor="middle">4.5</text>
+<line x1="604.0" y1="94" x2="604.0" y2="330" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="604.0" y="344" font-size="10.5" fill="#64748b" text-anchor="middle">6</text>
+<rect x="252" y="107.0" width="352" height="20" rx="5" fill="#f1f5f9"/>
+<text x="24" y="121.5" font-size="12.5" fill="#374151">`src/permutat.cc`</text>
+<rect x="252" y="107.0" width="123.2" height="20" rx="5" fill="#6366f1" opacity="0.95"/>
+<text x="614.0" y="121.5" font-size="12.5" font-weight="600" fill="#1f2937">2.1</text>
+<rect x="252" y="145.0" width="352" height="20" rx="5" fill="#f1f5f9"/>
+<text x="24" y="159.5" font-size="12.5" fill="#374151">`lib/zmodnz.gi`</text>
+<rect x="252" y="145.0" width="129.1" height="20" rx="5" fill="#6366f1" opacity="0.90"/>
+<text x="614.0" y="159.5" font-size="12.5" font-weight="600" fill="#1f2937">2.2</text>
+<rect x="252" y="183.0" width="352" height="20" rx="5" fill="#f1f5f9"/>
+<text x="24" y="197.5" font-size="12.5" fill="#374151">`lib/stbc.gi`</text>
+<rect x="252" y="183.0" width="181.9" height="20" rx="5" fill="#6366f1" opacity="0.85"/>
+<text x="614.0" y="197.5" font-size="12.5" font-weight="600" fill="#1f2937">3.1</text>
+<rect x="252" y="221.0" width="352" height="20" rx="5" fill="#f1f5f9"/>
+<text x="24" y="235.5" font-size="12.5" fill="#374151">`lib/partitio.gi`</text>
+<rect x="252" y="221.0" width="234.7" height="20" rx="5" fill="#6366f1" opacity="0.80"/>
+<text x="614.0" y="235.5" font-size="12.5" font-weight="600" fill="#1f2937">4</text>
+<rect x="252" y="259.0" width="352" height="20" rx="5" fill="#f1f5f9"/>
+<text x="24" y="273.5" font-size="12.5" fill="#374151">`lib/zmodnze.gi`</text>
+<rect x="252" y="259.0" width="299.2" height="20" rx="5" fill="#6366f1" opacity="0.75"/>
+<text x="614.0" y="273.5" font-size="12.5" font-weight="600" fill="#1f2937">5.1</text>
+<rect x="252" y="297.0" width="352" height="20" rx="5" fill="#f1f5f9"/>
+<text x="24" y="311.5" font-size="12.5" fill="#374151">`Gap/Atlas.lean`（Lean 侧）</text>
+<rect x="252" y="297.0" width="305.1" height="20" rx="5" fill="#6366f1" opacity="0.70"/>
+<text x="614.0" y="311.5" font-size="12.5" font-weight="600" fill="#1f2937">5.2</text>
 </svg>
