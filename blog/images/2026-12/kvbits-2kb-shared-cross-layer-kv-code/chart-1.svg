@@ -39,7 +39,7 @@
 <rect x="252" y="145.0" width="4.8" height="20" rx="5" fill="#6366f1" opacity="0.90"/>
 <text x="614.0" y="159.5" font-size="12.5" font-weight="600" fill="#1f2937">2064</text>
 <rect x="252" y="183.0" width="352" height="20" rx="5" fill="#f1f5f9"/>
-<text x="24" y="197.5" font-size="12.5" fill="#374151">SnapKV (448 tok)</text>
+<text x="24" y="197.5" font-size="12.5" fill="#374151">SnapKV ($448$ tok)</text>
 <rect x="252" y="183.0" width="4.8" height="20" rx="5" fill="#6366f1" opacity="0.85"/>
 <text x="614.0" y="197.5" font-size="12.5" font-weight="600" fill="#1f2937">2064</text>
 <rect x="252" y="221.0" width="352" height="20" rx="5" fill="#f1f5f9"/>
