@@ -43,15 +43,15 @@
 <rect x="252" y="183.0" width="70.4" height="20" rx="5" fill="#6366f1" opacity="0.85"/>
 <text x="614.0" y="197.5" font-size="12.5" font-weight="600" fill="#1f2937">4</text>
 <rect x="252" y="221.0" width="352" height="20" rx="5" fill="#f1f5f9"/>
-<text x="24" y="235.5" font-size="12.5" fill="#374151">AdamW $m$</text>
+<text x="24" y="235.5" font-size="12.5" fill="#374151">AdamW 一阶动量 m</text>
 <rect x="252" y="221.0" width="70.4" height="20" rx="5" fill="#6366f1" opacity="0.80"/>
 <text x="614.0" y="235.5" font-size="12.5" font-weight="600" fill="#1f2937">4</text>
 <rect x="252" y="259.0" width="352" height="20" rx="5" fill="#f1f5f9"/>
-<text x="24" y="273.5" font-size="12.5" fill="#374151">AdamW $v$</text>
+<text x="24" y="273.5" font-size="12.5" fill="#374151">AdamW 二阶动量 v</text>
 <rect x="252" y="259.0" width="70.4" height="20" rx="5" fill="#6366f1" opacity="0.75"/>
 <text x="614.0" y="273.5" font-size="12.5" font-weight="600" fill="#1f2937">4</text>
 <rect x="252" y="297.0" width="352" height="20" rx="5" fill="#f1f5f9"/>
-<text x="24" y="311.5" font-size="12.5" fill="#374151">**合计**</text>
+<text x="24" y="311.5" font-size="12.5" fill="#374151">合计</text>
 <rect x="252" y="297.0" width="281.6" height="20" rx="5" fill="#6366f1" opacity="0.70"/>
 <text x="614.0" y="311.5" font-size="12.5" font-weight="600" fill="#1f2937">16</text>
 </svg>
