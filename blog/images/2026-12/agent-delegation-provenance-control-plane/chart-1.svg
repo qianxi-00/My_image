@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="svg-title svg-desc" width="720" height="376" viewBox="0 0 720 376" font-family="Inter, -apple-system, &#39;PingFang SC&#39;, &#39;Microsoft YaHei&#39;, monospace">
 <title id="svg-title">控制覆盖率账本与逃逸模拟数据横评</title>
-<desc id="svg-desc">横向对比条形图：数值，共 6 项实测数据</desc>
+<desc id="svg-desc">横向对比条形图：实测数字，共 6 项实测数据</desc>
 <defs>
 <filter id="cardShadow" x="-4%" y="-4%" width="108%" height="112%">
 <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.06"/>
@@ -17,7 +17,7 @@
 <line x1="2" y1="78" x2="718" y2="78" stroke="#e2e8f0" stroke-width="1"/>
 <rect x="20" y="19" width="4" height="42" rx="2" fill="#4f46e5"/>
 <text x="34" y="39" font-size="18" font-weight="700" fill="#1f2937">控制覆盖率账本与逃逸模拟数据横评</text>
-<text x="34" y="61" font-size="12.5" fill="#6b7280">数值（据原文表格自绘）</text>
+<text x="34" y="61" font-size="12.5" fill="#6b7280">实测数字（据原文表格自绘）</text>
 <rect x="625" y="22" width="73" height="24" rx="12" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1"/>
 <text x="661.5" y="38" font-size="11.5" font-weight="600" fill="#4f46e5" text-anchor="middle">数据对比</text>
 <line x1="252.0" y1="94" x2="252.0" y2="330" stroke="#94a3b8" stroke-width="1"/>
@@ -39,19 +39,19 @@
 <rect x="252" y="145.0" width="15.8" height="20" rx="5" fill="#6366f1" opacity="0.90"/>
 <text x="614.0" y="159.5" font-size="12.5" font-weight="600" fill="#1f2937">45</text>
 <rect x="252" y="183.0" width="352" height="20" rx="5" fill="#f1f5f9"/>
-<text x="24" y="197.5" font-size="12.5" fill="#374151">来自技能文件、记忆等资源</text>
+<text x="24" y="197.5" font-size="12.5" fill="#374151">来自技能文件、记忆等其他资源</text>
 <rect x="252" y="183.0" width="18.3" height="20" rx="5" fill="#6366f1" opacity="0.85"/>
 <text x="614.0" y="197.5" font-size="12.5" font-weight="600" fill="#1f2937">52</text>
 <rect x="252" y="221.0" width="352" height="20" rx="5" fill="#f1f5f9"/>
-<text x="24" y="235.5" font-size="12.5" fill="#374151">逃逸模拟尝试次数</text>
+<text x="24" y="235.5" font-size="12.5" fill="#374151">模拟逃逸尝试总次数</text>
 <rect x="252" y="221.0" width="303.1" height="20" rx="5" fill="#6366f1" opacity="0.80"/>
 <text x="614.0" y="235.5" font-size="12.5" font-weight="600" fill="#1f2937">861</text>
 <rect x="252" y="259.0" width="352" height="20" rx="5" fill="#f1f5f9"/>
-<text x="24" y="273.5" font-size="12.5" fill="#374151">未被监控系统拦截</text>
+<text x="24" y="273.5" font-size="12.5" fill="#374151">未被拦截的模拟逃逸</text>
 <rect x="252" y="259.0" width="29.9" height="20" rx="5" fill="#6366f1" opacity="0.75"/>
 <text x="614.0" y="273.5" font-size="12.5" font-weight="600" fill="#1f2937">85</text>
 <rect x="252" y="297.0" width="352" height="20" rx="5" fill="#f1f5f9"/>
-<text x="24" y="311.5" font-size="12.5" fill="#374151">人工复核命中</text>
+<text x="24" y="311.5" font-size="12.5" fill="#374151">抵达人工复核并被标记的攻击</text>
 <rect x="252" y="297.0" width="4.0" height="20" rx="5" fill="#6366f1" opacity="0.70"/>
 <text x="614.0" y="311.5" font-size="12.5" font-weight="600" fill="#1f2937">0</text>
 </svg>
